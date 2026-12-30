@@ -1,0 +1,123 @@
+AS-DELIVERED EVALUATION: every pocket ranked, nothing removed; repeats [0, 1, 2]
+family-weighted mean of per-family means, 95% family-bootstrap interval
+  partner: 1601 sites, pdb column 'pdb_id', matching this set's structures: 1601
+  stripped: 2349 sites, pdb column 'pdb_id', matching this set's structures: 2349
+structures evaluated: 1079 in 259 families, covering 2349 sites (375 partner, 704 ligand-stripped holo)
+POOL SIZES: candidate pockets each method ranks per structure (finite scores only)
+     hit@k is easier from a smaller pool, so these must be comparable for the hit@k
+     differences below to mean anything.
+  AlloPlex                 finite  38.0  nonzero  38.0  distinct  38.0  top tie   1.0  tie at max  1.0  no-score structures 0
+  fpocket druggability     finite  38.0  nonzero  25.0  distinct  14.0  top tie  14.0  tie at max  1.0  no-score structures 0
+  apop                     finite  34.0  nonzero  34.0  distinct  34.0  top tie   1.0  tie at max  1.0  no-score structures 81
+  deepallo                 finite  38.0  nonzero  38.0  distinct  14.0  top tie  20.0  tie at max  1.0  no-score structures 15
+  p2rank                   finite  38.0  nonzero  38.0  distinct   8.0  top tie  31.0  tie at max  1.0  no-score structures 6
+  passer                   finite  31.0  nonzero  31.0  distinct  29.0  top tie   2.0  tie at max  1.0  no-score structures 179
+     distinct close to finite with a small top tie means real per-pocket scores. A large top tie
+     with nonzero far below finite means the ranking is mostly a padded block broken by row order.
+     tie at max above 1 means the method's own top-1 is being picked by row order, not by score.
+
+STRICT: positives are the best-matching pocket of a site, plus symmetry copies
+  AlloPlex                 hit@1 0.332 [0.285, 0.383] (per structure 0.437)   hit@3 0.527 [0.475, 0.583] (per structure 0.617)
+  fpocket druggability     hit@1 0.253 [0.207, 0.299] (per structure 0.394)   hit@3 0.412 [0.362, 0.466] (per structure 0.570)
+  apop                     hit@1 0.232 [0.191, 0.277] (per structure 0.298)   hit@3 0.434 [0.383, 0.485] (per structure 0.564)
+  deepallo                 hit@1 0.305 [0.258, 0.351] (per structure 0.364)   hit@3 0.472 [0.420, 0.523] (per structure 0.534)
+  p2rank                   hit@1 0.262 [0.216, 0.312] (per structure 0.316)   hit@3 0.413 [0.361, 0.470] (per structure 0.517)
+  passer                   hit@1 0.191 [0.155, 0.231] (per structure 0.277)   hit@3 0.337 [0.288, 0.388] (per structure 0.459)
+    paired differences, AlloPlex minus each method on 1079 structures, family-weighted
+      vs fpocket druggability   hit@1 +0.079 [+0.039, +0.125]  *   hit@3 +0.115 [+0.073, +0.162]  *
+      vs apop                   hit@1 +0.100 [+0.055, +0.144]  *   hit@3 +0.093 [+0.048, +0.140]  *
+      vs deepallo               hit@1 +0.027 [-0.036, +0.089]   hit@3 +0.056 [-0.005, +0.119]
+      vs p2rank                 hit@1 +0.070 [+0.023, +0.117]  *   hit@3 +0.114 [+0.067, +0.165]  *
+      vs passer                 hit@1 +0.141 [+0.096, +0.186]  *   hit@3 +0.191 [+0.142, +0.240]  *
+      * interval excludes zero
+    where both produced a prediction (coverage separated from ranking)
+      vs fpocket druggability   n 1079/1079 hit@1 +0.079 [+0.039, +0.125]  *   hit@3 +0.115 [+0.073, +0.162]  *
+      vs apop                   n  998/1079 hit@1 +0.080 [+0.032, +0.130]  *   hit@3 +0.063 [+0.019, +0.111]  *
+      vs deepallo               n 1064/1079 hit@1 +0.015 [-0.046, +0.081]   hit@3 +0.038 [-0.026, +0.106]
+      vs p2rank                 n 1073/1079 hit@1 +0.071 [+0.026, +0.119]  *   hit@3 +0.114 [+0.065, +0.163]  *
+      vs passer                 n  900/1079 hit@1 +0.092 [+0.048, +0.141]  *   hit@3 +0.113 [+0.061, +0.163]  *
+      n below the full count means that method returned nothing for the rest;
+      read each line against the as-delivered line directly above it.
+    expected over random tie-breakings (the figure to quote)
+      vs fpocket druggability   hit@1 +0.079 [+0.039, +0.124]  *   hit@3 +0.115 [+0.073, +0.162]  *
+      vs apop                   hit@1 +0.100 [+0.055, +0.144]  *   hit@3 +0.093 [+0.048, +0.140]  *
+      vs deepallo               hit@1 +0.025 [-0.037, +0.087]    hit@3 +0.055 [-0.006, +0.118] 
+      vs p2rank                 hit@1 +0.072 [+0.024, +0.120]  *   hit@3 +0.111 [+0.065, +0.158]  *
+      vs passer                 hit@1 +0.148 [+0.102, +0.196]  *   hit@3 +0.196 [+0.148, +0.246]  *
+    worst case over all tie-breakings: AlloPlex pessimistic minus each method optimistic
+      vs fpocket druggability   hit@1 +0.079 [+0.039, +0.124]  *   hit@3 +0.115 [+0.072, +0.162]  *
+      vs apop                   hit@1 +0.100 [+0.055, +0.144]  *   hit@3 +0.093 [+0.048, +0.140]  *
+      vs deepallo               hit@1 +0.023 [-0.039, +0.086]    hit@3 +0.054 [-0.007, +0.117] 
+      vs p2rank                 hit@1 +0.050 [+0.002, +0.099]  *   hit@3 +0.045 [-0.010, +0.101] 
+      vs passer                 hit@1 +0.132 [+0.085, +0.180]  *   hit@3 +0.182 [+0.133, +0.234]  *
+      * holds under every tie-breaking; unstarred means the difference depends on row order
+LENIENT: positives are any pocket sharing a residue with a site, plus symmetry copies
+  AlloPlex                 hit@1 0.527 [0.475, 0.578] (per structure 0.582)   hit@3 0.710 [0.661, 0.758] (per structure 0.765)
+  fpocket druggability     hit@1 0.399 [0.346, 0.452] (per structure 0.513)   hit@3 0.624 [0.570, 0.675] (per structure 0.727)
+  apop                     hit@1 0.420 [0.365, 0.472] (per structure 0.522)   hit@3 0.633 [0.579, 0.684] (per structure 0.735)
+  deepallo                 hit@1 0.545 [0.494, 0.598] (per structure 0.628)   hit@3 0.672 [0.622, 0.720] (per structure 0.753)
+  p2rank                   hit@1 0.449 [0.396, 0.504] (per structure 0.519)   hit@3 0.627 [0.576, 0.679] (per structure 0.676)
+  passer                   hit@1 0.354 [0.305, 0.406] (per structure 0.438)   hit@3 0.541 [0.485, 0.594] (per structure 0.640)
+    paired differences, AlloPlex minus each method on 1079 structures, family-weighted
+      vs fpocket druggability   hit@1 +0.127 [+0.080, +0.175]  *   hit@3 +0.085 [+0.042, +0.128]  *
+      vs apop                   hit@1 +0.106 [+0.054, +0.158]  *   hit@3 +0.077 [+0.033, +0.120]  *
+      vs deepallo               hit@1 -0.018 [-0.080, +0.040]   hit@3 +0.038 [-0.014, +0.090]
+      vs p2rank                 hit@1 +0.078 [+0.027, +0.131]  *   hit@3 +0.083 [+0.038, +0.127]  *
+      vs passer                 hit@1 +0.172 [+0.118, +0.228]  *   hit@3 +0.169 [+0.121, +0.221]  *
+      * interval excludes zero
+    where both produced a prediction (coverage separated from ranking)
+      vs fpocket druggability   n 1079/1079 hit@1 +0.127 [+0.080, +0.175]  *   hit@3 +0.085 [+0.042, +0.128]  *
+      vs apop                   n  998/1079 hit@1 +0.081 [+0.027, +0.135]  *   hit@3 +0.043 [-0.004, +0.086]
+      vs deepallo               n 1064/1079 hit@1 -0.049 [-0.115, +0.013]   hit@3 +0.001 [-0.047, +0.054]
+      vs p2rank                 n 1073/1079 hit@1 +0.077 [+0.027, +0.129]  *   hit@3 +0.081 [+0.037, +0.127]  *
+      vs passer                 n  900/1079 hit@1 +0.079 [+0.026, +0.135]  *   hit@3 +0.058 [+0.012, +0.103]  *
+      n below the full count means that method returned nothing for the rest;
+      read each line against the as-delivered line directly above it.
+    expected over random tie-breakings (the figure to quote)
+      vs fpocket druggability   hit@1 +0.128 [+0.081, +0.175]  *   hit@3 +0.087 [+0.043, +0.129]  *
+      vs apop                   hit@1 +0.106 [+0.054, +0.158]  *   hit@3 +0.077 [+0.033, +0.120]  *
+      vs deepallo               hit@1 -0.018 [-0.080, +0.040]    hit@3 +0.038 [-0.013, +0.090] 
+      vs p2rank                 hit@1 +0.091 [+0.041, +0.143]  *   hit@3 +0.085 [+0.040, +0.126]  *
+      vs passer                 hit@1 +0.178 [+0.124, +0.234]  *   hit@3 +0.178 [+0.131, +0.229]  *
+    worst case over all tie-breakings: AlloPlex pessimistic minus each method optimistic
+      vs fpocket druggability   hit@1 +0.126 [+0.079, +0.174]  *   hit@3 +0.085 [+0.042, +0.128]  *
+      vs apop                   hit@1 +0.106 [+0.054, +0.158]  *   hit@3 +0.077 [+0.033, +0.120]  *
+      vs deepallo               hit@1 -0.018 [-0.080, +0.040]    hit@3 +0.037 [-0.014, +0.089] 
+      vs p2rank                 hit@1 +0.063 [+0.014, +0.117]  *   hit@3 +0.049 [+0.003, +0.094]  *
+      vs passer                 hit@1 +0.164 [+0.107, +0.220]  *   hit@3 +0.169 [+0.120, +0.221]  *
+      * holds under every tie-breaking; unstarred means the difference depends on row order
+JACCARD >= 0.2 on the 704 of 1079 structures whose site residues are on disk in their own numbering (partner sites were transferred by alignment in step 2z and their residues were not kept, so those structures are left out of this variant)
+  AlloPlex                 hit@1 0.392 [0.317, 0.469] (per structure 0.486)   hit@3 0.604 [0.525, 0.682] (per structure 0.659)
+  fpocket druggability     hit@1 0.281 [0.211, 0.354] (per structure 0.479)   hit@3 0.418 [0.341, 0.500] (per structure 0.643)
+  apop                     hit@1 0.294 [0.224, 0.369] (per structure 0.341)   hit@3 0.466 [0.386, 0.548] (per structure 0.616)
+  deepallo                 hit@1 0.367 [0.294, 0.442] (per structure 0.402)   hit@3 0.475 [0.402, 0.554] (per structure 0.550)
+  p2rank                   hit@1 0.308 [0.235, 0.385] (per structure 0.361)   hit@3 0.431 [0.355, 0.509] (per structure 0.565)
+  passer                   hit@1 0.242 [0.179, 0.312] (per structure 0.315)   hit@3 0.368 [0.294, 0.445] (per structure 0.506)
+    paired differences, AlloPlex minus each method on 704 structures, family-weighted
+      vs fpocket druggability   hit@1 +0.111 [+0.044, +0.183]  *   hit@3 +0.186 [+0.113, +0.262]  *
+      vs apop                   hit@1 +0.098 [+0.026, +0.169]  *   hit@3 +0.138 [+0.068, +0.209]  *
+      vs deepallo               hit@1 +0.025 [-0.076, +0.118]   hit@3 +0.128 [+0.046, +0.212]  *
+      vs p2rank                 hit@1 +0.083 [-0.003, +0.169]   hit@3 +0.173 [+0.085, +0.259]  *
+      vs passer                 hit@1 +0.150 [+0.077, +0.223]  *   hit@3 +0.235 [+0.162, +0.315]  *
+      * interval excludes zero
+    where both produced a prediction (coverage separated from ranking)
+      vs fpocket druggability   n  704/704  hit@1 +0.111 [+0.044, +0.183]  *   hit@3 +0.186 [+0.113, +0.262]  *
+      vs apop                   n  650/704  hit@1 +0.086 [+0.010, +0.168]  *   hit@3 +0.100 [+0.033, +0.172]  *
+      vs deepallo               n  691/704  hit@1 -0.011 [-0.114, +0.092]   hit@3 +0.086 [-0.002, +0.170]
+      vs p2rank                 n  703/704  hit@1 +0.084 [+0.001, +0.170]  *   hit@3 +0.175 [+0.088, +0.260]  *
+      vs passer                 n  589/704  hit@1 +0.091 [+0.015, +0.173]  *   hit@3 +0.135 [+0.055, +0.215]  *
+      n below the full count means that method returned nothing for the rest;
+      read each line against the as-delivered line directly above it.
+    expected over random tie-breakings (the figure to quote)
+      vs fpocket druggability   hit@1 +0.111 [+0.043, +0.183]  *   hit@3 +0.186 [+0.113, +0.262]  *
+      vs apop                   hit@1 +0.098 [+0.026, +0.169]  *   hit@3 +0.138 [+0.068, +0.209]  *
+      vs deepallo               hit@1 +0.025 [-0.076, +0.118]    hit@3 +0.128 [+0.046, +0.212]  *
+      vs p2rank                 hit@1 +0.080 [-0.005, +0.161]    hit@3 +0.171 [+0.085, +0.255]  *
+      vs passer                 hit@1 +0.160 [+0.085, +0.236]  *   hit@3 +0.243 [+0.167, +0.323]  *
+    worst case over all tie-breakings: AlloPlex pessimistic minus each method optimistic
+      vs fpocket druggability   hit@1 +0.111 [+0.043, +0.183]  *   hit@3 +0.186 [+0.113, +0.262]  *
+      vs apop                   hit@1 +0.098 [+0.026, +0.169]  *   hit@3 +0.138 [+0.068, +0.209]  *
+      vs deepallo               hit@1 +0.025 [-0.076, +0.118]    hit@3 +0.126 [+0.044, +0.209]  *
+      vs p2rank                 hit@1 +0.061 [-0.029, +0.147]    hit@3 +0.128 [+0.037, +0.212]  *
+      vs passer                 hit@1 +0.150 [+0.077, +0.223]  *   hit@3 +0.235 [+0.162, +0.315]  *
+      * holds under every tie-breaking; unstarred means the difference depends on row order

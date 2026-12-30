@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """
-STEP 13A: WHERE ALLOPLEX AND DEEPALLO DISAGREE (supervisor point 7; no training, minutes on a CPU)
-===================================================================================================
+STEP 13A: WHERE ALLOPLEX AND DEEPALLO DISAGREE (no training, minutes on a CPU)
+==============================================================================
 Per-site ranks of AlloPlex (cross-validation, mean of 3 repeats) and DeepAllo on the PRIMARY sites,
 exactly as in the paper (step 11 loaders). Writes the full per-site table for the supplement and
 counts every category, including how many sites meet the two case-study selection rules.
@@ -25,7 +25,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import step11_reviewer_analyses as s11  # noqa: E402
+import step11_sensitivity_analyses as s11  # noqa: E402
 import step10a_extra_analyses as s10a  # noqa: E402
 
 OUT = s11.DATA

@@ -1,0 +1,148 @@
+TIME-SPLIT TOOL COMPARISON   device cuda   chain-matched True
+manifest manifest_step15c_newset.csv: 105 rows, 105 structures
+tool results from results_step15c:
+  apop: 105 keys, 102 with pockets
+  deepallo: 105 keys, 105 with pockets
+  p2rank: 105 keys, 105 with pockets
+  10AD (new family, 78/245 pockets): alloplex 65.0, druggability 58.0, fpocket 60.0, apop 9.0, deepallo inf, p2rank inf
+  21DU (new family, 25/69 pockets): alloplex inf, druggability inf, fpocket inf, apop inf, deepallo inf, p2rank inf
+  26XC (new family, 53/177 pockets): alloplex 4.0, druggability 1.0, fpocket 42.0, apop 6.0, deepallo 12.0, p2rank inf
+  36BT (seen family (held-out networks), 52/75 pockets): alloplex 7.0, druggability 6.0, fpocket 31.0, apop 2.0, deepallo 17.5, p2rank inf
+  8FV3 (seen family (held-out networks), 27/43 pockets): alloplex 1.0, druggability 1.0, fpocket 20.0, apop 1.0, deepallo 3.0, p2rank 1.0
+  8IKG (seen family (held-out networks), 34/92 pockets): alloplex 3.0, druggability 5.0, fpocket 19.0, apop 6.0, deepallo 13.0, p2rank inf
+  8J6H (new family, 36/120 pockets): alloplex 1.0, druggability 1.0, fpocket 1.0, apop 2.0, deepallo 1.0, p2rank 1.0
+  8K9L (seen family (held-out networks), 29/72 pockets): alloplex 2.0, druggability 2.0, fpocket 10.0, apop 3.0, deepallo 10.0, p2rank 1.0
+  8P3E (seen family (held-out networks), 40/116 pockets): alloplex 18.0, druggability 29.0, fpocket 21.0, apop 27.0, deepallo 26.0, p2rank inf
+  8PIO (seen family (held-out networks), 43/108 pockets): alloplex 9.0, druggability 32.5, fpocket 39.0, apop 1.0, deepallo inf, p2rank 1.0
+  8QDR (new family, 55/103 pockets): alloplex 14.0, druggability 5.0, fpocket 10.0, apop 7.0, deepallo 33.0, p2rank 4.0
+  8QOD (seen family (held-out networks), 22/39 pockets): alloplex 1.0, druggability 1.0, fpocket 6.0, apop 3.0, deepallo 1.0, p2rank inf
+  8QQI (seen family (held-out networks), 59/154 pockets): alloplex 6.0, druggability 2.0, fpocket 8.0, apop 5.0, deepallo 15.0, p2rank 1.0
+  8QQR (seen family (held-out networks), 57/283 pockets): alloplex 1.0, druggability 23.0, fpocket 1.0, apop 34.0, deepallo 1.0, p2rank inf
+  8QUC (new family, 59/150 pockets): alloplex 1.0, druggability 2.0, fpocket 48.0, apop 1.0, deepallo inf, p2rank inf
+  8R32 (seen family (held-out networks), 21/34 pockets): alloplex 1.0, druggability 1.0, fpocket 1.0, apop 1.0, deepallo 10.5, p2rank 2.0
+  8S9Q (seen family (held-out networks), 15/19 pockets): alloplex 4.0, druggability 1.0, fpocket 4.0, apop 1.0, deepallo inf, p2rank 1.0
+  8SPN (seen family (held-out networks), 12/18 pockets): alloplex 1.0, druggability 1.0, fpocket 2.0, apop 2.0, deepallo 1.0, p2rank 2.0
+  8SZI (new family, 82/157 pockets): alloplex 4.0, druggability 2.0, fpocket 76.0, apop 5.0, deepallo 13.0, p2rank inf
+  8TM7 (new family, 36/58 pockets): alloplex 7.0, druggability 16.5, fpocket 27.0, apop 14.0, deepallo 14.5, p2rank inf
+  8TQB (new family, 55/94 pockets): alloplex 4.0, druggability 13.5, fpocket 4.0, apop 15.0, deepallo 15.0, p2rank 2.0
+  8TR6 (seen family (held-out networks), 75/137 pockets): alloplex 1.0, druggability 10.0, fpocket 65.0, apop 1.0, deepallo inf, p2rank 1.0
+  8V4X (seen family (held-out networks), 24/41 pockets): alloplex 1.0, druggability 1.0, fpocket 1.0, apop 1.0, deepallo 1.0, p2rank 2.0
+  8V89 (new family, 59/172 pockets): alloplex 37.0, druggability 42.5, fpocket 45.0, apop 49.0, deepallo 20.0, p2rank inf
+  8V90 (new family, 15/22 pockets): alloplex 1.0, druggability 1.0, fpocket 3.0, apop 1.0, deepallo 3.0, p2rank inf
+  8VJ6 (new family, 91/249 pockets): alloplex 4.0, druggability 1.0, fpocket 75.0, apop 3.0, deepallo 12.0, p2rank 3.0
+  8VKU (seen family (held-out networks), 41/153 pockets): alloplex 6.0, druggability 5.0, fpocket 30.5, apop 4.0, deepallo 4.0, p2rank inf
+  8VQ3 (new family, 23/32 pockets): alloplex 2.0, druggability 2.0, fpocket 5.0, apop 2.0, deepallo inf, p2rank inf
+  8W2H (seen family (held-out networks), 72/231 pockets): alloplex 50.0, druggability 52.0, fpocket 30.5, apop 45.0, deepallo 3.0, p2rank 2.0
+  8W49 (seen family (held-out networks), 43/62 pockets): alloplex 1.0, druggability 1.0, fpocket 3.0, apop 1.0, deepallo inf, p2rank 1.0
+  8W4V (new family, 22/34 pockets): alloplex 1.0, druggability 4.0, fpocket 21.0, apop 1.0, deepallo 9.0, p2rank 1.0
+  8W6G (new family, 33/54 pockets): alloplex inf, druggability inf, fpocket inf, apop inf, deepallo inf, p2rank inf
+  8W9A (new family, 88/99 pockets): alloplex 1.0, druggability 1.0, fpocket 25.0, apop 2.0, deepallo 1.0, p2rank 1.0
+  8X0E (new family, 59/113 pockets): alloplex 4.0, druggability 17.5, fpocket 9.0, apop 20.0, deepallo 14.0, p2rank 4.0
+  8XAM (seen family (held-out networks), 34/52 pockets): alloplex 1.0, druggability 1.0, fpocket 2.0, apop 1.0, deepallo inf, p2rank 3.0
+  8XLR (new family, 68/130 pockets): alloplex 1.0, druggability 3.0, fpocket 59.0, apop 4.0, deepallo 5.0, p2rank 3.0
+  8Y72 (seen family (held-out networks), 29/81 pockets): alloplex 1.0, druggability 1.0, fpocket 1.0, apop 4.0, deepallo 15.0, p2rank inf
+  8YHX (new family, 51/655 pockets): alloplex 3.0, druggability 6.0, fpocket 28.0, apop inf, deepallo 1.0, p2rank 8.0
+  8YKD (new family, 21/71 pockets): alloplex 1.0, druggability 1.0, fpocket 20.0, apop 1.0, deepallo 2.0, p2rank 1.0
+  9B2B (seen family (held-out networks), 16/25 pockets): alloplex 1.0, druggability 1.0, fpocket 11.0, apop 1.0, deepallo 3.0, p2rank 1.0
+  9B96 (seen family (held-out networks), 62/101 pockets): alloplex 1.0, druggability 1.0, fpocket 12.0, apop 5.0, deepallo 3.0, p2rank 4.0
+  9BFC (new family, 83/83 pockets): alloplex 40.0, druggability 36.5, fpocket 76.0, apop 22.0, deepallo 46.0, p2rank inf
+  9BJA (seen family (held-out networks), 18/28 pockets): alloplex 1.0, druggability 2.5, fpocket 1.0, apop 2.0, deepallo 1.0, p2rank 1.0
+  9BQI (seen family (held-out networks), 53/95 pockets): alloplex 1.0, druggability 1.0, fpocket 7.0, apop 1.0, deepallo 13.0, p2rank 1.0
+  9CE8 (new family, 37/543 pockets): alloplex 15.0, druggability 7.0, fpocket 25.0, apop inf, deepallo 8.0, p2rank inf
+  9DH0 (seen family (held-out networks), 46/148 pockets): alloplex 1.0, druggability 1.0, fpocket 1.0, apop 1.0, deepallo 1.0, p2rank inf
+  9DKW (seen family (held-out networks), 29/202 pockets): alloplex 6.0, druggability 3.0, fpocket 3.0, apop 3.0, deepallo 3.0, p2rank 1.0
+  9DNM (new family, 40/47 pockets): alloplex 24.0, druggability 13.5, fpocket 3.0, apop 22.0, deepallo 18.0, p2rank 5.0
+  9DQI (new family, 60/155 pockets): alloplex 3.0, druggability 16.0, fpocket 30.0, apop 10.0, deepallo 6.0, p2rank 2.0
+  9DU7 (new family, 16/21 pockets): alloplex 1.0, druggability 1.0, fpocket 3.0, apop 1.0, deepallo 1.0, p2rank 1.0
+  9EAP (new family, 42/104 pockets): alloplex 38.0, druggability 33.0, fpocket 30.0, apop 28.0, deepallo 18.0, p2rank inf
+  9EBS (new family, 44/80 pockets): alloplex 1.0, druggability 1.0, fpocket 35.0, apop 2.0, deepallo 5.0, p2rank 2.0
+  9EEH (seen family (held-out networks), 31/179 pockets): alloplex 1.0, druggability 8.0, fpocket 1.0, apop 18.0, deepallo 1.0, p2rank 1.0
+  9EJZ (seen family (held-out networks), 30/73 pockets): alloplex 4.0, druggability 4.0, fpocket 23.0, apop 4.0, deepallo 13.0, p2rank inf
+  9EK0 (seen family (held-out networks), 32/72 pockets): alloplex 1.0, druggability 2.0, fpocket 1.0, apop 2.0, deepallo 1.0, p2rank 1.0
+  9EMA (new family, 47/156 pockets): alloplex 3.0, druggability 2.0, fpocket 14.5, apop 4.0, deepallo 12.0, p2rank 4.0
+  9FVE (new family, 31/320 pockets): alloplex 3.0, druggability 6.5, fpocket 6.0, apop inf, deepallo 1.0, p2rank 1.0
+  9HFZ (seen family (held-out networks), 48/245 pockets): alloplex 17.0, druggability 31.0, fpocket 29.0, apop 38.0, deepallo 1.0, p2rank inf
+  9HGM (new family, 35/53 pockets): alloplex 1.0, druggability 1.0, fpocket 22.0, apop 1.0, deepallo 1.0, p2rank inf
+  9IBY (new family, 13/24 pockets): alloplex 1.0, druggability 1.0, fpocket 9.0, apop 1.0, deepallo 1.0, p2rank 1.0
+  9IIR (new family, 32/78 pockets): alloplex 1.0, druggability 1.0, fpocket 16.0, apop 2.0, deepallo 4.0, p2rank 1.0
+  9IK1 (seen family (held-out networks), 43/87 pockets): alloplex 2.0, druggability 1.0, fpocket 39.0, apop 2.0, deepallo 15.0, p2rank inf
+  9J2W (new family, 35/58 pockets): alloplex 1.0, druggability 4.0, fpocket 1.0, apop 1.0, deepallo 1.0, p2rank 1.0
+  9KNA (new family, 12/17 pockets): alloplex 2.0, druggability 2.0, fpocket 5.0, apop 1.0, deepallo 5.0, p2rank inf
+  9L60 (seen family (held-out networks), 30/65 pockets): alloplex 11.0, druggability 5.0, fpocket 13.0, apop 3.0, deepallo 7.0, p2rank 3.0
+  9L62 (new family, 40/65 pockets): alloplex 2.0, druggability 1.0, fpocket 32.0, apop 3.0, deepallo 4.0, p2rank 3.0
+  9L80 (new family, 33/111 pockets): alloplex 23.0, druggability 20.0, fpocket 12.0, apop 22.0, deepallo 17.0, p2rank inf
+  9LHF (new family, 17/31 pockets): alloplex 1.0, druggability 1.0, fpocket 1.0, apop 1.0, deepallo 5.0, p2rank 1.0
+  9LLG (seen family (held-out networks), 26/26 pockets): alloplex 1.0, druggability 3.0, fpocket 21.0, apop 1.0, deepallo 1.0, p2rank 1.0
+  9LLH (seen family (held-out networks), 38/75 pockets): alloplex 2.0, druggability 4.0, fpocket 2.0, apop 8.0, deepallo 1.0, p2rank inf
+  9ME7 (new family, 15/50 pockets): alloplex 7.0, druggability 6.5, fpocket 2.0, apop 13.0, deepallo 1.0, p2rank 2.0
+  9MJP (seen family (held-out networks), 33/223 pockets): alloplex 8.0, druggability 8.0, fpocket 15.0, apop 7.0, deepallo 5.0, p2rank 3.0
+  9MUL (seen family (held-out networks), 18/31 pockets): alloplex 1.0, druggability 1.0, fpocket 7.0, apop 1.0, deepallo 1.0, p2rank inf
+  9MZX (seen family (held-out networks), 24/43 pockets): alloplex 1.0, druggability 1.0, fpocket 2.0, apop 2.0, deepallo 1.0, p2rank 2.0
+  9N6G (seen family (held-out networks), 29/45 pockets): alloplex 1.0, druggability 1.0, fpocket 19.0, apop 1.0, deepallo 1.0, p2rank inf
+  9O1S (new family, 29/29 pockets): alloplex 28.0, druggability 24.5, fpocket 21.0, apop 28.0, deepallo 15.0, p2rank inf
+  9OGB (new family, 103/130 pockets): alloplex 1.0, druggability 1.0, fpocket 89.0, apop 2.0, deepallo 3.0, p2rank 1.0
+  9OGC (new family, 70/96 pockets): alloplex 1.0, druggability 1.0, fpocket 44.0, apop 1.0, deepallo 3.0, p2rank 1.0
+  9OGN (new family, 86/98 pockets): alloplex 3.0, druggability 2.0, fpocket 79.0, apop 5.0, deepallo 51.0, p2rank 2.0
+  9OUK (new family, 44/97 pockets): alloplex 3.0, druggability 2.0, fpocket 36.0, apop 4.0, deepallo 5.0, p2rank 3.0
+  9OVU (new family, 102/300 pockets): alloplex 1.0, druggability 2.0, fpocket 89.0, apop 12.0, deepallo inf, p2rank 9.0
+  9OX9 (seen family (held-out networks), 73/267 pockets): alloplex 4.0, druggability 3.0, fpocket 53.0, apop 4.0, deepallo 13.0, p2rank 4.0
+  9P0Q (new family, 30/170 pockets): alloplex 12.0, druggability 4.0, fpocket 14.0, apop 3.0, deepallo inf, p2rank 1.0
+  9PKW (seen family (held-out networks), 46/125 pockets): alloplex 1.0, druggability 1.0, fpocket 39.0, apop 1.0, deepallo inf, p2rank inf
+  9PVN (seen family (held-out networks), 40/125 pockets): alloplex 2.0, druggability 1.0, fpocket 39.0, apop 4.0, deepallo 9.0, p2rank 1.0
+  9PXR (seen family (held-out networks), 49/152 pockets): alloplex 2.0, druggability 2.0, fpocket 49.0, apop 2.0, deepallo 7.0, p2rank 1.0
+  9Q0F (seen family (held-out networks), 26/27 pockets): alloplex 1.0, druggability 1.0, fpocket 2.0, apop 1.0, deepallo 12.0, p2rank inf
+  9RCC (new family, 48/79 pockets): alloplex 1.0, druggability 1.0, fpocket 38.0, apop 1.0, deepallo 1.0, p2rank 1.0
+  9RHG (seen family (held-out networks), 33/59 pockets): alloplex 1.0, druggability 1.0, fpocket 1.0, apop 8.0, deepallo 1.0, p2rank 1.0
+  9SIQ (seen family (held-out networks), 56/163 pockets): alloplex 27.0, druggability 12.0, fpocket 1.0, apop 34.0, deepallo inf, p2rank inf
+  9U4S (new family, 26/42 pockets): alloplex 1.0, druggability 1.0, fpocket 12.0, apop 1.0, deepallo 3.0, p2rank 1.0
+  9VUL (new family, 114/132 pockets): alloplex 1.0, druggability 1.0, fpocket 105.0, apop 1.0, deepallo 68.0, p2rank 1.0
+  9VUM (new family, 85/101 pockets): alloplex 7.0, druggability 2.0, fpocket 22.5, apop 3.0, deepallo 55.0, p2rank 1.0
+  9W4Q (seen family (held-out networks), 50/157 pockets): alloplex 1.0, druggability 1.0, fpocket 17.0, apop 1.0, deepallo 27.0, p2rank 1.0
+  9WDA (new family, 35/61 pockets): alloplex 23.0, druggability 9.5, fpocket 30.0, apop 7.0, deepallo 18.5, p2rank inf
+  9XDQ (seen family (held-out networks), 26/72 pockets): alloplex 15.0, druggability 9.0, fpocket 7.0, apop 11.0, deepallo 8.0, p2rank inf
+  9XN2 (new family, 25/66 pockets): alloplex 1.0, druggability 1.0, fpocket 4.0, apop 1.0, deepallo 7.0, p2rank 1.0
+  9XN3 (seen family (held-out networks), 28/74 pockets): alloplex 1.0, druggability 1.0, fpocket 4.0, apop 1.0, deepallo 10.0, p2rank 1.0
+  9XN4 (seen family (held-out networks), 30/75 pockets): alloplex 1.0, druggability 1.0, fpocket 24.0, apop 1.0, deepallo 9.0, p2rank 1.0
+  9Y5S (new family, 49/303 pockets): alloplex 3.0, druggability 2.0, fpocket 32.0, apop 7.0, deepallo inf, p2rank 3.0
+  9YDQ (seen family (held-out networks), 27/67 pockets): alloplex 17.0, druggability 9.0, fpocket 2.0, apop 9.0, deepallo 10.0, p2rank 4.0
+  9YIC (new family, 12/12 pockets): alloplex 1.0, druggability 1.0, fpocket 9.0, apop 1.0, deepallo inf, p2rank inf
+  9Z2D (new family, 30/158 pockets): alloplex 1.0, druggability 2.0, fpocket 28.0, apop 1.0, deepallo inf, p2rank inf
+  9ZPW (new family, 61/148 pockets): alloplex 1.0, druggability 5.0, fpocket 38.0, apop 19.0, deepallo 1.0, p2rank 3.0
+  9ZS0 (seen family (held-out networks), 49/149 pockets): alloplex 14.0, druggability 2.5, fpocket 40.0, apop 4.0, deepallo 5.0, p2rank 8.0
+
+COVERAGE: complexes for which each method produced a usable score
+  alloplex                105 of 105
+  druggability            105 of 105
+  fpocket                 105 of 105
+  apop                    102 of 105
+  deepallo                105 of 105
+  p2rank                  103 of 105
+
+TOP-1 and TOP-3, mean [95% family-bootstrap interval] on Top-1
+  alloplex               Top-1 0.486 [0.386, 0.583]   Top-3 0.638
+  druggability           Top-1 0.419 [0.324, 0.520]   Top-3 0.619
+  fpocket                Top-1 0.124 [0.059, 0.183]   Top-3 0.238
+  apop                   Top-1 0.343 [0.253, 0.435]   Top-3 0.543
+  deepallo               Top-1 0.248 [0.160, 0.333]   Top-3 0.343
+  p2rank                 Top-1 0.362 [0.271, 0.450]   Top-3 0.543
+
+PAIRED DIFFERENCES, AlloPlex minus each method, on all complexes
+     a method that produced nothing for a complex is charged a miss there,
+     which is the as-delivered rule used throughout the paper
+  vs druggability         Top-1 +0.067 [-0.010, +0.141]   Top-3 +0.019 [-0.075, +0.097]
+  vs fpocket              Top-1 +0.362 [+0.265, +0.463]  *   Top-3 +0.400 [+0.287, +0.519]  *
+  vs apop                 Top-1 +0.143 [+0.064, +0.219]  *   Top-3 +0.095 [+0.000, +0.184]
+  vs deepallo             Top-1 +0.238 [+0.138, +0.336]  *   Top-3 +0.295 [+0.178, +0.400]  *
+  vs p2rank               Top-1 +0.124 [+0.020, +0.237]  *   Top-3 +0.095 [-0.021, +0.195]
+      * interval excludes zero
+
+WHERE BOTH PRODUCED A SCORE (coverage separated from ranking)
+  vs druggability         n 105/105 Top-1 +0.067 [-0.010, +0.141]   Top-3 +0.019 [-0.075, +0.097]
+  vs fpocket              n 105/105 Top-1 +0.362 [+0.265, +0.463]  *   Top-3 +0.400 [+0.287, +0.519]  *
+  vs apop                 n 102/105 Top-1 +0.147 [+0.065, +0.228]  *   Top-3 +0.078 [-0.021, +0.163]
+  vs deepallo             n 105/105 Top-1 +0.238 [+0.138, +0.336]  *   Top-3 +0.295 [+0.178, +0.400]  *
+  vs p2rank               n 103/105 Top-1 +0.117 [+0.010, +0.228]  *   Top-3 +0.087 [-0.023, +0.187]
+
+BY FAMILY STATUS (new family = no training family above 30% identity)
+  new family                         n= 55  Top-1: alloplex 0.436, druggability 0.364, fpocket 0.055, apop 0.309, deepallo 0.200, p2rank 0.327
+  seen family (held-out networks)    n= 50  Top-1: alloplex 0.540, druggability 0.480, fpocket 0.200, apop 0.380, deepallo 0.300, p2rank 0.400

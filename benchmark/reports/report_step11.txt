@@ -1,6 +1,6 @@
 sets: stripped (127473 pockets), partner (22614 pockets); methods: AlloPlex, DeepAllo, APOP, P2Rank, PASSer, Druggability, Pocket volume
 
-1. SUBSETS (concern 9): does the ordering hold on partner-only and stripped-only sites?
+1. SUBSETS: does the ordering hold on partner-only and stripped-only sites?
   (check: the PRIMARY block must reproduce Table 5 - AlloPlex 0.422, DeepAllo 0.387, APOP 0.379 ...)
   PRIMARY (paper)
     AlloPlex       n= 2349  Top-1 0.422 [0.319, 0.514]  Top-3 0.583
@@ -35,7 +35,7 @@ sets: stripped (127473 pockets), partner (22614 pockets); methods: AlloPlex, Dee
     Druggability   n= 2349  Top-1 0.414 [0.314, 0.501]  Top-3 0.568   AlloPlex minus Druggability: +0.060 [+0.021, +0.099] (n=2349)
     Pocket volume  n= 2349  Top-1 0.275 [0.202, 0.342]  Top-3 0.435   AlloPlex minus Pocket volume: +0.199 [+0.128, +0.273] (n=2349)
 
-2. LABEL THRESHOLD (concern 4): Jaccard cut-off for the site pocket
+2. LABEL THRESHOLD: Jaccard cut-off for the site pocket
   mode 'strict': sites below the cut-off count as misses
    cut-off 0.1
     AlloPlex       n= 2349  Top-1 0.422 [0.319, 0.514]  Top-3 0.583
@@ -95,7 +95,7 @@ sets: stripped (127473 pockets), partner (22614 pockets); methods: AlloPlex, Dee
     PASSer         n= 1017  Top-1 0.209 [0.131, 0.276]  Top-3 0.367   AlloPlex minus PASSer: +0.266 [+0.149, +0.369] (n=865)
     Druggability   n= 1222  Top-1 0.450 [0.315, 0.566]  Top-3 0.638   AlloPlex minus Druggability: +0.060 [+0.006, +0.126] (n=1222)
 
-3. POCKET SIZE (concern 5)
+3. POCKET SIZE
   volume terciles over all pockets: < 248, 248-375, >= 375 A^3
   (a) Top-1 by volume tercile of the site pocket (standard evaluation)
    small site pockets
@@ -132,7 +132,7 @@ sets: stripped (127473 pockets), partner (22614 pockets); methods: AlloPlex, Dee
     Pocket volume  n= 2334  Top-1 0.269 [0.195, 0.342]  Top-3 0.470   AlloPlex minus Pocket volume: +0.247 [+0.165, +0.343] (n=2334)
    (pocket volume should fall towards chance here: it can no longer use size; sites whose pocket has no competitor in its size band are skipped for every method)
 
-4. NEGATIVE SET (moderate concern): pockets set aside from the negatives
+4. NEGATIVE SET: pockets set aside from the negatives
   stripped: 127473 pockets; positive 2187, negative 113324, set aside 11962 (9.4%; overlap an annotated site or a symmetric copy)
   partner: 22614 pockets; positive 456, negative 19697, set aside 2461 (10.9%; overlap an annotated site or a symmetric copy)
   Top-1 when ALL set-aside pockets count as negatives (strict lower bound: includes other annotated
@@ -145,7 +145,7 @@ sets: stripped (127473 pockets), partner (22614 pockets); methods: AlloPlex, Dee
     Druggability   n= 2349  Top-1 0.228 [0.142, 0.318]  Top-3 0.430   AlloPlex minus Druggability: +0.194 [+0.121, +0.296] (n=2349)
     Pocket volume  n= 2349  Top-1 0.173 [0.096, 0.256]  Top-3 0.333   AlloPlex minus Pocket volume: +0.249 [+0.162, +0.356] (n=2349)
 
-5. FAMILY WEIGHTING (concern 10)
+5. FAMILY WEIGHTING
   2349 sites in 259 families; sites per family: median 3, max 266; 10 largest families hold 45.1% of sites
   The bootstrap resamples whole families (clustered bootstrap); the estimate is the site-weighted mean.
   AlloPlex       site-weighted Top-1 0.422;  family-weighted 0.314 [0.271, 0.361]

@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """
-STEP 13D: A LARGER ALPHAFOLD 3 EVALUATION (supervisor point 3)
-==============================================================
+STEP 13D: A LARGER ALPHAFOLD 3 EVALUATION
+=========================================
 Extends the 60-complex AlphaFold 3 comparison (step 10d) with more complexes chosen by the SAME rules
 (multi-chain, 2-6 chains, <= 1,500 residues, fpocket detected the site, one complex per family,
 proportional to complex type), excluding every family already used, so the combined set stays one

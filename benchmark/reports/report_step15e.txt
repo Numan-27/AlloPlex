@@ -1,0 +1,66 @@
+  site residues from sites_mapped.csv (column 'residues_assembly'): 2350 sites
+STINGAllo predictions for 259 entries (259 responses cached)
+sites compared: 271 in 259 families, 259 entries
+
+RESIDUE-LEVEL AGREEMENT WITH THE ANNOTATED SITE (family-weighted, 95% family bootstrap)
+  AlloPlex top-ranked pocket     precision 0.162 [0.129, 0.197]  recall 0.240 [0.198, 0.284]  F1 0.171 [0.139, 0.204]
+  STINGAllo predicted residues   precision 0.225 [0.183, 0.265]  recall 0.163 [0.126, 0.200]  F1 0.159 [0.126, 0.192]
+  paired difference in F1, AlloPlex minus STINGAllo: +0.012 [-0.032, +0.056]
+
+DETECTION: did the prediction touch the annotated site at all (size-independent)
+  AlloPlex top-ranked pocket     overlap >= 1 residue 0.390 [0.332, 0.450]  overlap >= 2 residues 0.352 [0.297, 0.410]
+  STINGAllo predicted residues   overlap >= 1 residue 0.357 [0.301, 0.415]  overlap >= 2 residues 0.264 [0.212, 0.319]
+  paired difference, AlloPlex minus STINGAllo, overlap >= 1: +0.033 [-0.046, +0.110]
+  paired difference, AlloPlex minus STINGAllo, overlap >= 2: +0.088 [+0.010, +0.164]  *
+
+The two views disagree by construction: precision rewards a sparse prediction, detection rewards a
+broad one. Report both, with the residue counts below, and state that no single metric is fair
+between a residue-level and a pocket-level method.
+
+
+DCC: distance between predicted and annotated site centroids, success at <= 4 A
+     (the metric Omage et al. 2024 report STINGAllo's 78% on; it does not depend on set size)
+  STINGAllo returned no prediction for 90 of 271 sites (a single residue numbered 0 or -1). Those count as failures below, not as missing data.
+  whole assembly (AlloPlex ranks every subunit):
+    AlloPlex top-ranked pocket     median DCC  20.7 A (n=271)  success 0.102 [0.069, 0.141]
+    STINGAllo predicted residues   median DCC  12.4 A (n=176)  success 0.131 [0.089, 0.174]
+    paired difference in success, AlloPlex minus STINGAllo: -0.029 [-0.081, +0.027]
+  chain-matched (both methods on the queried chain):
+    AlloPlex top-ranked pocket     median DCC  14.8 A (n=271)  success 0.137 [0.097, 0.181]
+    STINGAllo predicted residues   median DCC  12.4 A (n=176)  success 0.131 [0.089, 0.174]
+    paired difference in success, AlloPlex minus STINGAllo: +0.006 [-0.050, +0.068]
+
+CHAIN-MATCHED COMPARISON (both methods restricted to the chain the API was asked about)
+     The queries were built from each site's own chain, so STINGAllo never had to find the right
+     subunit. Restricting AlloPlex to pockets touching that chain equalises what each was given;
+     this is the comparison to report, and the whole-assembly figures above are the unmatched one.
+  270 of 271 sites had a pocket on the queried chain to rank; the rest fall back to the whole-assembly pocket.
+  precision        AlloPlex 0.205  STINGAllo 0.225  difference -0.020 [-0.068, +0.032]
+  F1               AlloPlex 0.218  STINGAllo 0.159  difference +0.059 [+0.012, +0.105]  *
+  detection >= 1   AlloPlex 0.498  STINGAllo 0.357  difference +0.141 [+0.066, +0.222]  *
+  detection >= 2   AlloPlex 0.443  STINGAllo 0.264  difference +0.178 [+0.099, +0.258]  *
+  median residues in the chain-matched pocket: 22 (whole-assembly pocket 23, STINGAllo 2)
+
+POCKET-LEVEL HIT FOR AlloPlex under step15a's conventions (symmetry copies credited)
+     STINGAllo has no pocket ranking, so there is no counterpart for it - this is here to show
+     how much of the residue-level gap is the symmetry artefact reappearing.
+  strict (site's own pocket or a symmetry copy)    0.332 [0.276, 0.390]
+  lenient (any pocket the site is listed against)  0.390 [0.332, 0.450]
+  residue-overlap detection on the same sites, for contrast: 0.390
+
+CONFIRMED OUT-OF-SAMPLE FOR STINGAllo (chains in its published test tables)
+  25 of 271 compared sites are on entries STINGAllo states it held out of training;
+  the rest are of unknown status - possibly never in ASBench, possibly in its training split.
+  F1 (whole assembly)          AlloPlex 0.115  STINGAllo 0.293  difference -0.177 [-0.340, -0.013]  *
+  F1 (chain-matched)           AlloPlex 0.285  STINGAllo 0.293  difference -0.008 [-0.223, +0.228]
+  detection (whole assembly)   AlloPlex 0.250  STINGAllo 0.708  difference -0.458 [-0.708, -0.208]  *
+  detection (chain-matched)    AlloPlex 0.438  STINGAllo 0.708  difference -0.271 [-0.562, +0.042]
+  DCC success (whole assembly) AlloPlex 0.083  STINGAllo 0.250  difference -0.167 [-0.375, +0.042]
+  DCC success (chain-matched)  AlloPlex 0.292  STINGAllo 0.250  difference +0.042 [-0.208, +0.333]
+
+median residues predicted: STINGAllo 2, our top pocket 23, annotated site 12
+Note for the paper: STINGAllo returns an unranked residue list with no scores, so Top-1 and hit@k
+cannot be computed for it. Report the chain-matched view: the queries were built from each
+site's own chain, so only there is the information equal. DCC is their own published
+metric and is independent of how many residues each method emits. The subset is
+set by the service's limit of 30 entries per IP per day.

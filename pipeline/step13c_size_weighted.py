@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """
-STEP 13C: CAN THE SMALL-POCKET BIAS BE CORRECTED BY POCKET-SIZE-WEIGHTED TRAINING? (supervisor point 4)
-=====================================================================================================
+STEP 13C: CAN THE SMALL-POCKET BIAS BE CORRECTED BY POCKET-SIZE-WEIGHTED TRAINING?
+==================================================================================
 Cross-validation with the paper's folds (folds.csv) and inner-validation rule (step 6x run()), feature
 set B, three variants trained under IDENTICAL settings (same seeds, same folds, same epochs):
     baseline   unweighted focal loss                      (= AlloPlex, but with --seeds networks per fold)

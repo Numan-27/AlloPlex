@@ -1,0 +1,26 @@
+stripped:
+  stripped: site residues from sites_mapped.csv (column 'residues_assembly')
+  pockets with a best-match site   2187; sharing a residue with a site   9494; symmetry copies   4655
+  Jaccard >= 0.1:   4595 pockets
+  Jaccard >= 0.2:   2534 pockets
+  Jaccard >= 0.3:   1906 pockets
+  site coverage >= 0.25:   3696 pockets
+  site coverage >= 0.5:   2394 pockets
+  centroid within 4 A:   1198 pockets (117979 pockets have no computable DCC)
+  centroid within 6 A:   1918 pockets (117979 pockets have no computable DCC)
+  centroid within 8 A:   2776 pockets (117979 pockets have no computable DCC)
+partner:
+  partner: no site residues in this set's numbering; the Jaccard variant is unavailable here
+  pockets with a best-match site    456; sharing a residue with a site   1915; symmetry copies   1002
+holo:
+  holo: site residues from sites_mapped.csv (column 'residues_assembly')
+  pockets with a best-match site   2165; sharing a residue with a site   9456; symmetry copies   4554
+  Jaccard >= 0.1:   4539 pockets
+  Jaccard >= 0.2:   2449 pockets
+  Jaccard >= 0.3:   1830 pockets
+  site coverage >= 0.25:   3636 pockets
+  site coverage >= 0.5:   2288 pockets
+  centroid within 4 A:   1157 pockets (117708 pockets have no computable DCC)
+  centroid within 6 A:   1847 pockets (117708 pockets have no computable DCC)
+  centroid within 8 A:   2705 pockets (117708 pockets have no computable DCC)
+wrote /home/yousaf/allosite/processed/dataset_v2/bench/pocket_labels_step15a.csv

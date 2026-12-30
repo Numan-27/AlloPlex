@@ -1,0 +1,62 @@
+one complex per family: 158 rows
+complexes 158, families 158
+Top-1 experimental 0.342 -> AlphaFold 0.190; Top-3 0.551 -> 0.392
+
+CANDIDATE 1: do the models yield more pockets?
+  pockets per structure: experimental median 44, AlphaFold median 47; median ratio 1.00; Wilcoxon p=0.2
+  the model has more pockets in 75 of 158 complexes (47.5%) - no systematic excess
+
+CANDIDATE 2: does model confidence predict the loss?
+  site pLDDT  vs Top-1 on the model: Spearman rho=-0.062 p=0.437; above median 0.152, below median 0.228
+  ipTM        vs Top-1 on the model: Spearman rho=-0.056 p=0.488; above median 0.175, below median 0.205
+
+CANDIDATE 3: does the number of pockets predict the loss?
+  of 54 complexes ranked first on the experimental structure, 17 kept it and 37 lost it
+    pockets (experimental)   kept   34.00  lost   50.00  Mann-Whitney p=0.00772
+    pockets (model)          kept   32.00  lost   50.00  Mann-Whitney p=0.0184
+    pocket ratio             kept    1.05  lost    0.99  Mann-Whitney p=0.342
+    site pLDDT               kept   89.00  lost   91.83  Mann-Whitney p=0.28
+    ipTM                     kept    0.83  lost    0.82  Mann-Whitney p=0.428
+  retention of Top-1 by pocket-count tertile:
+    few       8- 35 pockets: kept 10/18 = 0.556
+    medium   36- 57 pockets: kept  4/18 = 0.222
+    many     58- 98 pockets: kept  3/18 = 0.167
+    monotone trend across tertiles: Spearman rho=-0.342 p=0.01141
+  adjusted logistic model (n=54, pseudo R2 0.159):
+    const              beta  +2.8362  SE 2.9601  p=0.338
+    log2_pocket_ratio  beta  +1.0785  SE 1.1179  p=0.3347
+    n_pockets_exp      beta  -0.0493  SE 0.0199  p=0.01316
+    site_plddt         beta  -0.0244  SE 0.0378  p=0.5185
+    iptm               beta  +0.8697  SE 1.4851  p=0.5581
+
+CANDIDATE 4: is the drop an imprint effect rather than a pocket-count effect?
+  An AlphaFold model holds no modulator. Where the experimental structure was a ligand-stripped
+  holo structure it keeps the modulator's imprint and the model cannot, so a drop there may be
+  the imprint going missing rather than anything about prediction quality.
+  reconstructed provenance: stripped-only 158
+    stripped-only  n=158  experimental 0.342, model 0.190, drop +0.152  (median pockets 44)
+  'both' means the complex has a partner and a stripped-holo structure, and step13d's choice is
+  not recorded in this file, so those rows cannot be assigned and are excluded from the model.
+
+THE DROP, BY COMPLEX TYPE (the `kind` field, not previously broken out)
+  hetero-complex         n= 18  experimental 0.556, model 0.167, drop +0.389  (median pockets 52)
+  homo (assembly only)   n= 33  experimental 0.333, model 0.121, drop +0.212  (median pockets 54)
+  homo-oligomer          n= 80  experimental 0.300, model 0.212, drop +0.087  (median pockets 51)
+  protein-peptide        n= 21  experimental 0.190, model 0.190, drop +0.000  (median pockets 28)
+  pseudo-hetero          n=  6  experimental 0.833, model 0.333, drop +0.500  (median pockets 34)
+
+DOES POCKET COUNT SURVIVE CONTROLLING FOR PROVENANCE?
+  not fitted: partner-only 0, stripped-only 54; one group is too small for the
+  indicator to be identified. Report the split above instead and say the model was not
+  fitted rather than fitting it anyway.
+
+THE DROP, BY POCKET COUNT, OVER ALL COMPLEXES
+  few     n= 55    8- 35 pockets: experimental 0.327, model 0.327, drop +0.000
+  medium  n= 50   36- 58 pockets: experimental 0.400, model 0.100, drop +0.300
+  many    n= 53   59-110 pockets: experimental 0.302, model 0.132, drop +0.170
+
+Reading: the models are not worse structures for this purpose, they are slightly different ones,
+and ranking is unstable wherever many near-equivalent pockets compete. Where a structure has few
+pockets the predicted model is as good as the experimental one. This also accounts for a related
+observation: an experimental modulator-free structure is a smaller perturbation than a predicted one,
+so it reshuffles the ranking less, without either effect being about pocket reshaping as such.

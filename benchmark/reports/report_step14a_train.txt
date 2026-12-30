@@ -1,0 +1,6 @@
+strict folds: 209 groups; positive pockets per fold [438, 438, 437, 437, 437]
+  done strict fold 0 (265 s)
+  done strict fold 1 (399 s)
+  done strict fold 2 (456 s)
+  done strict fold 3 (690 s)
+  done strict fold 4 (827 s)

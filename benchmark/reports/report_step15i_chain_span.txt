@@ -1,0 +1,67 @@
+    labels : pocket_labels_step15a.csv  (277251 pockets)
+    sets   : holo, partner, stripped
+    holo      127164 pockets in table, 127164 rows in labels
+    partner    22614 pockets in table,  22614 rows in labels
+    stripped  127473 pockets in table, 127473 rows in labels
+    positional join verified: pdb_id agrees at every row
+
+    protocol: uncapped  (1075 set/structure pairs evaluated)
+    pockets in evaluated structures: 65436 of 277251
+    sites with a best-matching pocket: 2165
+    of those, with more than one primary pocket (symmetry): 11
+
+    === site best-pocket chain span, excluding symmetry copies ===
+    sites scored: 2165
+      1 chain  :    641  ( 29.6%)
+      2 chains :    791  ( 36.5%)
+      3 chains :     65  (  3.0%)
+      4 chains :    487  ( 22.5%)
+      5 chains :     18  (  0.8%)
+      6 chains :     84  (  3.9%)
+      7 chains :      1  (  0.0%)
+      8 chains :     39  (  1.8%)
+      12 chains :     33  (  1.5%)
+      15 chains :      3  (  0.1%)
+      21 chains :      2  (  0.1%)
+      28 chains :      1  (  0.0%)
+      spans >= 2 chains: 1524 of 2165 = 70.4%
+
+    === site best-pocket chain span, including symmetry copies ===
+    sites scored: 2165
+      1 chain  :    641  ( 29.6%)
+      2 chains :    791  ( 36.5%)
+      3 chains :     65  (  3.0%)
+      4 chains :    487  ( 22.5%)
+      5 chains :     18  (  0.8%)
+      6 chains :     84  (  3.9%)
+      7 chains :      1  (  0.0%)
+      8 chains :     39  (  1.8%)
+      12 chains :     33  (  1.5%)
+      15 chains :      3  (  0.1%)
+      21 chains :      2  (  0.1%)
+      28 chains :      1  (  0.0%)
+      spans >= 2 chains: 1524 of 2165 = 70.4%
+
+    === background: every pocket in the same structures ===
+    pockets scored: 65436
+      1 chain  :   7813  ( 11.9%)
+      2 chains :  22401  ( 34.2%)
+      3 chains :   1807  (  2.8%)
+      4 chains :  16751  ( 25.6%)
+      5 chains :    556  (  0.8%)
+      6 chains :   5869  (  9.0%)
+      7 chains :     24  (  0.0%)
+      8 chains :   6477  (  9.9%)
+      12 chains :   1077  (  1.6%)
+      14 chains :    219  (  0.3%)
+      15 chains :    775  (  1.2%)
+      21 chains :   1185  (  1.8%)
+      28 chains :    482  (  0.7%)
+      spans >= 2 chains: 57623 of 65436 = 88.1%
+
+    === does a site's best pocket span chains MORE than pockets in general? ===
+    allosteric-site best pockets spanning >= 2 chains : 70.4%
+    all pockets in the same structures                : 88.1%
+    difference: -17.7 pp  [-24.3, -10.9]  (2000-resample bootstrap over 1075 structures)
+    -> site pockets span chains significantly LESS often. This
+       argues against the assembly framing; say so plainly.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """
-STEP 13B: IS ESM-2 WORTH IT ON NEW DATA? (supervisor point 5)
-=============================================================
+STEP 13B: IS ESM-2 WORTH IT ON NEW DATA?
+========================================
 Trains three released-style ensembles under IDENTICAL settings and scores them on the independent
 2024+ complexes (step 10e), so the only difference is the input features:
     B  ESM-2 pocket mean + 11 fpocket descriptors   (= AlloPlex)

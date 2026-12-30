@@ -19,7 +19,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import step6x_train_models as s6  # noqa: E402
-import step11_reviewer_analyses as s11  # noqa: E402
+import step11_sensitivity_analyses as s11  # noqa: E402
 
 BASE = Path(__file__).resolve().parent.parent
 SITE = sys.argv[1] if len(sys.argv) > 1 else "2VD4"

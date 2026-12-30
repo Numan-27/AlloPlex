@@ -1,0 +1,4 @@
+stripped: 3493 pockets match a competing ligand site (376 dropped for sitting in an allosteric pocket); allosteric pockets 6842
+partner: 713 pockets match a competing ligand site (304 dropped for sitting in an allosteric pocket); allosteric pockets 1458
+holo: 0 pockets match a competing ligand site (0 dropped for sitting in an allosteric pocket); allosteric pockets 6719
+wrote /home/yousaf/allosite/processed/dataset_v2/bench/competing_pockets_step15j.csv

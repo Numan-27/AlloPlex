@@ -1,0 +1,13 @@
+  site residues from sites_mapped.csv (column 'residues_assembly'): 2350 sites
+queryable (pdb, chain) pairs: 259 over 259 entries
+cached already: 0
+
+EXAMPLE OF THE RESIDUE KEYS WE WILL COMPARE AGAINST
+  11BG_1 (11BG): [('A', 14), ('A', 24), ('A', 27), ('A', 28), ('A', 94), ('A', 95), ('B', 32), ('B', 33)]
+  1A3W_1 (1A3W): [('A', 401), ('A', 402), ('A', 403), ('A', 404), ('A', 405), ('A', 406), ('A', 407), ('A', 408)] ...
+  1A9X_1 (1A9X): [('A', 783), ('A', 791), ('A', 793), ('A', 892), ('A', 893), ('A', 907), ('A', 1040), ('A', 1041)] ...
+  (chain labels are de-suffixed, so an assembly chain 'A-2' is queried as 'A')
+
+ONE LIVE REQUEST: https://www.stingallo.cbi.cnptia.embrapa.br/api/afrs?pdb_id=5L6V&chain_id=C
+  ok: {"allosteric_residues": ["14", "142", "28", "51"], "chain_id": "C", "pdb_id": "5L6V"}
+  the service is reachable from this machine

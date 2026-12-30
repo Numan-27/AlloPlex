@@ -1,0 +1,21 @@
+STRUCTURE FOLDERS AND LIGAND FILES
+  stripped: 2243 folders under structures
+    11BG: modulator keys none names none; holo.pdb het groups 12; kept 1 of 2 distinct (U2G)
+      WARNING: modulators.json gave nothing; files present: chainmap.json, holo.pdb, info.json, modulators.json, pockets_holo.csv, pockets_stripped.csv, residues.csv, step2y_done.json, stripped.pdb
+    1A3W: modulator keys none names none; holo.pdb het groups 16; kept 3 of 4 distinct (FBP, MN, PGA)
+      WARNING: modulators.json gave nothing; files present: chainmap.json, holo.pdb, info.json, modulators.json, pockets_holo.csv, pockets_stripped.csv, residues.csv, step2y_done.json, stripped.pdb
+    1A9X: modulator keys none names none; holo.pdb het groups 103; kept 4 of 7 distinct (ADP, MN, NET, ORN)
+      WARNING: modulators.json gave nothing; files present: chainmap.json, holo.pdb, info.json, modulators.json, pockets_holo.csv, pockets_stripped.csv, residues.csv, step2y_done.json, stripped.pdb
+    1ABB: modulator keys none names none; holo.pdb het groups 12; kept 2 of 3 distinct (IMP, PDP)
+      WARNING: modulators.json gave nothing; files present: chainmap.json, holo.pdb, info.json, modulators.json, pockets_holo.csv, pockets_stripped.csv, residues.csv, step2y_done.json, stripped.pdb
+    1AO0: modulator keys none names none; holo.pdb het groups 16; kept 4 of 4 distinct (5GP, ADP, MG, SF4)
+      WARNING: modulators.json gave nothing; files present: chainmap.json, holo.pdb, info.json, modulators.json, pockets_holo.csv, pockets_stripped.csv, residues.csv, step2y_done.json, stripped.pdb
+  partner: 375 folders under structures_partner  (partner entries are modulator-free, so no modulator is expected)
+    12XE: modulator keys none names none; holo.pdb het groups 4; kept 3 of 4 distinct (A1D, GNP, MG)
+    1A49: modulator keys none names none; holo.pdb het groups 18; kept 2 of 4 distinct (ATP, MG)
+    1B4A: modulator keys none names none; holo.pdb het groups 0; kept 0 of 0 distinct (none)
+    1BD3: modulator keys none names none; holo.pdb het groups 8; kept 0 of 1 distinct (none)
+    1BR2: modulator keys none names none; holo.pdb het groups 3; kept 3 of 3 distinct (ADP, ALF, MG)
+
+modulator codes from allosteric_master.csv: 2318 structures; e.g. 11BG ['U2G']; 1A3W ['FBP']; 1A9X ['ORN']; 1ABB ['IMP']
+step15a labels: present

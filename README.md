@@ -10,13 +10,27 @@ perceptrons.
 
 | Benchmark | Top-1 | Top-3 |
 |---|---|---|
-| Protein-family-held-out cross-validation (2,349 sites) | 0.422 | 0.583 |
-| Independent complexes released from 2024 onward (105) | 0.467 | 0.562 |
+| Protein-family-held-out cross-validation, per site (2,342 sites, 258 families) | 0.314 | 0.458 |
+| The same, scored as delivered per structure (1,075 assemblies) | 0.334 | 0.529 |
+| Independent complexes released from 2024 onward (105) | 0.484 | 0.622 |
+| The same, after curation (87; see `CURATION.md`) | 0.523 | 0.659 |
 
-On protein families absent from the training data of earlier tools, AlloPlex reached a Top-1 of 0.369
-(DeepAllo 0.176). AlloPlex is intended for **experimental structures**: on AlphaFold 3 models its Top-1
-accuracy roughly halves. Scores rank pockets within one structure and are not calibrated probabilities;
-see the score guide in the paper (Table S13).
+Every figure weights protein families equally, not sites: the ten largest families hold 45% of all
+sites, so site-weighted numbers mostly describe those ten. Site-weighted values are reported alongside
+in the paper (Table S9).
+
+**How AlloPlex compares.** Against DeepAllo on the same 1,075 assemblies the difference is
++0.032 [−0.030, +0.092] — it includes zero, so the two are not distinguishable on the full benchmark,
+and under the most permissive matching rule DeepAllo ranks above AlloPlex (0.543 against 0.525). The
+margin over P2Rank, fpocket druggability, APOP and PASSer does exclude zero. Where AlloPlex separates
+clearly is on proteins earlier tools have not seen: on 81 structures from protein families absent from
+ASD release 2019, AlloPlex reached 0.331 against DeepAllo's 0.140, a difference of
++0.191 [+0.066, +0.316].
+
+**Scope.** AlloPlex is intended for **experimental structures**: on AlphaFold 3 models Top-1 falls from
+0.344 to 0.190, and model confidence does not identify which predictions can be relied on. Scores rank
+pockets within one structure and are not calibrated probabilities; see the score guide (Table S13).
+Accuracy is lowest on small pockets and fragment-sized sites.
 
 ## Install
 
@@ -25,7 +39,7 @@ git clone https://github.com/Numan-27/AlloPlex.git
 cd AlloPlex
 conda env create -f environment.yml
 conda activate alloplex
-fpocket -h          # fpocket 4.0 must be on PATH (conda-forge or https://github.com/Discngine/fpocket)
+fpocket -h          # fpocket must be on PATH (conda-forge or https://github.com/Discngine/fpocket)
 ```
 
 Download the trained networks: `models.zip` (15 files, 43 MB) from the
@@ -67,20 +81,33 @@ Xeon Gold 6244 CPU, plus about 13 s once per session to load the models.
 | `pipeline/` | every script used to build the dataset, train, benchmark and make the figures (`step*.py`) |
 | `benchmark/` | family folds, per-site labels and results of every analysis in the paper |
 | `examples/` | a ligand-free example assembly (PDB 1XJE) |
+| `CURATION.md` | how the 2024-onward set was curated from 105 complexes to 87, with the reason for each exclusion |
 
 Large files (ligand-free and modulator-free structures, pocket feature tables, AlphaFold 3 models) are
-archived on Zenodo (DOI to be added).
+archived on Zenodo: [10.5281/zenodo.23762080](https://doi.org/10.5281/zenodo.23762080).
 
 ## Reproducing the paper
 
-The scripts in `pipeline/` run in numerical order (`step1x` … `step13d`) from a project folder laid out as
-in the paper's Supplementary Methods; each script's header gives its command line, inputs and outputs.
-Benchmark evaluation uses whole protein families (MMseqs2, ≥ 30 % identity) as cross-validation folds
-(`benchmark/folds.csv`); test families are never used for any choice.
+The scripts in `pipeline/` run in numerical order (`step1x` … `step15j`) from a project folder laid out
+as in the paper's Supplementary Methods; each script's header gives its command line, inputs and
+outputs. Benchmark evaluation uses whole protein families (MMseqs2, ≥ 30 % identity) as
+cross-validation folds (`benchmark/folds.csv`); test families are never used for any choice.
+
+Four entries whose biological assemblies could not be reconciled with the annotated site chains were
+removed from the main benchmark (2UV5, 3LGI, 4CFE, 5BTR), leaving 2,342 sites over 1,075 structures in
+258 families.
+
+`benchmark/results/` holds the per-site and per-structure results of every analysis in the paper,
+including the as-delivered tool comparison (`per_structure_step15a_uncapped.csv`), the chain-matched
+comparison (`step15c_tools_chainmatched.csv`), the matching-convention sensitivity
+(`per_structure_step15a_chainmatched_sens.csv`), the STINGAllo comparison (`stingallo_step15e.csv`) and
+the AlphaFold 3 tool comparison (`step15f_af_tools*.csv`). `benchmark/reports/` holds the text report
+each step wrote.
 
 ## Data sources and licences
 
-- Code: MIT licence (`LICENSE`). Derived data in `benchmark/` and on Zenodo: CC BY 4.0.
+- Code: MIT licence (`LICENSE`). Derived data in `benchmark/` and on Zenodo: CC BY 4.0
+  (`LICENSE-DATA`).
 - Allosteric site annotations come from the Allosteric Database (ASD, release 2023) and AlloBench; please
   cite them (below) when you use the benchmark. Structures are derived from the RCSB Protein Data Bank.
 - ESM-2 code and weights: MIT licence (Meta).

@@ -1,0 +1,10 @@
+FILES AND COUNTS
+  stripped  pockets  127473  features  127473  positives  2187  negatives  113324  excluded  11962 (copies 4655, other overlapping 7307)  structures  2234
+    sites_stripped.csv: 2349 sites, pdb column 'pdb_id' (matching 2349), PPI column 'position_class', PPI-annotated 689
+  partner   pockets   22614  features   22614  positives   456  negatives   19697  excluded   2461 (copies 1002, other overlapping 1459)  structures   375
+    sites_partner.csv: 1601 sites, pdb column 'pdb_id' (matching 1601), PPI column 'position_class', PPI-annotated 474
+  holo      pockets  127164  features  127164  positives  2165  negatives  113154  excluded  11845 (copies 4554, other overlapping 7291)  structures  2234
+    sites_holo.csv: 2349 sites, pdb column 'pdb_id' (matching 2349), PPI column 'position_class', PPI-annotated 689
+
+PREDICTIONS in /home/yousaf/allosite/processed/dataset_v2/bench/preds_step15a: 15 fold files (5 per repeat; 15 for all three repeats)
+TOOL RESULTS: apop.json, deepallo.json, p2rank.json, passer.json

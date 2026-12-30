@@ -1,0 +1,106 @@
+pdb_id,release,modulator,n_pockets,n_pockets_used,exported_chain,identity_to_training,nearest_training_family,family_status,rank_alloplex,score_present_alloplex,rank_druggability,score_present_druggability,rank_fpocket,score_present_fpocket,rank_apop,score_present_apop,rank_deepallo,score_present_deepallo,rank_p2rank,score_present_p2rank
+10AD,2026-02-04,A1E02,245,78,D,0.0,,new family,65.0,True,58.0,True,60.0,True,9.0,True,inf,True,inf,True
+21DU,2026-02-11,OR9,69,25,E,0.0,,new family,inf,True,inf,True,inf,True,inf,True,inf,True,inf,True
+26XC,2026-06-17,ES9,177,53,C,0.0,,new family,4.0,True,1.0,True,42.0,True,6.0,True,12.0,True,inf,True
+36BT,2026-09-02,6FN,75,52,A,0.986,s542,seen family (held-out networks),7.0,True,6.0,True,31.0,True,2.0,True,17.5,True,inf,True
+8FV3,2024-01-17,YA6,43,27,B,0.996,s969,seen family (held-out networks),1.0,True,1.0,True,20.0,True,1.0,True,3.0,True,1.0,True
+8IKG,2024-06-05,Q2B,92,34,D,0.34,s840,seen family (held-out networks),3.0,True,5.0,True,19.0,True,6.0,True,13.0,True,inf,True
+8J6H,2024-03-06,NOS,120,36,A,0.0,,new family,1.0,True,1.0,True,1.0,True,2.0,True,1.0,True,1.0,True
+8K9L,2024-05-29,VV9,72,29,E,0.717,s840,seen family (held-out networks),2.0,True,2.0,True,10.0,True,3.0,True,10.0,True,1.0,True
+8P3E,2024-03-06,WSI,116,40,B,0.997,s976,seen family (held-out networks),18.0,True,29.0,True,21.0,True,27.0,True,26.0,True,inf,True
+8PIO,2025-01-15,HPV,108,43,A,0.473,s195,seen family (held-out networks),9.0,True,32.5,True,39.0,True,1.0,True,inf,True,1.0,True
+8QDR,2024-10-30,PQE,103,55,B,0.0,,new family,14.0,True,5.0,True,10.0,True,7.0,True,33.0,True,4.0,True
+8QOD,2024-10-09,WIZ,39,22,B,1.0,s398,seen family (held-out networks),1.0,True,1.0,True,6.0,True,3.0,True,1.0,True,inf,True
+8QQI,2024-06-19,LRL,154,59,A,0.565,s567,seen family (held-out networks),6.0,True,2.0,True,8.0,True,5.0,True,15.0,True,1.0,True
+8QQR,2024-08-14,G4P,283,57,A,0.487,s80,seen family (held-out networks),1.0,True,23.0,True,1.0,True,34.0,True,1.0,True,inf,True
+8QUC,2024-04-03,WY9,150,59,A,0.0,,new family,1.0,True,2.0,True,48.0,True,1.0,True,inf,True,inf,True
+8R32,2024-09-18,2J9,34,21,A,0.862,s614,seen family (held-out networks),1.0,True,1.0,True,1.0,True,1.0,True,10.5,True,2.0,True
+8S9Q,2024-02-07,WBV,19,15,A,0.962,s306,seen family (held-out networks),4.0,True,1.0,True,4.0,True,1.0,True,inf,True,1.0,True
+8SPN,2024-05-01,7TN,18,12,C,1.0,s831,seen family (held-out networks),1.0,True,1.0,True,2.0,True,2.0,True,1.0,True,2.0,True
+8SZI,2024-02-07,TRP,157,82,A,0.0,,new family,4.0,True,2.0,True,76.0,True,5.0,True,13.0,True,inf,True
+8TM7,2024-06-12,I7Q,58,36,A,0.0,,new family,7.0,True,16.5,True,27.0,True,14.0,True,14.5,True,inf,True
+8TQB,2024-07-31,W92,94,55,A,0.0,,new family,4.0,True,13.5,True,4.0,True,15.0,True,15.0,True,2.0,True
+8TR6,2024-10-16,KE3,137,75,A,0.772,s955,seen family (held-out networks),1.0,True,10.0,True,65.0,True,1.0,True,inf,True,1.0,True
+8V4X,2024-05-01,A1AAB,41,24,A,0.919,s927,seen family (held-out networks),1.0,True,1.0,True,1.0,True,1.0,True,1.0,True,2.0,True
+8V89,2024-02-21,9Z9,172,59,A,0.265,,new family,37.0,True,42.5,True,45.0,True,49.0,True,20.0,True,inf,True
+8V90,2024-12-11,YOE,22,15,B,0.0,,new family,1.0,True,1.0,True,3.0,True,1.0,True,3.0,True,inf,False
+8VJ6,2024-06-05,A1AB5,249,91,B,0.0,,new family,4.0,True,1.0,True,75.0,True,3.0,True,12.0,True,3.0,True
+8VKU,2024-06-19,A1AC1,153,41,A,0.942,s900,seen family (held-out networks),6.0,True,5.0,True,30.5,True,4.0,True,4.0,True,inf,True
+8VQ3,2024-01-31,A1AC4,32,23,B,0.0,,new family,2.0,True,2.0,True,5.0,True,2.0,True,inf,True,inf,True
+8W2H,2024-09-11,FBP,231,72,A,0.684,s808,seen family (held-out networks),50.0,True,52.0,True,30.5,True,45.0,True,3.0,True,2.0,True
+8W49,2024-09-04,ICT,62,43,A,0.956,s726,seen family (held-out networks),1.0,True,1.0,True,3.0,True,1.0,True,inf,True,1.0,True
+8W4V,2024-04-17,Q9O,34,22,A,0.0,,new family,1.0,True,4.0,True,21.0,True,1.0,True,9.0,True,1.0,True
+8W6G,2024-04-17,VIJ,54,33,A,0.0,,new family,inf,True,inf,True,inf,True,inf,True,inf,True,inf,True
+8W9A,2024-04-17,UEX,99,88,A,0.0,,new family,1.0,True,1.0,True,25.0,True,2.0,True,1.0,True,1.0,True
+8X0E,2024-11-06,QUS,113,59,A,0.0,,new family,4.0,True,17.5,True,9.0,True,20.0,True,14.0,True,4.0,True
+8XAM,2024-02-28,XRH,52,34,A,0.963,s960,seen family (held-out networks),1.0,True,1.0,True,2.0,True,1.0,True,inf,True,3.0,True
+8XLR,2024-12-18,JGX,130,68,A,0.0,,new family,1.0,True,3.0,True,59.0,True,4.0,True,5.0,True,3.0,True
+8Y72,2025-08-06,VV9,81,29,F,0.721,s840,seen family (held-out networks),1.0,True,1.0,True,1.0,True,4.0,True,15.0,True,inf,True
+8YHX,2024-11-06,APR,655,51,H,0.0,,new family,3.0,True,6.0,True,28.0,True,inf,False,1.0,True,8.0,True
+8YKD,2025-08-13,AND,71,21,E,0.0,,new family,1.0,True,1.0,True,20.0,True,1.0,True,2.0,True,1.0,True
+9B2B,2025-08-27,A1AI0,25,16,A,0.949,s837,seen family (held-out networks),1.0,True,1.0,True,11.0,True,1.0,True,3.0,True,1.0,True
+9B96,2024-10-09,A1AJA,101,62,A,0.501,s930,seen family (held-out networks),1.0,True,1.0,True,12.0,True,5.0,True,3.0,True,4.0,True
+9BFC,2025-12-10,PHE,83,83,A,0.0,,new family,40.0,True,36.5,True,76.0,True,22.0,True,46.0,True,inf,True
+9BJA,2024-07-03,IHP,28,18,A,1.0,s520,seen family (held-out networks),1.0,True,2.5,True,1.0,True,2.0,True,1.0,True,1.0,True
+9BQI,2025-01-29,P6E,95,53,A,0.485,s955,seen family (held-out networks),1.0,True,1.0,True,7.0,True,1.0,True,13.0,True,1.0,True
+9CE8,2025-03-12,6V8,543,37,O,0.251,,new family,15.0,True,7.0,True,25.0,True,inf,False,8.0,True,inf,True
+9DH0,2025-03-05,A1BCU,148,46,A,1.0,s853,seen family (held-out networks),1.0,True,1.0,True,1.0,True,1.0,True,1.0,True,inf,True
+9DKW,2025-04-23,BO2,202,29,B,0.531,s331,seen family (held-out networks),6.0,True,3.0,True,3.0,True,3.0,True,3.0,True,1.0,True
+9DNM,2025-01-22,ODN,47,40,A,0.0,,new family,24.0,True,13.5,True,3.0,True,22.0,True,18.0,True,5.0,True
+9DQI,2025-04-16,DNA,155,60,D,0.0,,new family,3.0,True,16.0,True,30.0,True,10.0,True,6.0,True,2.0,True
+9DU7,2024-10-23,A1BCT,21,16,A,0.0,,new family,1.0,True,1.0,True,3.0,True,1.0,True,1.0,True,1.0,True
+9EAP,2025-05-07,CHO,104,42,C,0.0,,new family,38.0,True,33.0,True,30.0,True,28.0,True,18.0,True,inf,False
+9EBS,2025-01-29,A1BHF,80,44,C,0.299,,new family,1.0,True,1.0,True,35.0,True,2.0,True,5.0,True,2.0,True
+9EEH,2026-04-15,PAL,179,31,A,1.0,s24,seen family (held-out networks),1.0,True,8.0,True,1.0,True,18.0,True,1.0,True,1.0,True
+9EJZ,2025-08-13,A1BKS,73,30,F,0.303,s840,seen family (held-out networks),4.0,True,4.0,True,23.0,True,4.0,True,13.0,True,inf,True
+9EK0,2025-10-08,IXO,72,32,D,0.303,s840,seen family (held-out networks),1.0,True,2.0,True,1.0,True,2.0,True,1.0,True,1.0,True
+9EMA,2024-05-15,A1H5V,156,47,A,0.0,,new family,3.0,True,2.0,True,14.5,True,4.0,True,12.0,True,4.0,True
+9FVE,2024-11-06,SLB,320,31,T,0.0,,new family,3.0,True,6.5,True,6.0,True,inf,False,1.0,True,1.0,True
+9HFZ,2025-08-27,IMP,245,48,H,0.369,s80,seen family (held-out networks),17.0,True,31.0,True,29.0,True,38.0,True,1.0,True,inf,True
+9HGM,2025-08-27,A1IUL,53,35,A,0.0,,new family,1.0,True,1.0,True,22.0,True,1.0,True,1.0,True,inf,True
+9IBY,2025-12-03,A1I16,24,13,A,0.0,,new family,1.0,True,1.0,True,9.0,True,1.0,True,1.0,True,1.0,True
+9IIR,2025-04-23,YLI,78,32,A,0.265,,new family,1.0,True,1.0,True,16.0,True,2.0,True,4.0,True,1.0,True
+9IK1,2024-09-04,A1L2M,87,43,A,1.0,s955,seen family (held-out networks),2.0,True,1.0,True,39.0,True,2.0,True,15.0,True,inf,True
+9J2W,2025-06-04,A1EAH,58,35,B,0.0,,new family,1.0,True,4.0,True,1.0,True,1.0,True,1.0,True,1.0,True
+9KNA,2025-11-26,6Y3,17,12,A,0.0,,new family,2.0,True,2.0,True,5.0,True,1.0,True,5.0,True,inf,True
+9L60,2025-12-31,A1D6C,65,30,D,0.689,s840,seen family (held-out networks),11.0,True,5.0,True,13.0,True,3.0,True,7.0,True,3.0,True
+9L62,2026-01-07,XC9,65,40,B,0.0,,new family,2.0,True,1.0,True,32.0,True,3.0,True,4.0,True,3.0,True
+9L80,2025-12-31,DR7,111,33,E,0.287,,new family,23.0,True,20.0,True,12.0,True,22.0,True,17.0,True,inf,True
+9LHF,2025-11-26,A1ELW,31,17,A,0.0,,new family,1.0,True,1.0,True,1.0,True,1.0,True,5.0,True,1.0,True
+9LLG,2026-03-04,A1EKL,26,26,B,0.486,s840,seen family (held-out networks),1.0,True,3.0,True,21.0,True,1.0,True,1.0,True,1.0,True
+9LLH,2026-03-04,LDP,75,38,F,0.318,s840,seen family (held-out networks),2.0,True,4.0,True,2.0,True,8.0,True,1.0,True,inf,True
+9ME7,2025-11-26,MMA,50,15,A,0.0,,new family,7.0,True,6.5,True,2.0,True,13.0,True,1.0,True,2.0,True
+9MJP,2025-09-03,JT7,223,33,E,0.601,s331,seen family (held-out networks),8.0,True,8.0,True,15.0,True,7.0,True,5.0,True,3.0,True
+9MUL,2025-03-05,A1BRA,31,18,B,0.996,s614,seen family (held-out networks),1.0,True,1.0,True,7.0,True,1.0,True,1.0,True,inf,True
+9MZX,2025-05-28,A1BU4,43,24,A,0.342,s969,seen family (held-out networks),1.0,True,1.0,True,2.0,True,2.0,True,1.0,True,2.0,True
+9N6G,2025-08-13,A1BWA,45,29,B,0.934,s969,seen family (held-out networks),1.0,True,1.0,True,19.0,True,1.0,True,1.0,True,inf,True
+9O1S,2026-02-11,47B,29,29,A,0.0,,new family,28.0,True,24.5,True,21.0,True,28.0,True,15.0,True,inf,True
+9OGB,2025-11-26,V6A,130,103,A,0.0,,new family,1.0,True,1.0,True,89.0,True,2.0,True,3.0,True,1.0,True
+9OGC,2025-11-26,K85,96,70,A,0.0,,new family,1.0,True,1.0,True,44.0,True,1.0,True,3.0,True,1.0,True
+9OGN,2025-11-26,A1CBD,98,86,C,0.0,,new family,3.0,True,2.0,True,79.0,True,5.0,True,51.0,True,2.0,True
+9OUK,2025-12-03,A1CEK,97,44,B,0.0,,new family,3.0,True,2.0,True,36.0,True,4.0,True,5.0,True,3.0,True
+9OVU,2026-04-08,FWF,300,102,B,0.0,,new family,1.0,True,2.0,True,89.0,True,12.0,True,inf,True,9.0,True
+9OX9,2025-08-13,JDP,267,73,A,0.854,s900,seen family (held-out networks),4.0,True,3.0,True,53.0,True,4.0,True,13.0,True,4.0,True
+9P0Q,2026-02-04,A1CFK,170,30,A,0.0,,new family,12.0,True,4.0,True,14.0,True,3.0,True,inf,True,1.0,True
+9PKW,2026-01-07,SY9,125,46,A,0.905,s114,seen family (held-out networks),1.0,True,1.0,True,39.0,True,1.0,True,inf,True,inf,True
+9PVN,2026-08-05,A1AE5,125,40,A,0.563,s182,seen family (held-out networks),2.0,True,1.0,True,39.0,True,4.0,True,9.0,True,1.0,True
+9PXR,2026-08-12,A1AE5,152,49,B,0.559,s182,seen family (held-out networks),2.0,True,2.0,True,49.0,True,2.0,True,7.0,True,1.0,True
+9Q0F,2026-08-26,A1CNF,27,26,A,0.319,s840,seen family (held-out networks),1.0,True,1.0,True,2.0,True,1.0,True,12.0,True,inf,True
+9RCC,2025-09-03,LBV,79,48,A,0.0,,new family,1.0,True,1.0,True,38.0,True,1.0,True,1.0,True,1.0,True
+9RHG,2025-12-24,A1JGQ,59,33,B,0.321,s840,seen family (held-out networks),1.0,True,1.0,True,1.0,True,8.0,True,1.0,True,1.0,True
+9SIQ,2026-02-11,A1JN7,163,56,E,0.466,s114,seen family (held-out networks),27.0,True,12.0,True,1.0,True,34.0,True,inf,True,inf,True
+9U4S,2025-11-12,A1EN5,42,26,A,0.0,,new family,1.0,True,1.0,True,12.0,True,1.0,True,3.0,True,1.0,True
+9VUL,2026-05-27,A1EF9,132,114,E,0.0,,new family,1.0,True,1.0,True,105.0,True,1.0,True,68.0,True,1.0,True
+9VUM,2026-05-27,A1EF9,101,85,E,0.0,,new family,7.0,True,2.0,True,22.5,True,3.0,True,55.0,True,1.0,True
+9W4Q,2026-08-05,A1EU3,157,50,B,0.899,s581,seen family (held-out networks),1.0,True,1.0,True,17.0,True,1.0,True,27.0,True,1.0,True
+9WDA,2026-04-01,TA1,61,35,B,0.0,,new family,23.0,True,9.5,True,30.0,True,7.0,True,18.5,True,inf,True
+9XDQ,2026-07-08,A1D6B,72,26,A,1.0,s840,seen family (held-out networks),15.0,True,9.0,True,7.0,True,11.0,True,8.0,True,inf,True
+9XN2,2026-09-30,A1E0Y,66,25,E,0.0,,new family,1.0,True,1.0,True,4.0,True,1.0,True,7.0,True,1.0,True
+9XN3,2026-09-30,A1E0Y,74,28,E,0.338,s840,seen family (held-out networks),1.0,True,1.0,True,4.0,True,1.0,True,10.0,True,1.0,True
+9XN4,2026-09-30,A1E0Y,75,30,E,0.382,s840,seen family (held-out networks),1.0,True,1.0,True,24.0,True,1.0,True,9.0,True,1.0,True
+9Y5S,2026-07-08,A1CSS,303,49,D,0.0,,new family,3.0,True,2.0,True,32.0,True,7.0,True,inf,True,3.0,True
+9YDQ,2025-12-10,A1CVG,67,27,F,1.0,s840,seen family (held-out networks),17.0,True,9.0,True,2.0,True,9.0,True,10.0,True,4.0,True
+9YIC,2025-10-15,A1CXF,12,12,B,0.0,,new family,1.0,True,1.0,True,9.0,True,1.0,True,inf,True,inf,True
+9Z2D,2026-01-28,A1CZQ,158,30,B,0.0,,new family,1.0,True,2.0,True,28.0,True,1.0,True,inf,True,inf,True
+9ZPW,2026-01-14,PCG,148,61,A,0.0,,new family,1.0,True,5.0,True,38.0,True,19.0,True,1.0,True,3.0,True
+9ZS0,2026-08-26,A1C34,149,49,A,1.0,s182,seen family (held-out networks),14.0,True,2.5,True,40.0,True,4.0,True,5.0,True,8.0,True

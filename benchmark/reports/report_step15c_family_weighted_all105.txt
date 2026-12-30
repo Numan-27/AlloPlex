@@ -1,0 +1,29 @@
+FAMILY-WEIGHTED TIME-SPLIT REPORT (chain-matched)
+source: step15c_tools_chainmatched.csv  (105 complexes)
+
+excluded 0 complexes; 105 remain
+families: 81 (nearest_training_family, blank -> pdb_id)
+
+TOP-1 and TOP-3, family-weighted mean [95% family bootstrap, 2000 resamples]
+  complex-weighted shown alongside for comparison with the older report
+  method                          Top-1                  Top-3
+  alloplex       0.484 [0.379, 0.593]  0.622 [0.522, 0.726]   (complex: 0.486 / 0.638)
+  druggability   0.418 [0.320, 0.521]  0.614 [0.509, 0.716]   (complex: 0.419 / 0.619)
+  fpocket        0.108 [0.046, 0.175]  0.207 [0.126, 0.295]   (complex: 0.124 / 0.238)
+  apop           0.347 [0.249, 0.446]  0.541 [0.436, 0.648]   (complex: 0.343 / 0.543)
+  deepallo       0.240 [0.148, 0.338]  0.349 [0.248, 0.452]   (complex: 0.248 / 0.343)
+  p2rank         0.353 [0.252, 0.451]  0.556 [0.453, 0.658]   (complex: 0.362 / 0.543)
+
+PAIRED DIFFERENCES, AlloPlex minus each method, family-weighted
+  a method that produced nothing for a complex is charged a miss,
+  which is the as-delivered rule used throughout the paper
+  vs druggability    Top-1 +0.066 [-0.019, +0.152]   Top-3 +0.008 [-0.087, +0.100] 
+  vs fpocket         Top-1 +0.376 [+0.277, +0.481]*  Top-3 +0.415 [+0.296, +0.535]*
+  vs apop            Top-1 +0.136 [+0.046, +0.233]*  Top-3 +0.081 [-0.021, +0.182] 
+  vs deepallo        Top-1 +0.243 [+0.136, +0.348]*  Top-3 +0.273 [+0.165, +0.378]*
+  vs p2rank          Top-1 +0.131 [+0.013, +0.241]*  Top-3 +0.066 [-0.057, +0.185] 
+      * interval excludes zero
+
+BY FAMILY STATUS
+  new family                         n= 55 fams= 55  Top-1: alloplex 0.436, druggability 0.364, fpocket 0.055, apop 0.309, deepallo 0.200, p2rank 0.327
+  seen family (held-out networks)    n= 50 fams= 26  Top-1: alloplex 0.583, druggability 0.533, fpocket 0.220, apop 0.428, deepallo 0.325, p2rank 0.408

@@ -1,0 +1,53 @@
+STEP 15J: orthosteric supervision, tag w20, repeats [0, 1, 2]
+baseline is step 15a (same folds, same seeds, no orthosteric supervision)
+
+DISCRIMINATION: allosteric site ranked above a competing ligand site (chance 0.5)
+  baseline     0.484 [0.417, 0.553] family-weighted, 0.541 over 431 structures
+  w20          0.566 [0.496, 0.633] family-weighted, 0.613 over 431 structures
+  paired change:
+    discrimination                     +0.081 [+0.035, +0.131]  *   n=431 structures
+
+DISCRIMINATION BY STRUCTURE PROVENANCE
+     partner = the modulator was never present in this structure.
+     stripped = a holo structure with the modulator removed, so the pocket may keep its
+     imprint. The partner half is the honest test of whether the supervision transfers.
+
+  partner: 190 structures in 129 families
+    baseline     0.440 [0.361, 0.518] family-weighted, 0.447 over 190 structures
+    w20          0.538 [0.460, 0.616] family-weighted, 0.526 over 190 structures
+    discrimination on partner          +0.098 [+0.037, +0.161]  *   n=190 structures
+
+  stripped: 241 structures in 75 families
+    baseline     0.567 [0.466, 0.657] family-weighted, 0.614 over 241 structures
+    w20          0.634 [0.537, 0.724] family-weighted, 0.680 over 241 structures
+    discrimination on stripped         +0.067 [+0.007, +0.134]  *   n=241 structures
+
+AS-DELIVERED (strict convention): what the supervision costs in ranking accuracy
+  baseline     hit@1 0.333 family-weighted, 0.438 per structure
+  baseline     hit@3 0.527 family-weighted, 0.617 per structure
+  w20          hit@1 0.308 family-weighted, 0.413 per structure
+  w20          hit@3 0.519 family-weighted, 0.593 per structure
+  paired change:
+    hit@1                              -0.025 [-0.059, +0.011]   n=1079 structures
+    hit@3                              -0.009 [-0.039, +0.022]   n=1079 structures
+
+AS-DELIVERED BY STRUCTURE PROVENANCE: what the supervision costs on each half
+
+  partner: 375 structures in 200 families
+    baseline     hit@1 0.313 family-weighted, 0.347 per structure
+    baseline     hit@3 0.503 family-weighted, 0.536 per structure
+    w20          hit@1 0.278 family-weighted, 0.296 per structure
+    w20          hit@3 0.511 family-weighted, 0.515 per structure
+    hit@1 on partner                   -0.035 [-0.078, +0.006]   n=375 structures
+    hit@3 on partner                   +0.009 [-0.024, +0.041]   n=375 structures
+
+  stripped: 704 structures in 120 families
+    baseline     hit@1 0.377 family-weighted, 0.487 per structure
+    baseline     hit@3 0.596 family-weighted, 0.661 per structure
+    w20          hit@1 0.386 family-weighted, 0.476 per structure
+    w20          hit@3 0.555 family-weighted, 0.635 per structure
+    hit@1 on stripped                  +0.009 [-0.041, +0.058]   n=704 structures
+    hit@3 on stripped                  -0.041 [-0.087, +0.002]   n=704 structures
+
+Read the two blocks together: supervision that improves discrimination while costing little ranking
+accuracy is a gain; one that trades a large fall in hit@1 for a small rise in discrimination is not.

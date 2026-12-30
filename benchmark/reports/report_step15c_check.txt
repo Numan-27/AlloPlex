@@ -1,0 +1,21 @@
+WHAT IS ON DISK
+  time-split structures    /home/yousaf/allosite/processed/newset/structures  -> 407 folders
+  AlphaFold models         /home/yousaf/allosite/processed/alphafold_ext/models  -> 100 folders
+  AlphaFold inputs         /home/yousaf/allosite/processed/alphafold_ext/inputs  -> 0 folders
+  processed/newset/results.csv: 105 rows; columns ['pdb_id', 'release', 'modulator', 'title', 'doi', 'n_chains', 'n_pockets', 'identity_to_training', 'nearest_training_family', 'family_status', 'networks', 'rank_alloplex']
+  processed/newset/built.csv: 413 rows; columns ['pdb_id', 'release', 'method', 'resolution', 'title', 'citation', 'doi', 'uniprot', 'ligands', 'modulator', 'modulator_name', 'status']
+  processed/alphafold_ext/results.csv: 104 rows; columns ['pdb_id', 'site_id', 'family', 'kind', 'fold', 'rank_exp', 'rank_af', 'n_pockets_exp', 'n_pockets_af', 'site_plddt', 'iptm', 'model_file']
+
+EXISTING TOOL RESULTS
+  /home/yousaf/allosite/processed/dataset_v2/tools/results: ['apop.json', 'deepallo.json', 'p2rank.json', 'passer.json']
+  manifest.csv: 1108 keys, sets {'holo': 711, 'partner': 397}
+
+WHAT WOULD BE EXPORTED
+  newset: 105 chains from built.csv (residue column 'residues_assembly'), restricted to the 105 complexes in results.csv (from 406 built candidates)
+    newset__10AD__D  <- /home/yousaf/allosite/processed/newset/structures/10AD/stripped.pdb  [found]
+    newset__21DU__E  <- /home/yousaf/allosite/processed/newset/structures/21DU/stripped.pdb  [found]
+    newset__26XC__C  <- /home/yousaf/allosite/processed/newset/structures/26XC/stripped.pdb  [found]
+  af: 101 chains over 100 complexes (0 sites whose chain is absent from the recorded order)
+    af__11BG__A  <- /home/yousaf/allosite/processed/alphafold_ext/models/fold_11bg/fold_11bg_model_0.cif  [found]
+    af__1DKU__A  <- /home/yousaf/allosite/processed/alphafold_ext/models/fold_1dku/fold_1dku_model_0.cif  [found]
+    af__1ECB__A  <- /home/yousaf/allosite/processed/alphafold_ext/models/fold_1ecb/fold_1ecb_model_0.cif  [found]

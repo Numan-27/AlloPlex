@@ -1,0 +1,5 @@
+newset: 105 chains from built.csv (residue column 'residues_assembly'), restricted to the 105 complexes in results.csv (from 406 built candidates)
+af: 101 chains over 100 complexes (0 sites whose chain is absent from the recorded order)
+exported 206 chains: newset 105, af 101
+wrote /home/yousaf/allosite/processed/dataset_v2/tools/tools_input_step15c.tar.gz
+Copy it to the tools server, run the four tools as before, and bring back the JSONs into /home/yousaf/allosite/processed/dataset_v2/tools/results named so they do not overwrite the main-benchmark ones (deepallo_step15c.json and so on).

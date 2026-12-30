@@ -1,0 +1,23 @@
+Data licence
+============
+
+The derived data in this repository (benchmark/) and the files archived on
+Zenodo under DOI 10.5281/zenodo.23762080 are made available under the Creative
+Commons Attribution 4.0 International Licence (CC BY 4.0).
+
+  Summary:   https://creativecommons.org/licenses/by/4.0/
+  Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to share and adapt this data for any purpose, including
+commercially, provided you give appropriate credit.
+
+Please cite the AlloPlex paper together with the sources the data derive from:
+
+  Allosteric Database (ASD), release 2023
+    He J. et al. (2024) Nucleic Acids Research 52:D376-D383
+  AlloBench
+    Maity D., Qiao B. (2025) ACS Omega 10:17973-17982
+  Structures from the RCSB Protein Data Bank (https://www.rcsb.org)
+
+The source code in this repository is licensed separately, under the MIT
+licence; see LICENSE.

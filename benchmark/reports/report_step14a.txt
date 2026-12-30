@@ -1,0 +1,7 @@
+PRIMARY sites scored in both runs: 2349; strict groups 209 (paper families 259)
+  paper families (30 % identity)   Top-1 0.432 [0.320, 0.532]  Top-3 0.573  site AUROC 0.848
+  strict groups                    Top-1 0.425 [0.322, 0.514]  Top-3 0.569  site AUROC 0.846
+  strict minus paper families: Top-1 -0.006 [-0.045, +0.027]  (bootstrap over strict groups)
+  sites in merged families     n=  854: Top-1 paper 0.463, strict 0.440, difference -0.022
+  sites in unmerged families   n= 1495: Top-1 paper 0.414, strict 0.417, difference +0.003
+(same seeds, architecture and inner-validation rule in both runs; only the grouping of families differs)

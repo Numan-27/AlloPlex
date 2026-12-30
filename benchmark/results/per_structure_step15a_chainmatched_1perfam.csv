@@ -1,0 +1,3673 @@
+set,pdb_id,family,n_sites,hit1,hit3,method,convention,chain_matched
+partner,1CEV,s469,3,0,1,AlloPlex,strict,1
+partner,1BR2,s359,2,0,0,AlloPlex,strict,1
+partner,1A49,s581,2,0,0,AlloPlex,strict,1
+partner,1G94,s513,1,0,0,AlloPlex,strict,1
+partner,1BSR,s256,1,0,1,AlloPlex,strict,1
+partner,1H7B,s223,4,0,0,AlloPlex,strict,1
+partner,1IIN,s454,1,1,1,AlloPlex,strict,1
+partner,1KGI,s459,1,1,1,AlloPlex,strict,1
+partner,1KMO,s95,3,0,0,AlloPlex,strict,1
+partner,1KY8,s137,7,0,0,AlloPlex,strict,1
+partner,1LDB,s172,2,0,1,AlloPlex,strict,1
+partner,1MJN,s721,6,0,0,AlloPlex,strict,1
+partner,1HW1,s468,1,1,1,AlloPlex,strict,1
+partner,1LLQ,s182,1,0,1,AlloPlex,strict,1
+partner,1PYY,s605,1,0,0,AlloPlex,strict,1
+partner,1QX2,s522,3,0,1,AlloPlex,strict,1
+partner,1OS8,s398,2,0,0,AlloPlex,strict,1
+partner,1R1U,s337,1,0,0,AlloPlex,strict,1
+partner,1SXV,s545,2,1,1,AlloPlex,strict,1
+partner,1TX2,s475,4,0,0,AlloPlex,strict,1
+partner,1U7G,s564,1,0,0,AlloPlex,strict,1
+partner,1Q06,s618,1,0,1,AlloPlex,strict,1
+partner,1E5X,s227,1,0,0,AlloPlex,strict,1
+partner,1WPT,s160,3,0,1,AlloPlex,strict,1
+partner,1XOZ,s744,1,1,1,AlloPlex,strict,1
+partner,1Z0N,s17,2,0,0,AlloPlex,strict,1
+partner,1F9N,s326,1,1,1,AlloPlex,strict,1
+partner,1Z8O,s76,2,0,1,AlloPlex,strict,1
+partner,1YGY,s195,1,1,1,AlloPlex,strict,1
+partner,2A65,s413,4,1,1,AlloPlex,strict,1
+partner,2B5T,s812,7,0,0,AlloPlex,strict,1
+partner,2I1Q,s435,2,1,1,AlloPlex,strict,1
+partner,2I87,s77,1,0,0,AlloPlex,strict,1
+partner,2AIR,s24,27,0,1,AlloPlex,strict,1
+partner,2NW9,s228,1,0,1,AlloPlex,strict,1
+partner,2O3E,s473,1,0,1,AlloPlex,strict,1
+partner,2O6I,s382,2,0,1,AlloPlex,strict,1
+partner,2OB3,s187,1,0,0,AlloPlex,strict,1
+partner,2PFK,s808,1,1,1,AlloPlex,strict,1
+partner,2NXW,s189,2,0,0,AlloPlex,strict,1
+partner,2P2D,s181,2,0,1,AlloPlex,strict,1
+partner,2PUW,s458,3,0,0,AlloPlex,strict,1
+partner,2QXF,s378,1,0,0,AlloPlex,strict,1
+partner,2V0H,s115,1,0,0,AlloPlex,strict,1
+partner,2W72,s807,17,0,0,AlloPlex,strict,1
+partner,2W93,s204,2,1,1,AlloPlex,strict,1
+partner,2ZRJ,s214,1,0,0,AlloPlex,strict,1
+partner,3AOV,s889,1,0,0,AlloPlex,strict,1
+partner,3D0S,s969,4,1,1,AlloPlex,strict,1
+partner,2Q3E,s853,2,1,1,AlloPlex,strict,1
+partner,3E6D,s381,4,1,1,AlloPlex,strict,1
+partner,2XAP,s219,2,1,1,AlloPlex,strict,1
+partner,3GLK,s365,1,0,1,AlloPlex,strict,1
+partner,3GH0,s771,3,1,1,AlloPlex,strict,1
+partner,3EZW,s138,1,0,0,AlloPlex,strict,1
+partner,3K8U,s549,1,0,0,AlloPlex,strict,1
+partner,3LGI,s258,2,0,0,AlloPlex,strict,1
+partner,3N1C,s193,2,0,0,AlloPlex,strict,1
+partner,3N4I,s248,1,0,0,AlloPlex,strict,1
+partner,3NT1,s332,3,1,1,AlloPlex,strict,1
+partner,3P7L,s162,1,0,0,AlloPlex,strict,1
+partner,3PID,s376,1,0,0,AlloPlex,strict,1
+partner,3U9W,s925,1,0,0,AlloPlex,strict,1
+partner,3V7D,s334,1,0,0,AlloPlex,strict,1
+partner,3X1J,s560,2,1,1,AlloPlex,strict,1
+partner,3ZG5,s472,2,1,1,AlloPlex,strict,1
+partner,3WG9,s606,1,1,1,AlloPlex,strict,1
+partner,3ZOU,s601,1,0,0,AlloPlex,strict,1
+partner,45PC,s349,1,1,1,AlloPlex,strict,1
+partner,4AFY,s383,1,1,1,AlloPlex,strict,1
+partner,4AVA,s379,2,0,1,AlloPlex,strict,1
+partner,4BNW,s397,16,1,1,AlloPlex,strict,1
+partner,4CLF,s935,16,1,1,AlloPlex,strict,1
+partner,4ETX,s443,3,0,1,AlloPlex,strict,1
+partner,4F29,s614,3,0,0,AlloPlex,strict,1
+partner,3UOA,s927,1,0,0,AlloPlex,strict,1
+partner,4FOI,s714,3,0,1,AlloPlex,strict,1
+partner,4G63,s503,1,0,0,AlloPlex,strict,1
+partner,4GMU,s533,1,0,1,AlloPlex,strict,1
+partner,4FDZ,s532,1,0,0,AlloPlex,strict,1
+partner,4GZC,s610,1,0,0,AlloPlex,strict,1
+partner,4BKX,s887,1,0,0,AlloPlex,strict,1
+partner,4NAI,s319,9,0,0,AlloPlex,strict,1
+partner,4P9E,s82,2,0,0,AlloPlex,strict,1
+partner,4NCZ,s530,2,1,1,AlloPlex,strict,1
+partner,4JAD,s68,3,0,0,AlloPlex,strict,1
+partner,4PXD,s457,1,0,0,AlloPlex,strict,1
+partner,4QEK,s546,2,0,0,AlloPlex,strict,1
+partner,4U3E,s539,1,0,1,AlloPlex,strict,1
+partner,4WWF,s440,2,1,1,AlloPlex,strict,1
+partner,4XD0,s597,1,0,1,AlloPlex,strict,1
+partner,4YSE,s364,3,0,0,AlloPlex,strict,1
+partner,4ZSB,s442,4,0,1,AlloPlex,strict,1
+partner,4YI9,s215,2,0,0,AlloPlex,strict,1
+partner,4W82,s866,1,0,0,AlloPlex,strict,1
+partner,5CG5,s822,25,1,1,AlloPlex,strict,1
+partner,5DEC,s534,1,0,0,AlloPlex,strict,1
+partner,5DK4,s235,6,1,1,AlloPlex,strict,1
+partner,5F6E,s971,2,0,0,AlloPlex,strict,1
+partner,5E4H,s386,4,0,0,AlloPlex,strict,1
+partner,5FTG,s928,1,0,0,AlloPlex,strict,1
+partner,5J71,s754,5,1,1,AlloPlex,strict,1
+partner,5JWA,s548,1,0,0,AlloPlex,strict,1
+partner,5NAK,s579,1,0,1,AlloPlex,strict,1
+partner,5NZG,s574,3,0,0,AlloPlex,strict,1
+partner,5T46,s821,3,0,0,AlloPlex,strict,1
+partner,5KYC,s850,2,1,1,AlloPlex,strict,1
+partner,5VCC,s666,1,0,0,AlloPlex,strict,1
+partner,5WO7,s612,1,0,0,AlloPlex,strict,1
+partner,5X12,s591,3,0,1,AlloPlex,strict,1
+partner,5YK9,s623,2,0,0,AlloPlex,strict,1
+partner,5UE3,s965,1,0,0,AlloPlex,strict,1
+partner,6CGM,s586,2,0,1,AlloPlex,strict,1
+partner,6BRG,s616,2,1,1,AlloPlex,strict,1
+partner,6D2M,s625,1,0,1,AlloPlex,strict,1
+partner,6CZL,s593,1,1,1,AlloPlex,strict,1
+partner,6EXM,s396,1,1,1,AlloPlex,strict,1
+partner,6GPK,s975,1,0,1,AlloPlex,strict,1
+partner,6HL7,s585,1,1,1,AlloPlex,strict,1
+partner,6MWD,s558,4,1,1,AlloPlex,strict,1
+partner,6NRH,s990,1,1,1,AlloPlex,strict,1
+partner,6LVS,s979,1,0,1,AlloPlex,strict,1
+partner,6R8U,s10,1,0,0,AlloPlex,strict,1
+partner,6T7K,s544,2,0,0,AlloPlex,strict,1
+partner,6TLE,s984,34,0,0,AlloPlex,strict,1
+partner,6R29,s320,2,0,0,AlloPlex,strict,1
+partner,6TN1,s976,1,0,0,AlloPlex,strict,1
+partner,6AM7,s234,1,1,1,AlloPlex,strict,1
+partner,6X88,s190,1,1,1,AlloPlex,strict,1
+partner,6Z4N,s186,1,0,0,AlloPlex,strict,1
+partner,7AIS,s9,5,1,1,AlloPlex,strict,1
+partner,7BES,s244,1,0,1,AlloPlex,strict,1
+partner,7BRI,s161,3,1,1,AlloPlex,strict,1
+partner,7FQI,s961,4,0,0,AlloPlex,strict,1
+partner,7G2W,s578,3,1,1,AlloPlex,strict,1
+partner,7KKG,s89,2,0,1,AlloPlex,strict,1
+partner,7LKL,s232,21,1,1,AlloPlex,strict,1
+partner,7L6Q,s519,1,0,0,AlloPlex,strict,1
+partner,7RWG,s960,1,1,1,AlloPlex,strict,1
+partner,7UE7,s741,1,1,1,AlloPlex,strict,1
+partner,7UZ1,s620,1,1,1,AlloPlex,strict,1
+partner,7WJV,s113,14,0,0,AlloPlex,strict,1
+partner,8CCW,s959,1,1,1,AlloPlex,strict,1
+partner,8E0S,s2,1,0,1,AlloPlex,strict,1
+partner,8E1A,s861,21,0,1,AlloPlex,strict,1
+partner,8FV9,s75,1,0,0,AlloPlex,strict,1
+partner,8E71,s331,1,0,0,AlloPlex,strict,1
+partner,8GRG,s973,3,0,0,AlloPlex,strict,1
+partner,8PDD,s589,2,1,1,AlloPlex,strict,1
+partner,8RZ9,s937,5,1,1,AlloPlex,strict,1
+partner,8SHR,s888,4,0,0,AlloPlex,strict,1
+partner,8SLB,s390,3,0,0,AlloPlex,strict,1
+partner,9EZ2,s882,1,0,0,AlloPlex,strict,1
+partner,9FOH,s873,2,0,1,AlloPlex,strict,1
+partner,9GP4,s977,1,1,1,AlloPlex,strict,1
+partner,9GTW,s899,1,0,0,AlloPlex,strict,1
+partner,9JIT,s831,3,0,1,AlloPlex,strict,1
+partner,9HCO,s717,2,1,1,AlloPlex,strict,1
+partner,9IK6,s769,13,1,1,AlloPlex,strict,1
+partner,9LBD,s114,10,1,1,AlloPlex,strict,1
+partner,9UX4,s955,1,1,1,AlloPlex,strict,1
+partner,9UKS,s286,3,0,0,AlloPlex,strict,1
+partner,6S8Q,s963,2,0,1,AlloPlex,strict,1
+partner,7VDA,s134,4,0,0,AlloPlex,strict,1
+partner,1RYP,s525,1,0,0,AlloPlex,strict,1
+stripped,1AO0,s15,1,1,1,AlloPlex,strict,1
+stripped,1B4K,s348,1,0,0,AlloPlex,strict,1
+stripped,1DKU,s749,1,1,1,AlloPlex,strict,1
+stripped,1FAP,s939,1,1,1,AlloPlex,strict,1
+stripped,1EXV,s709,2,1,1,AlloPlex,strict,1
+stripped,1FX2,s460,1,0,1,AlloPlex,strict,1
+stripped,1FIY,s191,1,0,0,AlloPlex,strict,1
+stripped,1I1Q,s21,1,1,1,AlloPlex,strict,1
+stripped,1IQ5,s652,1,0,0,AlloPlex,strict,1
+stripped,1I2D,s28,1,1,1,AlloPlex,strict,1
+stripped,1L5G,s719,1,0,0,AlloPlex,strict,1
+stripped,1MSV,s637,1,0,1,AlloPlex,strict,1
+stripped,1NJJ,s389,1,0,0,AlloPlex,strict,1
+stripped,1NE7,s117,1,0,1,AlloPlex,strict,1
+stripped,1QQA,s281,1,1,1,AlloPlex,strict,1
+stripped,1UM8,s314,1,0,0,AlloPlex,strict,1
+stripped,1PCQ,s147,1,1,1,AlloPlex,strict,1
+stripped,1W25,s394,1,0,0,AlloPlex,strict,1
+stripped,1T36,s60,2,0,0,AlloPlex,strict,1
+stripped,1XJF,s220,1,1,1,AlloPlex,strict,1
+stripped,1XTU,s246,1,1,1,AlloPlex,strict,1
+stripped,2EWN,s39,1,1,1,AlloPlex,strict,1
+stripped,2HH7,s474,1,0,1,AlloPlex,strict,1
+stripped,2J0X,s358,1,0,1,AlloPlex,strict,1
+stripped,2JFN,s270,1,0,1,AlloPlex,strict,1
+stripped,2NS8,s368,1,0,1,AlloPlex,strict,1
+stripped,2ORO,s387,1,1,1,AlloPlex,strict,1
+stripped,2PBK,s354,1,0,0,AlloPlex,strict,1
+stripped,2QMX,s199,1,1,1,AlloPlex,strict,1
+stripped,2RDE,s521,1,1,1,AlloPlex,strict,1
+stripped,2RD5,s184,1,0,0,AlloPlex,strict,1
+stripped,2VPR,s374,1,1,1,AlloPlex,strict,1
+stripped,3ALO,s819,1,0,1,AlloPlex,strict,1
+stripped,3AV0,s423,1,1,1,AlloPlex,strict,1
+stripped,3B1U,s930,2,0,0,AlloPlex,strict,1
+stripped,3CDE,s301,1,0,0,AlloPlex,strict,1
+stripped,3F6H,s336,1,0,0,AlloPlex,strict,1
+stripped,3HNF,s602,1,0,1,AlloPlex,strict,1
+stripped,3KH5,s19,1,1,1,AlloPlex,strict,1
+stripped,3LC6,s414,1,1,1,AlloPlex,strict,1
+stripped,3MWB,s200,1,1,1,AlloPlex,strict,1
+stripped,3PA8,s520,1,0,1,AlloPlex,strict,1
+stripped,3V4F,s854,1,0,0,AlloPlex,strict,1
+stripped,3WMG,s583,1,0,0,AlloPlex,strict,1
+stripped,3ZQF,s369,1,1,1,AlloPlex,strict,1
+stripped,3ZQG,s370,1,1,1,AlloPlex,strict,1
+stripped,3ZQH,s371,1,1,1,AlloPlex,strict,1
+stripped,4BQH,s116,1,0,1,AlloPlex,strict,1
+stripped,4CFH,s970,1,0,0,AlloPlex,strict,1
+stripped,4EJF,s654,1,0,0,AlloPlex,strict,1
+stripped,4FKZ,s238,1,0,0,AlloPlex,strict,1
+stripped,4H36,s905,1,0,0,AlloPlex,strict,1
+stripped,4H39,s903,1,1,1,AlloPlex,strict,1
+stripped,4GVL,s461,1,0,0,AlloPlex,strict,1
+stripped,4H3B,s904,1,0,1,AlloPlex,strict,1
+stripped,4JA8,s726,1,1,1,AlloPlex,strict,1
+stripped,4JN4,s417,1,0,0,AlloPlex,strict,1
+stripped,4JKT,s416,1,1,1,AlloPlex,strict,1
+stripped,4MBS,s63,1,0,0,AlloPlex,strict,1
+stripped,4O3T,s154,1,0,0,AlloPlex,strict,1
+stripped,4O3U,s155,1,0,0,AlloPlex,strict,1
+stripped,4OV4,s624,1,1,1,AlloPlex,strict,1
+stripped,4P86,s577,1,0,0,AlloPlex,strict,1
+stripped,4P02,s395,1,0,0,AlloPlex,strict,1
+stripped,4Q9O,s505,1,1,1,AlloPlex,strict,1
+stripped,4QPL,s940,1,0,1,AlloPlex,strict,1
+stripped,4RW6,s542,1,0,0,AlloPlex,strict,1
+stripped,4TVG,s500,1,0,0,AlloPlex,strict,1
+stripped,5AA4,s562,1,0,1,AlloPlex,strict,1
+stripped,4ZHT,s773,1,0,0,AlloPlex,strict,1
+stripped,5CRL,s563,1,0,1,AlloPlex,strict,1
+stripped,4YPL,s619,1,0,0,AlloPlex,strict,1
+stripped,4Z87,s80,3,0,1,AlloPlex,strict,1
+stripped,5DIG,s837,1,1,1,AlloPlex,strict,1
+stripped,5FII,s742,1,0,1,AlloPlex,strict,1
+stripped,5HTB,s989,1,0,0,AlloPlex,strict,1
+stripped,5HTC,s988,1,0,1,AlloPlex,strict,1
+stripped,5IWD,s547,1,0,0,AlloPlex,strict,1
+stripped,5HUD,s598,1,0,0,AlloPlex,strict,1
+stripped,5J94,s820,1,0,0,AlloPlex,strict,1
+stripped,5J6F,s518,1,1,1,AlloPlex,strict,1
+stripped,5K5M,s573,1,0,1,AlloPlex,strict,1
+stripped,5KGW,s306,1,1,1,AlloPlex,strict,1
+stripped,5KLQ,s540,1,0,0,AlloPlex,strict,1
+stripped,5LM4,s901,1,0,0,AlloPlex,strict,1
+stripped,5FTJ,s900,1,0,1,AlloPlex,strict,1
+stripped,5O2D,s966,1,1,1,AlloPlex,strict,1
+stripped,5NPP,s567,1,1,1,AlloPlex,strict,1
+stripped,5OLK,s587,1,1,1,AlloPlex,strict,1
+stripped,5U7O,s556,1,1,1,AlloPlex,strict,1
+stripped,5W40,s553,1,0,0,AlloPlex,strict,1
+stripped,5W6Y,s504,1,0,1,AlloPlex,strict,1
+stripped,5X7D,s840,1,0,1,AlloPlex,strict,1
+stripped,6BMU,s753,2,1,1,AlloPlex,strict,1
+partner,1CEV,s469,3,1,1,fpocket druggability,strict,1
+partner,1BR2,s359,2,0,0,fpocket druggability,strict,1
+partner,1A49,s581,2,0,0,fpocket druggability,strict,1
+partner,1G94,s513,1,0,0,fpocket druggability,strict,1
+partner,1BSR,s256,1,1,1,fpocket druggability,strict,1
+partner,1H7B,s223,4,0,0,fpocket druggability,strict,1
+partner,1IIN,s454,1,1,1,fpocket druggability,strict,1
+partner,1KGI,s459,1,1,1,fpocket druggability,strict,1
+partner,1KMO,s95,3,0,0,fpocket druggability,strict,1
+partner,1KY8,s137,7,0,0,fpocket druggability,strict,1
+partner,1LDB,s172,2,0,0,fpocket druggability,strict,1
+partner,1MJN,s721,6,0,1,fpocket druggability,strict,1
+partner,1HW1,s468,1,0,1,fpocket druggability,strict,1
+partner,1LLQ,s182,1,0,0,fpocket druggability,strict,1
+partner,1PYY,s605,1,0,0,fpocket druggability,strict,1
+partner,1QX2,s522,3,0,1,fpocket druggability,strict,1
+partner,1OS8,s398,2,0,0,fpocket druggability,strict,1
+partner,1R1U,s337,1,0,0,fpocket druggability,strict,1
+partner,1SXV,s545,2,1,1,fpocket druggability,strict,1
+partner,1TX2,s475,4,1,1,fpocket druggability,strict,1
+partner,1U7G,s564,1,0,0,fpocket druggability,strict,1
+partner,1Q06,s618,1,0,1,fpocket druggability,strict,1
+partner,1E5X,s227,1,0,0,fpocket druggability,strict,1
+partner,1WPT,s160,3,0,1,fpocket druggability,strict,1
+partner,1XOZ,s744,1,1,1,fpocket druggability,strict,1
+partner,1Z0N,s17,2,0,0,fpocket druggability,strict,1
+partner,1F9N,s326,1,0,0,fpocket druggability,strict,1
+partner,1Z8O,s76,2,0,1,fpocket druggability,strict,1
+partner,1YGY,s195,1,0,0,fpocket druggability,strict,1
+partner,2A65,s413,4,0,1,fpocket druggability,strict,1
+partner,2B5T,s812,7,0,0,fpocket druggability,strict,1
+partner,2I1Q,s435,2,0,0,fpocket druggability,strict,1
+partner,2I87,s77,1,0,0,fpocket druggability,strict,1
+partner,2AIR,s24,27,0,0,fpocket druggability,strict,1
+partner,2NW9,s228,1,0,1,fpocket druggability,strict,1
+partner,2O3E,s473,1,0,0,fpocket druggability,strict,1
+partner,2O6I,s382,2,0,0,fpocket druggability,strict,1
+partner,2OB3,s187,1,0,0,fpocket druggability,strict,1
+partner,2PFK,s808,1,0,0,fpocket druggability,strict,1
+partner,2NXW,s189,2,0,0,fpocket druggability,strict,1
+partner,2P2D,s181,2,0,0,fpocket druggability,strict,1
+partner,2PUW,s458,3,0,0,fpocket druggability,strict,1
+partner,2QXF,s378,1,0,1,fpocket druggability,strict,1
+partner,2V0H,s115,1,0,0,fpocket druggability,strict,1
+partner,2W72,s807,17,0,0,fpocket druggability,strict,1
+partner,2W93,s204,2,0,0,fpocket druggability,strict,1
+partner,2ZRJ,s214,1,0,0,fpocket druggability,strict,1
+partner,3AOV,s889,1,0,0,fpocket druggability,strict,1
+partner,3D0S,s969,4,0,1,fpocket druggability,strict,1
+partner,2Q3E,s853,2,1,1,fpocket druggability,strict,1
+partner,3E6D,s381,4,1,1,fpocket druggability,strict,1
+partner,2XAP,s219,2,1,1,fpocket druggability,strict,1
+partner,3GLK,s365,1,0,1,fpocket druggability,strict,1
+partner,3GH0,s771,3,1,1,fpocket druggability,strict,1
+partner,3EZW,s138,1,0,0,fpocket druggability,strict,1
+partner,3K8U,s549,1,0,0,fpocket druggability,strict,1
+partner,3LGI,s258,2,0,0,fpocket druggability,strict,1
+partner,3N1C,s193,2,0,0,fpocket druggability,strict,1
+partner,3N4I,s248,1,0,0,fpocket druggability,strict,1
+partner,3NT1,s332,3,1,1,fpocket druggability,strict,1
+partner,3P7L,s162,1,0,0,fpocket druggability,strict,1
+partner,3PID,s376,1,0,1,fpocket druggability,strict,1
+partner,3U9W,s925,1,0,0,fpocket druggability,strict,1
+partner,3V7D,s334,1,0,0,fpocket druggability,strict,1
+partner,3X1J,s560,2,1,1,fpocket druggability,strict,1
+partner,3ZG5,s472,2,0,0,fpocket druggability,strict,1
+partner,3WG9,s606,1,1,1,fpocket druggability,strict,1
+partner,3ZOU,s601,1,0,1,fpocket druggability,strict,1
+partner,45PC,s349,1,1,1,fpocket druggability,strict,1
+partner,4AFY,s383,1,0,0,fpocket druggability,strict,1
+partner,4AVA,s379,2,0,0,fpocket druggability,strict,1
+partner,4BNW,s397,16,1,1,fpocket druggability,strict,1
+partner,4CLF,s935,16,1,1,fpocket druggability,strict,1
+partner,4ETX,s443,3,0,0,fpocket druggability,strict,1
+partner,4F29,s614,3,0,0,fpocket druggability,strict,1
+partner,3UOA,s927,1,0,0,fpocket druggability,strict,1
+partner,4FOI,s714,3,0,0,fpocket druggability,strict,1
+partner,4G63,s503,1,0,0,fpocket druggability,strict,1
+partner,4GMU,s533,1,0,1,fpocket druggability,strict,1
+partner,4FDZ,s532,1,0,0,fpocket druggability,strict,1
+partner,4GZC,s610,1,0,0,fpocket druggability,strict,1
+partner,4BKX,s887,1,0,0,fpocket druggability,strict,1
+partner,4NAI,s319,9,0,0,fpocket druggability,strict,1
+partner,4P9E,s82,2,0,0,fpocket druggability,strict,1
+partner,4NCZ,s530,2,0,1,fpocket druggability,strict,1
+partner,4JAD,s68,3,0,0,fpocket druggability,strict,1
+partner,4PXD,s457,1,0,0,fpocket druggability,strict,1
+partner,4QEK,s546,2,0,0,fpocket druggability,strict,1
+partner,4U3E,s539,1,0,0,fpocket druggability,strict,1
+partner,4WWF,s440,2,1,1,fpocket druggability,strict,1
+partner,4XD0,s597,1,0,0,fpocket druggability,strict,1
+partner,4YSE,s364,3,0,1,fpocket druggability,strict,1
+partner,4ZSB,s442,4,0,0,fpocket druggability,strict,1
+partner,4YI9,s215,2,0,0,fpocket druggability,strict,1
+partner,4W82,s866,1,0,0,fpocket druggability,strict,1
+partner,5CG5,s822,25,0,0,fpocket druggability,strict,1
+partner,5DEC,s534,1,0,0,fpocket druggability,strict,1
+partner,5DK4,s235,6,1,1,fpocket druggability,strict,1
+partner,5F6E,s971,2,0,1,fpocket druggability,strict,1
+partner,5E4H,s386,4,0,0,fpocket druggability,strict,1
+partner,5FTG,s928,1,0,1,fpocket druggability,strict,1
+partner,5J71,s754,5,0,1,fpocket druggability,strict,1
+partner,5JWA,s548,1,0,0,fpocket druggability,strict,1
+partner,5NAK,s579,1,0,1,fpocket druggability,strict,1
+partner,5NZG,s574,3,0,0,fpocket druggability,strict,1
+partner,5T46,s821,3,0,0,fpocket druggability,strict,1
+partner,5KYC,s850,2,1,1,fpocket druggability,strict,1
+partner,5VCC,s666,1,0,0,fpocket druggability,strict,1
+partner,5WO7,s612,1,0,1,fpocket druggability,strict,1
+partner,5X12,s591,3,1,1,fpocket druggability,strict,1
+partner,5YK9,s623,2,0,0,fpocket druggability,strict,1
+partner,5UE3,s965,1,0,0,fpocket druggability,strict,1
+partner,6CGM,s586,2,1,1,fpocket druggability,strict,1
+partner,6BRG,s616,2,1,1,fpocket druggability,strict,1
+partner,6D2M,s625,1,0,0,fpocket druggability,strict,1
+partner,6CZL,s593,1,1,1,fpocket druggability,strict,1
+partner,6EXM,s396,1,0,1,fpocket druggability,strict,1
+partner,6GPK,s975,1,0,0,fpocket druggability,strict,1
+partner,6HL7,s585,1,0,1,fpocket druggability,strict,1
+partner,6MWD,s558,4,1,1,fpocket druggability,strict,1
+partner,6NRH,s990,1,1,1,fpocket druggability,strict,1
+partner,6LVS,s979,1,0,0,fpocket druggability,strict,1
+partner,6R8U,s10,1,0,0,fpocket druggability,strict,1
+partner,6T7K,s544,2,0,0,fpocket druggability,strict,1
+partner,6TLE,s984,34,0,1,fpocket druggability,strict,1
+partner,6R29,s320,2,0,0,fpocket druggability,strict,1
+partner,6TN1,s976,1,0,0,fpocket druggability,strict,1
+partner,6AM7,s234,1,1,1,fpocket druggability,strict,1
+partner,6X88,s190,1,0,1,fpocket druggability,strict,1
+partner,6Z4N,s186,1,0,0,fpocket druggability,strict,1
+partner,7AIS,s9,5,1,1,fpocket druggability,strict,1
+partner,7BES,s244,1,0,0,fpocket druggability,strict,1
+partner,7BRI,s161,3,1,1,fpocket druggability,strict,1
+partner,7FQI,s961,4,0,1,fpocket druggability,strict,1
+partner,7G2W,s578,3,1,1,fpocket druggability,strict,1
+partner,7KKG,s89,2,0,0,fpocket druggability,strict,1
+partner,7LKL,s232,21,1,1,fpocket druggability,strict,1
+partner,7L6Q,s519,1,0,0,fpocket druggability,strict,1
+partner,7RWG,s960,1,0,1,fpocket druggability,strict,1
+partner,7UE7,s741,1,1,1,fpocket druggability,strict,1
+partner,7UZ1,s620,1,0,1,fpocket druggability,strict,1
+partner,7WJV,s113,14,0,0,fpocket druggability,strict,1
+partner,8CCW,s959,1,1,1,fpocket druggability,strict,1
+partner,8E0S,s2,1,0,1,fpocket druggability,strict,1
+partner,8E1A,s861,21,0,1,fpocket druggability,strict,1
+partner,8FV9,s75,1,0,0,fpocket druggability,strict,1
+partner,8E71,s331,1,0,0,fpocket druggability,strict,1
+partner,8GRG,s973,3,0,0,fpocket druggability,strict,1
+partner,8PDD,s589,2,1,1,fpocket druggability,strict,1
+partner,8RZ9,s937,5,1,1,fpocket druggability,strict,1
+partner,8SHR,s888,4,0,0,fpocket druggability,strict,1
+partner,8SLB,s390,3,0,0,fpocket druggability,strict,1
+partner,9EZ2,s882,1,0,0,fpocket druggability,strict,1
+partner,9FOH,s873,2,0,1,fpocket druggability,strict,1
+partner,9GP4,s977,1,1,1,fpocket druggability,strict,1
+partner,9GTW,s899,1,0,0,fpocket druggability,strict,1
+partner,9JIT,s831,3,1,1,fpocket druggability,strict,1
+partner,9HCO,s717,2,1,1,fpocket druggability,strict,1
+partner,9IK6,s769,13,0,0,fpocket druggability,strict,1
+partner,9LBD,s114,10,0,1,fpocket druggability,strict,1
+partner,9UX4,s955,1,0,0,fpocket druggability,strict,1
+partner,9UKS,s286,3,0,0,fpocket druggability,strict,1
+partner,6S8Q,s963,2,0,0,fpocket druggability,strict,1
+partner,7VDA,s134,4,0,0,fpocket druggability,strict,1
+partner,1RYP,s525,1,0,0,fpocket druggability,strict,1
+stripped,1AO0,s15,1,0,0,fpocket druggability,strict,1
+stripped,1B4K,s348,1,0,0,fpocket druggability,strict,1
+stripped,1DKU,s749,1,1,1,fpocket druggability,strict,1
+stripped,1FAP,s939,1,1,1,fpocket druggability,strict,1
+stripped,1EXV,s709,2,0,0,fpocket druggability,strict,1
+stripped,1FX2,s460,1,0,0,fpocket druggability,strict,1
+stripped,1FIY,s191,1,0,0,fpocket druggability,strict,1
+stripped,1I1Q,s21,1,0,0,fpocket druggability,strict,1
+stripped,1IQ5,s652,1,0,0,fpocket druggability,strict,1
+stripped,1I2D,s28,1,0,1,fpocket druggability,strict,1
+stripped,1L5G,s719,1,0,0,fpocket druggability,strict,1
+stripped,1MSV,s637,1,1,1,fpocket druggability,strict,1
+stripped,1NJJ,s389,1,0,0,fpocket druggability,strict,1
+stripped,1NE7,s117,1,0,0,fpocket druggability,strict,1
+stripped,1QQA,s281,1,1,1,fpocket druggability,strict,1
+stripped,1UM8,s314,1,0,0,fpocket druggability,strict,1
+stripped,1PCQ,s147,1,1,1,fpocket druggability,strict,1
+stripped,1W25,s394,1,0,0,fpocket druggability,strict,1
+stripped,1T36,s60,2,0,0,fpocket druggability,strict,1
+stripped,1XJF,s220,1,1,1,fpocket druggability,strict,1
+stripped,1XTU,s246,1,0,0,fpocket druggability,strict,1
+stripped,2EWN,s39,1,0,1,fpocket druggability,strict,1
+stripped,2HH7,s474,1,0,0,fpocket druggability,strict,1
+stripped,2J0X,s358,1,0,1,fpocket druggability,strict,1
+stripped,2JFN,s270,1,0,0,fpocket druggability,strict,1
+stripped,2NS8,s368,1,0,1,fpocket druggability,strict,1
+stripped,2ORO,s387,1,1,1,fpocket druggability,strict,1
+stripped,2PBK,s354,1,0,0,fpocket druggability,strict,1
+stripped,2QMX,s199,1,1,1,fpocket druggability,strict,1
+stripped,2RDE,s521,1,0,0,fpocket druggability,strict,1
+stripped,2RD5,s184,1,0,1,fpocket druggability,strict,1
+stripped,2VPR,s374,1,1,1,fpocket druggability,strict,1
+stripped,3ALO,s819,1,0,1,fpocket druggability,strict,1
+stripped,3AV0,s423,1,0,0,fpocket druggability,strict,1
+stripped,3B1U,s930,2,0,0,fpocket druggability,strict,1
+stripped,3CDE,s301,1,0,0,fpocket druggability,strict,1
+stripped,3F6H,s336,1,0,0,fpocket druggability,strict,1
+stripped,3HNF,s602,1,0,1,fpocket druggability,strict,1
+stripped,3KH5,s19,1,0,0,fpocket druggability,strict,1
+stripped,3LC6,s414,1,0,0,fpocket druggability,strict,1
+stripped,3MWB,s200,1,0,1,fpocket druggability,strict,1
+stripped,3PA8,s520,1,0,0,fpocket druggability,strict,1
+stripped,3V4F,s854,1,0,0,fpocket druggability,strict,1
+stripped,3WMG,s583,1,0,1,fpocket druggability,strict,1
+stripped,3ZQF,s369,1,1,1,fpocket druggability,strict,1
+stripped,3ZQG,s370,1,0,1,fpocket druggability,strict,1
+stripped,3ZQH,s371,1,1,1,fpocket druggability,strict,1
+stripped,4BQH,s116,1,1,1,fpocket druggability,strict,1
+stripped,4CFH,s970,1,0,0,fpocket druggability,strict,1
+stripped,4EJF,s654,1,0,0,fpocket druggability,strict,1
+stripped,4FKZ,s238,1,0,1,fpocket druggability,strict,1
+stripped,4H36,s905,1,0,0,fpocket druggability,strict,1
+stripped,4H39,s903,1,0,1,fpocket druggability,strict,1
+stripped,4GVL,s461,1,0,0,fpocket druggability,strict,1
+stripped,4H3B,s904,1,1,1,fpocket druggability,strict,1
+stripped,4JA8,s726,1,1,1,fpocket druggability,strict,1
+stripped,4JN4,s417,1,0,0,fpocket druggability,strict,1
+stripped,4JKT,s416,1,0,0,fpocket druggability,strict,1
+stripped,4MBS,s63,1,0,0,fpocket druggability,strict,1
+stripped,4O3T,s154,1,0,0,fpocket druggability,strict,1
+stripped,4O3U,s155,1,0,0,fpocket druggability,strict,1
+stripped,4OV4,s624,1,0,0,fpocket druggability,strict,1
+stripped,4P86,s577,1,0,0,fpocket druggability,strict,1
+stripped,4P02,s395,1,0,0,fpocket druggability,strict,1
+stripped,4Q9O,s505,1,1,1,fpocket druggability,strict,1
+stripped,4QPL,s940,1,0,0,fpocket druggability,strict,1
+stripped,4RW6,s542,1,0,0,fpocket druggability,strict,1
+stripped,4TVG,s500,1,1,1,fpocket druggability,strict,1
+stripped,5AA4,s562,1,1,1,fpocket druggability,strict,1
+stripped,4ZHT,s773,1,0,0,fpocket druggability,strict,1
+stripped,5CRL,s563,1,0,0,fpocket druggability,strict,1
+stripped,4YPL,s619,1,0,0,fpocket druggability,strict,1
+stripped,4Z87,s80,3,0,1,fpocket druggability,strict,1
+stripped,5DIG,s837,1,1,1,fpocket druggability,strict,1
+stripped,5FII,s742,1,0,1,fpocket druggability,strict,1
+stripped,5HTB,s989,1,0,1,fpocket druggability,strict,1
+stripped,5HTC,s988,1,0,1,fpocket druggability,strict,1
+stripped,5IWD,s547,1,0,0,fpocket druggability,strict,1
+stripped,5HUD,s598,1,0,0,fpocket druggability,strict,1
+stripped,5J94,s820,1,0,0,fpocket druggability,strict,1
+stripped,5J6F,s518,1,0,0,fpocket druggability,strict,1
+stripped,5K5M,s573,1,0,0,fpocket druggability,strict,1
+stripped,5KGW,s306,1,1,1,fpocket druggability,strict,1
+stripped,5KLQ,s540,1,0,0,fpocket druggability,strict,1
+stripped,5LM4,s901,1,0,0,fpocket druggability,strict,1
+stripped,5FTJ,s900,1,0,1,fpocket druggability,strict,1
+stripped,5O2D,s966,1,1,1,fpocket druggability,strict,1
+stripped,5NPP,s567,1,1,1,fpocket druggability,strict,1
+stripped,5OLK,s587,1,0,0,fpocket druggability,strict,1
+stripped,5U7O,s556,1,1,1,fpocket druggability,strict,1
+stripped,5W40,s553,1,0,0,fpocket druggability,strict,1
+stripped,5W6Y,s504,1,0,0,fpocket druggability,strict,1
+stripped,5X7D,s840,1,0,0,fpocket druggability,strict,1
+stripped,6BMU,s753,2,0,1,fpocket druggability,strict,1
+partner,1CEV,s469,3,0,1,apop,strict,1
+partner,1BR2,s359,2,0,0,apop,strict,1
+partner,1A49,s581,2,0,0,apop,strict,1
+partner,1G94,s513,1,0,0,apop,strict,1
+partner,1BSR,s256,1,1,1,apop,strict,1
+partner,1H7B,s223,4,0,0,apop,strict,1
+partner,1IIN,s454,1,0,0,apop,strict,1
+partner,1KGI,s459,1,1,1,apop,strict,1
+partner,1KMO,s95,3,0,0,apop,strict,1
+partner,1KY8,s137,7,0,0,apop,strict,1
+partner,1LDB,s172,2,0,0,apop,strict,1
+partner,1MJN,s721,6,1,1,apop,strict,1
+partner,1HW1,s468,1,0,0,apop,strict,1
+partner,1LLQ,s182,1,0,0,apop,strict,1
+partner,1PYY,s605,1,1,1,apop,strict,1
+partner,1QX2,s522,3,0,1,apop,strict,1
+partner,1OS8,s398,2,0,0,apop,strict,1
+partner,1R1U,s337,1,0,0,apop,strict,1
+partner,1SXV,s545,2,1,1,apop,strict,1
+partner,1TX2,s475,4,0,1,apop,strict,1
+partner,1U7G,s564,1,0,0,apop,strict,1
+partner,1Q06,s618,1,0,0,apop,strict,1
+partner,1E5X,s227,1,0,0,apop,strict,1
+partner,1WPT,s160,3,0,1,apop,strict,1
+partner,1XOZ,s744,1,1,1,apop,strict,1
+partner,1Z0N,s17,2,0,0,apop,strict,1
+partner,1F9N,s326,1,1,1,apop,strict,1
+partner,1Z8O,s76,2,0,1,apop,strict,1
+partner,1YGY,s195,1,0,0,apop,strict,1
+partner,2A65,s413,4,1,1,apop,strict,1
+partner,2B5T,s812,7,0,0,apop,strict,1
+partner,2I1Q,s435,2,0,0,apop,strict,1
+partner,2I87,s77,1,0,0,apop,strict,1
+partner,2AIR,s24,27,0,0,apop,strict,1
+partner,2NW9,s228,1,1,1,apop,strict,1
+partner,2O3E,s473,1,0,0,apop,strict,1
+partner,2O6I,s382,2,0,0,apop,strict,1
+partner,2OB3,s187,1,0,0,apop,strict,1
+partner,2PFK,s808,1,0,1,apop,strict,1
+partner,2NXW,s189,2,0,0,apop,strict,1
+partner,2P2D,s181,2,0,0,apop,strict,1
+partner,2PUW,s458,3,0,0,apop,strict,1
+partner,2QXF,s378,1,0,0,apop,strict,1
+partner,2V0H,s115,1,0,0,apop,strict,1
+partner,2W72,s807,17,1,1,apop,strict,1
+partner,2W93,s204,2,0,1,apop,strict,1
+partner,2ZRJ,s214,1,0,0,apop,strict,1
+partner,3AOV,s889,1,0,0,apop,strict,1
+partner,3D0S,s969,4,0,1,apop,strict,1
+partner,2Q3E,s853,2,0,0,apop,strict,1
+partner,3E6D,s381,4,0,1,apop,strict,1
+partner,2XAP,s219,2,0,0,apop,strict,1
+partner,3GLK,s365,1,0,1,apop,strict,1
+partner,3GH0,s771,3,1,1,apop,strict,1
+partner,3EZW,s138,1,0,0,apop,strict,1
+partner,3K8U,s549,1,0,0,apop,strict,1
+partner,3LGI,s258,2,0,0,apop,strict,1
+partner,3N1C,s193,2,0,0,apop,strict,1
+partner,3N4I,s248,1,0,0,apop,strict,1
+partner,3NT1,s332,3,1,1,apop,strict,1
+partner,3P7L,s162,1,0,0,apop,strict,1
+partner,3PID,s376,1,0,0,apop,strict,1
+partner,3U9W,s925,1,0,0,apop,strict,1
+partner,3V7D,s334,1,0,0,apop,strict,1
+partner,3X1J,s560,2,0,1,apop,strict,1
+partner,3ZG5,s472,2,0,0,apop,strict,1
+partner,3WG9,s606,1,0,1,apop,strict,1
+partner,3ZOU,s601,1,0,1,apop,strict,1
+partner,45PC,s349,1,1,1,apop,strict,1
+partner,4AFY,s383,1,0,1,apop,strict,1
+partner,4AVA,s379,2,0,0,apop,strict,1
+partner,4BNW,s397,16,0,1,apop,strict,1
+partner,4CLF,s935,16,1,1,apop,strict,1
+partner,4ETX,s443,3,0,0,apop,strict,1
+partner,4F29,s614,3,0,0,apop,strict,1
+partner,3UOA,s927,1,0,0,apop,strict,1
+partner,4FOI,s714,3,0,0,apop,strict,1
+partner,4G63,s503,1,0,0,apop,strict,1
+partner,4GMU,s533,1,1,1,apop,strict,1
+partner,4FDZ,s532,1,0,0,apop,strict,1
+partner,4GZC,s610,1,0,0,apop,strict,1
+partner,4BKX,s887,1,0,0,apop,strict,1
+partner,4NAI,s319,9,0,0,apop,strict,1
+partner,4P9E,s82,2,0,0,apop,strict,1
+partner,4NCZ,s530,2,0,0,apop,strict,1
+partner,4JAD,s68,3,0,0,apop,strict,1
+partner,4PXD,s457,1,0,0,apop,strict,1
+partner,4QEK,s546,2,0,0,apop,strict,1
+partner,4U3E,s539,1,0,0,apop,strict,1
+partner,4WWF,s440,2,0,1,apop,strict,1
+partner,4XD0,s597,1,0,0,apop,strict,1
+partner,4YSE,s364,3,0,0,apop,strict,1
+partner,4ZSB,s442,4,0,0,apop,strict,1
+partner,4YI9,s215,2,0,0,apop,strict,1
+partner,4W82,s866,1,0,0,apop,strict,1
+partner,5CG5,s822,25,0,0,apop,strict,1
+partner,5DEC,s534,1,0,0,apop,strict,1
+partner,5DK4,s235,6,1,1,apop,strict,1
+partner,5F6E,s971,2,0,1,apop,strict,1
+partner,5E4H,s386,4,0,0,apop,strict,1
+partner,5FTG,s928,1,0,0,apop,strict,1
+partner,5J71,s754,5,0,0,apop,strict,1
+partner,5JWA,s548,1,0,0,apop,strict,1
+partner,5NAK,s579,1,0,1,apop,strict,1
+partner,5NZG,s574,3,0,0,apop,strict,1
+partner,5T46,s821,3,0,0,apop,strict,1
+partner,5KYC,s850,2,1,1,apop,strict,1
+partner,5VCC,s666,1,0,0,apop,strict,1
+partner,5WO7,s612,1,0,1,apop,strict,1
+partner,5X12,s591,3,0,1,apop,strict,1
+partner,5YK9,s623,2,0,0,apop,strict,1
+partner,5UE3,s965,1,0,0,apop,strict,1
+partner,6CGM,s586,2,0,1,apop,strict,1
+partner,6BRG,s616,2,1,1,apop,strict,1
+partner,6D2M,s625,1,0,0,apop,strict,1
+partner,6CZL,s593,1,0,0,apop,strict,1
+partner,6EXM,s396,1,0,1,apop,strict,1
+partner,6GPK,s975,1,0,1,apop,strict,1
+partner,6HL7,s585,1,1,1,apop,strict,1
+partner,6MWD,s558,4,1,1,apop,strict,1
+partner,6NRH,s990,1,1,1,apop,strict,1
+partner,6LVS,s979,1,0,0,apop,strict,1
+partner,6R8U,s10,1,0,0,apop,strict,1
+partner,6T7K,s544,2,0,0,apop,strict,1
+partner,6TLE,s984,34,0,1,apop,strict,1
+partner,6R29,s320,2,0,0,apop,strict,1
+partner,6TN1,s976,1,0,0,apop,strict,1
+partner,6AM7,s234,1,1,1,apop,strict,1
+partner,6X88,s190,1,0,1,apop,strict,1
+partner,6Z4N,s186,1,0,0,apop,strict,1
+partner,7AIS,s9,5,1,1,apop,strict,1
+partner,7BES,s244,1,0,0,apop,strict,1
+partner,7BRI,s161,3,1,1,apop,strict,1
+partner,7FQI,s961,4,0,0,apop,strict,1
+partner,7G2W,s578,3,1,1,apop,strict,1
+partner,7KKG,s89,2,1,1,apop,strict,1
+partner,7LKL,s232,21,1,1,apop,strict,1
+partner,7L6Q,s519,1,0,0,apop,strict,1
+partner,7RWG,s960,1,1,1,apop,strict,1
+partner,7UE7,s741,1,1,1,apop,strict,1
+partner,7UZ1,s620,1,1,1,apop,strict,1
+partner,7WJV,s113,14,0,0,apop,strict,1
+partner,8CCW,s959,1,1,1,apop,strict,1
+partner,8E0S,s2,1,1,1,apop,strict,1
+partner,8E1A,s861,21,0,1,apop,strict,1
+partner,8FV9,s75,1,0,0,apop,strict,1
+partner,8E71,s331,1,0,0,apop,strict,1
+partner,8GRG,s973,3,0,0,apop,strict,1
+partner,8PDD,s589,2,1,1,apop,strict,1
+partner,8RZ9,s937,5,0,1,apop,strict,1
+partner,8SHR,s888,4,0,0,apop,strict,1
+partner,8SLB,s390,3,0,0,apop,strict,1
+partner,9EZ2,s882,1,0,0,apop,strict,1
+partner,9FOH,s873,2,0,1,apop,strict,1
+partner,9GP4,s977,1,0,1,apop,strict,1
+partner,9GTW,s899,1,0,0,apop,strict,1
+partner,9JIT,s831,3,0,1,apop,strict,1
+partner,9HCO,s717,2,1,1,apop,strict,1
+partner,9IK6,s769,13,1,1,apop,strict,1
+partner,9LBD,s114,10,0,0,apop,strict,1
+partner,9UX4,s955,1,0,0,apop,strict,1
+partner,9UKS,s286,3,0,0,apop,strict,1
+partner,6S8Q,s963,2,1,1,apop,strict,1
+partner,7VDA,s134,4,0,0,apop,strict,1
+partner,1RYP,s525,1,0,0,apop,strict,1
+stripped,1AO0,s15,1,1,1,apop,strict,1
+stripped,1B4K,s348,1,0,0,apop,strict,1
+stripped,1DKU,s749,1,1,1,apop,strict,1
+stripped,1FAP,s939,1,1,1,apop,strict,1
+stripped,1EXV,s709,2,1,1,apop,strict,1
+stripped,1FX2,s460,1,0,0,apop,strict,1
+stripped,1FIY,s191,1,0,0,apop,strict,1
+stripped,1I1Q,s21,1,0,0,apop,strict,1
+stripped,1IQ5,s652,1,0,0,apop,strict,1
+stripped,1I2D,s28,1,0,0,apop,strict,1
+stripped,1L5G,s719,1,0,0,apop,strict,1
+stripped,1MSV,s637,1,1,1,apop,strict,1
+stripped,1NJJ,s389,1,0,0,apop,strict,1
+stripped,1NE7,s117,1,0,0,apop,strict,1
+stripped,1QQA,s281,1,1,1,apop,strict,1
+stripped,1UM8,s314,1,0,0,apop,strict,1
+stripped,1PCQ,s147,1,0,0,apop,strict,1
+stripped,1W25,s394,1,0,0,apop,strict,1
+stripped,1T36,s60,2,0,0,apop,strict,1
+stripped,1XJF,s220,1,1,1,apop,strict,1
+stripped,1XTU,s246,1,1,1,apop,strict,1
+stripped,2EWN,s39,1,0,1,apop,strict,1
+stripped,2HH7,s474,1,0,0,apop,strict,1
+stripped,2J0X,s358,1,0,0,apop,strict,1
+stripped,2JFN,s270,1,0,1,apop,strict,1
+stripped,2NS8,s368,1,0,1,apop,strict,1
+stripped,2ORO,s387,1,0,1,apop,strict,1
+stripped,2PBK,s354,1,0,0,apop,strict,1
+stripped,2QMX,s199,1,1,1,apop,strict,1
+stripped,2RDE,s521,1,0,0,apop,strict,1
+stripped,2RD5,s184,1,0,0,apop,strict,1
+stripped,2VPR,s374,1,1,1,apop,strict,1
+stripped,3ALO,s819,1,0,1,apop,strict,1
+stripped,3AV0,s423,1,0,0,apop,strict,1
+stripped,3B1U,s930,2,0,0,apop,strict,1
+stripped,3CDE,s301,1,0,0,apop,strict,1
+stripped,3F6H,s336,1,0,0,apop,strict,1
+stripped,3HNF,s602,1,0,1,apop,strict,1
+stripped,3KH5,s19,1,1,1,apop,strict,1
+stripped,3LC6,s414,1,0,1,apop,strict,1
+stripped,3MWB,s200,1,0,0,apop,strict,1
+stripped,3PA8,s520,1,0,0,apop,strict,1
+stripped,3V4F,s854,1,0,0,apop,strict,1
+stripped,3WMG,s583,1,0,0,apop,strict,1
+stripped,3ZQF,s369,1,1,1,apop,strict,1
+stripped,3ZQG,s370,1,1,1,apop,strict,1
+stripped,3ZQH,s371,1,1,1,apop,strict,1
+stripped,4BQH,s116,1,1,1,apop,strict,1
+stripped,4CFH,s970,1,0,0,apop,strict,1
+stripped,4EJF,s654,1,0,0,apop,strict,1
+stripped,4FKZ,s238,1,0,1,apop,strict,1
+stripped,4H36,s905,1,0,0,apop,strict,1
+stripped,4H39,s903,1,0,1,apop,strict,1
+stripped,4GVL,s461,1,0,0,apop,strict,1
+stripped,4H3B,s904,1,0,1,apop,strict,1
+stripped,4JA8,s726,1,1,1,apop,strict,1
+stripped,4JN4,s417,1,0,0,apop,strict,1
+stripped,4JKT,s416,1,1,1,apop,strict,1
+stripped,4MBS,s63,1,0,1,apop,strict,1
+stripped,4O3T,s154,1,0,0,apop,strict,1
+stripped,4O3U,s155,1,0,0,apop,strict,1
+stripped,4OV4,s624,1,1,1,apop,strict,1
+stripped,4P86,s577,1,0,0,apop,strict,1
+stripped,4P02,s395,1,0,0,apop,strict,1
+stripped,4Q9O,s505,1,1,1,apop,strict,1
+stripped,4QPL,s940,1,0,1,apop,strict,1
+stripped,4RW6,s542,1,0,0,apop,strict,1
+stripped,4TVG,s500,1,0,1,apop,strict,1
+stripped,5AA4,s562,1,0,1,apop,strict,1
+stripped,4ZHT,s773,1,0,0,apop,strict,1
+stripped,5CRL,s563,1,0,0,apop,strict,1
+stripped,4YPL,s619,1,0,0,apop,strict,1
+stripped,4Z87,s80,3,0,0,apop,strict,1
+stripped,5DIG,s837,1,0,1,apop,strict,1
+stripped,5FII,s742,1,0,1,apop,strict,1
+stripped,5HTB,s989,1,0,1,apop,strict,1
+stripped,5HTC,s988,1,0,1,apop,strict,1
+stripped,5IWD,s547,1,0,1,apop,strict,1
+stripped,5HUD,s598,1,0,0,apop,strict,1
+stripped,5J94,s820,1,0,0,apop,strict,1
+stripped,5J6F,s518,1,0,1,apop,strict,1
+stripped,5K5M,s573,1,1,1,apop,strict,1
+stripped,5KGW,s306,1,1,1,apop,strict,1
+stripped,5KLQ,s540,1,0,0,apop,strict,1
+stripped,5LM4,s901,1,0,0,apop,strict,1
+stripped,5FTJ,s900,1,0,0,apop,strict,1
+stripped,5O2D,s966,1,1,1,apop,strict,1
+stripped,5NPP,s567,1,0,1,apop,strict,1
+stripped,5OLK,s587,1,0,0,apop,strict,1
+stripped,5U7O,s556,1,1,1,apop,strict,1
+stripped,5W40,s553,1,0,0,apop,strict,1
+stripped,5W6Y,s504,1,0,1,apop,strict,1
+stripped,5X7D,s840,1,0,1,apop,strict,1
+stripped,6BMU,s753,2,1,1,apop,strict,1
+partner,1CEV,s469,3,0,0,deepallo,strict,1
+partner,1BR2,s359,2,0,0,deepallo,strict,1
+partner,1A49,s581,2,0,0,deepallo,strict,1
+partner,1G94,s513,1,0,0,deepallo,strict,1
+partner,1BSR,s256,1,1,1,deepallo,strict,1
+partner,1H7B,s223,4,1,1,deepallo,strict,1
+partner,1IIN,s454,1,0,0,deepallo,strict,1
+partner,1KGI,s459,1,1,1,deepallo,strict,1
+partner,1KMO,s95,3,0,0,deepallo,strict,1
+partner,1KY8,s137,7,0,0,deepallo,strict,1
+partner,1LDB,s172,2,0,1,deepallo,strict,1
+partner,1MJN,s721,6,1,1,deepallo,strict,1
+partner,1HW1,s468,1,1,1,deepallo,strict,1
+partner,1LLQ,s182,1,1,1,deepallo,strict,1
+partner,1PYY,s605,1,0,0,deepallo,strict,1
+partner,1QX2,s522,3,1,1,deepallo,strict,1
+partner,1OS8,s398,2,0,0,deepallo,strict,1
+partner,1R1U,s337,1,0,0,deepallo,strict,1
+partner,1SXV,s545,2,0,0,deepallo,strict,1
+partner,1TX2,s475,4,0,0,deepallo,strict,1
+partner,1U7G,s564,1,0,0,deepallo,strict,1
+partner,1Q06,s618,1,0,0,deepallo,strict,1
+partner,1E5X,s227,1,0,0,deepallo,strict,1
+partner,1WPT,s160,3,1,1,deepallo,strict,1
+partner,1XOZ,s744,1,1,1,deepallo,strict,1
+partner,1Z0N,s17,2,0,0,deepallo,strict,1
+partner,1F9N,s326,1,0,0,deepallo,strict,1
+partner,1Z8O,s76,2,1,1,deepallo,strict,1
+partner,1YGY,s195,1,0,0,deepallo,strict,1
+partner,2A65,s413,4,1,1,deepallo,strict,1
+partner,2B5T,s812,7,0,0,deepallo,strict,1
+partner,2I1Q,s435,2,1,1,deepallo,strict,1
+partner,2I87,s77,1,0,1,deepallo,strict,1
+partner,2AIR,s24,27,0,1,deepallo,strict,1
+partner,2NW9,s228,1,0,0,deepallo,strict,1
+partner,2O3E,s473,1,0,1,deepallo,strict,1
+partner,2O6I,s382,2,0,0,deepallo,strict,1
+partner,2OB3,s187,1,0,0,deepallo,strict,1
+partner,2PFK,s808,1,0,0,deepallo,strict,1
+partner,2NXW,s189,2,1,1,deepallo,strict,1
+partner,2P2D,s181,2,1,1,deepallo,strict,1
+partner,2PUW,s458,3,1,1,deepallo,strict,1
+partner,2QXF,s378,1,1,1,deepallo,strict,1
+partner,2V0H,s115,1,1,1,deepallo,strict,1
+partner,2W72,s807,17,0,1,deepallo,strict,1
+partner,2W93,s204,2,0,1,deepallo,strict,1
+partner,2ZRJ,s214,1,0,0,deepallo,strict,1
+partner,3AOV,s889,1,1,1,deepallo,strict,1
+partner,3D0S,s969,4,1,1,deepallo,strict,1
+partner,2Q3E,s853,2,1,1,deepallo,strict,1
+partner,3E6D,s381,4,1,1,deepallo,strict,1
+partner,2XAP,s219,2,1,1,deepallo,strict,1
+partner,3GLK,s365,1,0,1,deepallo,strict,1
+partner,3GH0,s771,3,0,0,deepallo,strict,1
+partner,3EZW,s138,1,0,0,deepallo,strict,1
+partner,3K8U,s549,1,0,0,deepallo,strict,1
+partner,3LGI,s258,2,1,1,deepallo,strict,1
+partner,3N1C,s193,2,1,1,deepallo,strict,1
+partner,3N4I,s248,1,0,0,deepallo,strict,1
+partner,3NT1,s332,3,1,1,deepallo,strict,1
+partner,3P7L,s162,1,0,1,deepallo,strict,1
+partner,3PID,s376,1,0,0,deepallo,strict,1
+partner,3U9W,s925,1,0,0,deepallo,strict,1
+partner,3V7D,s334,1,0,0,deepallo,strict,1
+partner,3X1J,s560,2,1,1,deepallo,strict,1
+partner,3ZG5,s472,2,1,1,deepallo,strict,1
+partner,3WG9,s606,1,0,0,deepallo,strict,1
+partner,3ZOU,s601,1,1,1,deepallo,strict,1
+partner,45PC,s349,1,0,0,deepallo,strict,1
+partner,4AFY,s383,1,1,1,deepallo,strict,1
+partner,4AVA,s379,2,0,1,deepallo,strict,1
+partner,4BNW,s397,16,1,1,deepallo,strict,1
+partner,4CLF,s935,16,0,1,deepallo,strict,1
+partner,4ETX,s443,3,1,1,deepallo,strict,1
+partner,4F29,s614,3,0,0,deepallo,strict,1
+partner,3UOA,s927,1,0,0,deepallo,strict,1
+partner,4FOI,s714,3,0,1,deepallo,strict,1
+partner,4G63,s503,1,0,0,deepallo,strict,1
+partner,4GMU,s533,1,0,0,deepallo,strict,1
+partner,4FDZ,s532,1,0,0,deepallo,strict,1
+partner,4GZC,s610,1,0,0,deepallo,strict,1
+partner,4BKX,s887,1,0,0,deepallo,strict,1
+partner,4NAI,s319,9,0,0,deepallo,strict,1
+partner,4P9E,s82,2,0,0,deepallo,strict,1
+partner,4NCZ,s530,2,0,1,deepallo,strict,1
+partner,4JAD,s68,3,1,1,deepallo,strict,1
+partner,4PXD,s457,1,0,1,deepallo,strict,1
+partner,4QEK,s546,2,0,0,deepallo,strict,1
+partner,4U3E,s539,1,0,0,deepallo,strict,1
+partner,4WWF,s440,2,0,1,deepallo,strict,1
+partner,4XD0,s597,1,0,0,deepallo,strict,1
+partner,4YSE,s364,3,1,1,deepallo,strict,1
+partner,4ZSB,s442,4,0,0,deepallo,strict,1
+partner,4YI9,s215,2,0,1,deepallo,strict,1
+partner,4W82,s866,1,0,0,deepallo,strict,1
+partner,5CG5,s822,25,1,1,deepallo,strict,1
+partner,5DEC,s534,1,0,0,deepallo,strict,1
+partner,5DK4,s235,6,0,0,deepallo,strict,1
+partner,5F6E,s971,2,0,0,deepallo,strict,1
+partner,5E4H,s386,4,0,0,deepallo,strict,1
+partner,5FTG,s928,1,0,1,deepallo,strict,1
+partner,5J71,s754,5,1,1,deepallo,strict,1
+partner,5JWA,s548,1,0,0,deepallo,strict,1
+partner,5NAK,s579,1,0,0,deepallo,strict,1
+partner,5NZG,s574,3,0,0,deepallo,strict,1
+partner,5T46,s821,3,0,1,deepallo,strict,1
+partner,5KYC,s850,2,0,0,deepallo,strict,1
+partner,5VCC,s666,1,1,1,deepallo,strict,1
+partner,5WO7,s612,1,0,0,deepallo,strict,1
+partner,5X12,s591,3,0,1,deepallo,strict,1
+partner,5YK9,s623,2,0,0,deepallo,strict,1
+partner,5UE3,s965,1,0,0,deepallo,strict,1
+partner,6CGM,s586,2,0,0,deepallo,strict,1
+partner,6BRG,s616,2,0,1,deepallo,strict,1
+partner,6D2M,s625,1,0,0,deepallo,strict,1
+partner,6CZL,s593,1,1,1,deepallo,strict,1
+partner,6EXM,s396,1,0,1,deepallo,strict,1
+partner,6GPK,s975,1,0,0,deepallo,strict,1
+partner,6HL7,s585,1,0,1,deepallo,strict,1
+partner,6MWD,s558,4,0,1,deepallo,strict,1
+partner,6NRH,s990,1,1,1,deepallo,strict,1
+partner,6LVS,s979,1,0,0,deepallo,strict,1
+partner,6R8U,s10,1,0,0,deepallo,strict,1
+partner,6T7K,s544,2,0,0,deepallo,strict,1
+partner,6TLE,s984,34,1,1,deepallo,strict,1
+partner,6R29,s320,2,0,0,deepallo,strict,1
+partner,6TN1,s976,1,0,0,deepallo,strict,1
+partner,6AM7,s234,1,0,0,deepallo,strict,1
+partner,6X88,s190,1,1,1,deepallo,strict,1
+partner,6Z4N,s186,1,0,0,deepallo,strict,1
+partner,7AIS,s9,5,1,1,deepallo,strict,1
+partner,7BES,s244,1,0,1,deepallo,strict,1
+partner,7BRI,s161,3,1,1,deepallo,strict,1
+partner,7FQI,s961,4,0,1,deepallo,strict,1
+partner,7G2W,s578,3,1,1,deepallo,strict,1
+partner,7KKG,s89,2,0,1,deepallo,strict,1
+partner,7LKL,s232,21,0,0,deepallo,strict,1
+partner,7L6Q,s519,1,0,0,deepallo,strict,1
+partner,7RWG,s960,1,0,0,deepallo,strict,1
+partner,7UE7,s741,1,1,1,deepallo,strict,1
+partner,7UZ1,s620,1,0,1,deepallo,strict,1
+partner,7WJV,s113,14,1,1,deepallo,strict,1
+partner,8CCW,s959,1,0,0,deepallo,strict,1
+partner,8E0S,s2,1,0,0,deepallo,strict,1
+partner,8E1A,s861,21,1,1,deepallo,strict,1
+partner,8FV9,s75,1,0,1,deepallo,strict,1
+partner,8E71,s331,1,0,0,deepallo,strict,1
+partner,8GRG,s973,3,0,0,deepallo,strict,1
+partner,8PDD,s589,2,0,1,deepallo,strict,1
+partner,8RZ9,s937,5,1,1,deepallo,strict,1
+partner,8SHR,s888,4,1,1,deepallo,strict,1
+partner,8SLB,s390,3,0,0,deepallo,strict,1
+partner,9EZ2,s882,1,0,0,deepallo,strict,1
+partner,9FOH,s873,2,1,1,deepallo,strict,1
+partner,9GP4,s977,1,0,1,deepallo,strict,1
+partner,9GTW,s899,1,0,0,deepallo,strict,1
+partner,9JIT,s831,3,0,0,deepallo,strict,1
+partner,9HCO,s717,2,0,1,deepallo,strict,1
+partner,9IK6,s769,13,1,1,deepallo,strict,1
+partner,9LBD,s114,10,0,0,deepallo,strict,1
+partner,9UX4,s955,1,0,1,deepallo,strict,1
+partner,9UKS,s286,3,1,1,deepallo,strict,1
+partner,6S8Q,s963,2,0,0,deepallo,strict,1
+partner,7VDA,s134,4,0,1,deepallo,strict,1
+partner,1RYP,s525,1,0,0,deepallo,strict,1
+stripped,1AO0,s15,1,0,0,deepallo,strict,1
+stripped,1B4K,s348,1,1,1,deepallo,strict,1
+stripped,1DKU,s749,1,0,0,deepallo,strict,1
+stripped,1FAP,s939,1,0,0,deepallo,strict,1
+stripped,1EXV,s709,2,1,1,deepallo,strict,1
+stripped,1FX2,s460,1,1,1,deepallo,strict,1
+stripped,1FIY,s191,1,0,1,deepallo,strict,1
+stripped,1I1Q,s21,1,0,1,deepallo,strict,1
+stripped,1IQ5,s652,1,0,0,deepallo,strict,1
+stripped,1I2D,s28,1,0,1,deepallo,strict,1
+stripped,1L5G,s719,1,0,0,deepallo,strict,1
+stripped,1MSV,s637,1,1,1,deepallo,strict,1
+stripped,1NJJ,s389,1,0,0,deepallo,strict,1
+stripped,1NE7,s117,1,0,0,deepallo,strict,1
+stripped,1QQA,s281,1,1,1,deepallo,strict,1
+stripped,1UM8,s314,1,0,1,deepallo,strict,1
+stripped,1PCQ,s147,1,0,0,deepallo,strict,1
+stripped,1W25,s394,1,0,0,deepallo,strict,1
+stripped,1T36,s60,2,0,0,deepallo,strict,1
+stripped,1XJF,s220,1,1,1,deepallo,strict,1
+stripped,1XTU,s246,1,1,1,deepallo,strict,1
+stripped,2EWN,s39,1,1,1,deepallo,strict,1
+stripped,2HH7,s474,1,0,0,deepallo,strict,1
+stripped,2J0X,s358,1,0,0,deepallo,strict,1
+stripped,2JFN,s270,1,0,0,deepallo,strict,1
+stripped,2NS8,s368,1,0,0,deepallo,strict,1
+stripped,2ORO,s387,1,1,1,deepallo,strict,1
+stripped,2PBK,s354,1,0,0,deepallo,strict,1
+stripped,2QMX,s199,1,0,0,deepallo,strict,1
+stripped,2RDE,s521,1,0,1,deepallo,strict,1
+stripped,2RD5,s184,1,1,1,deepallo,strict,1
+stripped,2VPR,s374,1,1,1,deepallo,strict,1
+stripped,3ALO,s819,1,0,0,deepallo,strict,1
+stripped,3AV0,s423,1,1,1,deepallo,strict,1
+stripped,3B1U,s930,2,0,0,deepallo,strict,1
+stripped,3CDE,s301,1,1,1,deepallo,strict,1
+stripped,3F6H,s336,1,0,0,deepallo,strict,1
+stripped,3HNF,s602,1,0,0,deepallo,strict,1
+stripped,3KH5,s19,1,1,1,deepallo,strict,1
+stripped,3LC6,s414,1,1,1,deepallo,strict,1
+stripped,3MWB,s200,1,0,1,deepallo,strict,1
+stripped,3PA8,s520,1,1,1,deepallo,strict,1
+stripped,3V4F,s854,1,1,1,deepallo,strict,1
+stripped,3WMG,s583,1,0,0,deepallo,strict,1
+stripped,3ZQF,s369,1,0,0,deepallo,strict,1
+stripped,3ZQG,s370,1,0,0,deepallo,strict,1
+stripped,3ZQH,s371,1,0,0,deepallo,strict,1
+stripped,4BQH,s116,1,1,1,deepallo,strict,1
+stripped,4CFH,s970,1,0,1,deepallo,strict,1
+stripped,4EJF,s654,1,0,0,deepallo,strict,1
+stripped,4FKZ,s238,1,1,1,deepallo,strict,1
+stripped,4H36,s905,1,0,0,deepallo,strict,1
+stripped,4H39,s903,1,0,0,deepallo,strict,1
+stripped,4GVL,s461,1,0,0,deepallo,strict,1
+stripped,4H3B,s904,1,0,0,deepallo,strict,1
+stripped,4JA8,s726,1,1,1,deepallo,strict,1
+stripped,4JN4,s417,1,0,1,deepallo,strict,1
+stripped,4JKT,s416,1,0,0,deepallo,strict,1
+stripped,4MBS,s63,1,0,1,deepallo,strict,1
+stripped,4O3T,s154,1,0,0,deepallo,strict,1
+stripped,4O3U,s155,1,0,0,deepallo,strict,1
+stripped,4OV4,s624,1,0,1,deepallo,strict,1
+stripped,4P86,s577,1,1,1,deepallo,strict,1
+stripped,4P02,s395,1,0,0,deepallo,strict,1
+stripped,4Q9O,s505,1,1,1,deepallo,strict,1
+stripped,4QPL,s940,1,0,0,deepallo,strict,1
+stripped,4RW6,s542,1,0,1,deepallo,strict,1
+stripped,4TVG,s500,1,0,1,deepallo,strict,1
+stripped,5AA4,s562,1,1,1,deepallo,strict,1
+stripped,4ZHT,s773,1,0,0,deepallo,strict,1
+stripped,5CRL,s563,1,0,0,deepallo,strict,1
+stripped,4YPL,s619,1,0,0,deepallo,strict,1
+stripped,4Z87,s80,3,0,0,deepallo,strict,1
+stripped,5DIG,s837,1,0,1,deepallo,strict,1
+stripped,5FII,s742,1,0,0,deepallo,strict,1
+stripped,5HTB,s989,1,0,0,deepallo,strict,1
+stripped,5HTC,s988,1,0,0,deepallo,strict,1
+stripped,5IWD,s547,1,0,0,deepallo,strict,1
+stripped,5HUD,s598,1,0,1,deepallo,strict,1
+stripped,5J94,s820,1,0,0,deepallo,strict,1
+stripped,5J6F,s518,1,0,0,deepallo,strict,1
+stripped,5K5M,s573,1,1,1,deepallo,strict,1
+stripped,5KGW,s306,1,0,0,deepallo,strict,1
+stripped,5KLQ,s540,1,0,1,deepallo,strict,1
+stripped,5LM4,s901,1,0,0,deepallo,strict,1
+stripped,5FTJ,s900,1,0,0,deepallo,strict,1
+stripped,5O2D,s966,1,1,1,deepallo,strict,1
+stripped,5NPP,s567,1,0,1,deepallo,strict,1
+stripped,5OLK,s587,1,0,0,deepallo,strict,1
+stripped,5U7O,s556,1,0,1,deepallo,strict,1
+stripped,5W40,s553,1,0,0,deepallo,strict,1
+stripped,5W6Y,s504,1,0,0,deepallo,strict,1
+stripped,5X7D,s840,1,0,0,deepallo,strict,1
+stripped,6BMU,s753,2,0,0,deepallo,strict,1
+partner,1CEV,s469,3,0,1,p2rank,strict,1
+partner,1BR2,s359,2,0,0,p2rank,strict,1
+partner,1A49,s581,2,0,0,p2rank,strict,1
+partner,1G94,s513,1,0,0,p2rank,strict,1
+partner,1BSR,s256,1,0,1,p2rank,strict,1
+partner,1H7B,s223,4,0,0,p2rank,strict,1
+partner,1IIN,s454,1,0,0,p2rank,strict,1
+partner,1KGI,s459,1,1,1,p2rank,strict,1
+partner,1KMO,s95,3,0,0,p2rank,strict,1
+partner,1KY8,s137,7,0,0,p2rank,strict,1
+partner,1LDB,s172,2,1,1,p2rank,strict,1
+partner,1MJN,s721,6,0,1,p2rank,strict,1
+partner,1HW1,s468,1,0,1,p2rank,strict,1
+partner,1LLQ,s182,1,0,1,p2rank,strict,1
+partner,1PYY,s605,1,0,0,p2rank,strict,1
+partner,1QX2,s522,3,0,0,p2rank,strict,1
+partner,1OS8,s398,2,0,0,p2rank,strict,1
+partner,1R1U,s337,1,0,0,p2rank,strict,1
+partner,1SXV,s545,2,0,0,p2rank,strict,1
+partner,1TX2,s475,4,0,0,p2rank,strict,1
+partner,1U7G,s564,1,0,0,p2rank,strict,1
+partner,1Q06,s618,1,0,1,p2rank,strict,1
+partner,1E5X,s227,1,0,0,p2rank,strict,1
+partner,1WPT,s160,3,1,1,p2rank,strict,1
+partner,1XOZ,s744,1,1,1,p2rank,strict,1
+partner,1Z0N,s17,2,0,0,p2rank,strict,1
+partner,1F9N,s326,1,0,1,p2rank,strict,1
+partner,1Z8O,s76,2,0,0,p2rank,strict,1
+partner,1YGY,s195,1,0,0,p2rank,strict,1
+partner,2A65,s413,4,1,1,p2rank,strict,1
+partner,2B5T,s812,7,0,0,p2rank,strict,1
+partner,2I1Q,s435,2,1,1,p2rank,strict,1
+partner,2I87,s77,1,0,0,p2rank,strict,1
+partner,2AIR,s24,27,0,0,p2rank,strict,1
+partner,2NW9,s228,1,0,1,p2rank,strict,1
+partner,2O3E,s473,1,0,1,p2rank,strict,1
+partner,2O6I,s382,2,0,0,p2rank,strict,1
+partner,2OB3,s187,1,0,0,p2rank,strict,1
+partner,2PFK,s808,1,0,0,p2rank,strict,1
+partner,2NXW,s189,2,0,0,p2rank,strict,1
+partner,2P2D,s181,2,1,1,p2rank,strict,1
+partner,2PUW,s458,3,0,0,p2rank,strict,1
+partner,2QXF,s378,1,0,0,p2rank,strict,1
+partner,2V0H,s115,1,0,0,p2rank,strict,1
+partner,2W72,s807,17,0,0,p2rank,strict,1
+partner,2W93,s204,2,0,1,p2rank,strict,1
+partner,2ZRJ,s214,1,0,0,p2rank,strict,1
+partner,3AOV,s889,1,0,0,p2rank,strict,1
+partner,3D0S,s969,4,0,0,p2rank,strict,1
+partner,2Q3E,s853,2,1,1,p2rank,strict,1
+partner,3E6D,s381,4,1,1,p2rank,strict,1
+partner,2XAP,s219,2,0,1,p2rank,strict,1
+partner,3GLK,s365,1,0,1,p2rank,strict,1
+partner,3GH0,s771,3,1,1,p2rank,strict,1
+partner,3EZW,s138,1,0,0,p2rank,strict,1
+partner,3K8U,s549,1,0,0,p2rank,strict,1
+partner,3LGI,s258,2,0,0,p2rank,strict,1
+partner,3N1C,s193,2,0,0,p2rank,strict,1
+partner,3N4I,s248,1,0,0,p2rank,strict,1
+partner,3NT1,s332,3,1,1,p2rank,strict,1
+partner,3P7L,s162,1,0,0,p2rank,strict,1
+partner,3PID,s376,1,0,0,p2rank,strict,1
+partner,3U9W,s925,1,0,0,p2rank,strict,1
+partner,3V7D,s334,1,0,0,p2rank,strict,1
+partner,3X1J,s560,2,0,1,p2rank,strict,1
+partner,3ZG5,s472,2,0,1,p2rank,strict,1
+partner,3WG9,s606,1,1,1,p2rank,strict,1
+partner,3ZOU,s601,1,0,0,p2rank,strict,1
+partner,45PC,s349,1,1,1,p2rank,strict,1
+partner,4AFY,s383,1,1,1,p2rank,strict,1
+partner,4AVA,s379,2,0,0,p2rank,strict,1
+partner,4BNW,s397,16,1,1,p2rank,strict,1
+partner,4CLF,s935,16,0,1,p2rank,strict,1
+partner,4ETX,s443,3,0,1,p2rank,strict,1
+partner,4F29,s614,3,0,0,p2rank,strict,1
+partner,3UOA,s927,1,0,0,p2rank,strict,1
+partner,4FOI,s714,3,0,1,p2rank,strict,1
+partner,4G63,s503,1,0,0,p2rank,strict,1
+partner,4GMU,s533,1,1,1,p2rank,strict,1
+partner,4FDZ,s532,1,0,0,p2rank,strict,1
+partner,4GZC,s610,1,0,0,p2rank,strict,1
+partner,4BKX,s887,1,0,0,p2rank,strict,1
+partner,4NAI,s319,9,1,1,p2rank,strict,1
+partner,4P9E,s82,2,0,0,p2rank,strict,1
+partner,4NCZ,s530,2,1,1,p2rank,strict,1
+partner,4JAD,s68,3,0,0,p2rank,strict,1
+partner,4PXD,s457,1,0,0,p2rank,strict,1
+partner,4QEK,s546,2,0,0,p2rank,strict,1
+partner,4U3E,s539,1,0,0,p2rank,strict,1
+partner,4WWF,s440,2,1,1,p2rank,strict,1
+partner,4XD0,s597,1,0,1,p2rank,strict,1
+partner,4YSE,s364,3,0,0,p2rank,strict,1
+partner,4ZSB,s442,4,0,0,p2rank,strict,1
+partner,4YI9,s215,2,0,0,p2rank,strict,1
+partner,4W82,s866,1,0,0,p2rank,strict,1
+partner,5CG5,s822,25,0,0,p2rank,strict,1
+partner,5DEC,s534,1,0,0,p2rank,strict,1
+partner,5DK4,s235,6,1,1,p2rank,strict,1
+partner,5F6E,s971,2,0,0,p2rank,strict,1
+partner,5E4H,s386,4,0,0,p2rank,strict,1
+partner,5FTG,s928,1,0,1,p2rank,strict,1
+partner,5J71,s754,5,0,1,p2rank,strict,1
+partner,5JWA,s548,1,0,0,p2rank,strict,1
+partner,5NAK,s579,1,0,1,p2rank,strict,1
+partner,5NZG,s574,3,0,0,p2rank,strict,1
+partner,5T46,s821,3,0,0,p2rank,strict,1
+partner,5KYC,s850,2,0,0,p2rank,strict,1
+partner,5VCC,s666,1,0,0,p2rank,strict,1
+partner,5WO7,s612,1,1,1,p2rank,strict,1
+partner,5X12,s591,3,0,0,p2rank,strict,1
+partner,5YK9,s623,2,0,0,p2rank,strict,1
+partner,5UE3,s965,1,0,0,p2rank,strict,1
+partner,6CGM,s586,2,0,1,p2rank,strict,1
+partner,6BRG,s616,2,1,1,p2rank,strict,1
+partner,6D2M,s625,1,0,0,p2rank,strict,1
+partner,6CZL,s593,1,0,1,p2rank,strict,1
+partner,6EXM,s396,1,1,1,p2rank,strict,1
+partner,6GPK,s975,1,0,0,p2rank,strict,1
+partner,6HL7,s585,1,0,1,p2rank,strict,1
+partner,6MWD,s558,4,1,1,p2rank,strict,1
+partner,6NRH,s990,1,1,1,p2rank,strict,1
+partner,6LVS,s979,1,0,0,p2rank,strict,1
+partner,6R8U,s10,1,0,0,p2rank,strict,1
+partner,6T7K,s544,2,0,0,p2rank,strict,1
+partner,6TLE,s984,34,0,0,p2rank,strict,1
+partner,6R29,s320,2,0,0,p2rank,strict,1
+partner,6TN1,s976,1,0,0,p2rank,strict,1
+partner,6AM7,s234,1,0,0,p2rank,strict,1
+partner,6X88,s190,1,0,1,p2rank,strict,1
+partner,6Z4N,s186,1,0,0,p2rank,strict,1
+partner,7AIS,s9,5,1,1,p2rank,strict,1
+partner,7BES,s244,1,0,0,p2rank,strict,1
+partner,7BRI,s161,3,1,1,p2rank,strict,1
+partner,7FQI,s961,4,0,0,p2rank,strict,1
+partner,7G2W,s578,3,1,1,p2rank,strict,1
+partner,7KKG,s89,2,1,1,p2rank,strict,1
+partner,7LKL,s232,21,1,1,p2rank,strict,1
+partner,7L6Q,s519,1,0,0,p2rank,strict,1
+partner,7RWG,s960,1,0,1,p2rank,strict,1
+partner,7UE7,s741,1,1,1,p2rank,strict,1
+partner,7UZ1,s620,1,1,1,p2rank,strict,1
+partner,7WJV,s113,14,0,0,p2rank,strict,1
+partner,8CCW,s959,1,1,1,p2rank,strict,1
+partner,8E0S,s2,1,0,0,p2rank,strict,1
+partner,8E1A,s861,21,0,1,p2rank,strict,1
+partner,8FV9,s75,1,0,1,p2rank,strict,1
+partner,8E71,s331,1,0,0,p2rank,strict,1
+partner,8GRG,s973,3,0,0,p2rank,strict,1
+partner,8PDD,s589,2,0,1,p2rank,strict,1
+partner,8RZ9,s937,5,1,1,p2rank,strict,1
+partner,8SHR,s888,4,0,0,p2rank,strict,1
+partner,8SLB,s390,3,0,0,p2rank,strict,1
+partner,9EZ2,s882,1,0,1,p2rank,strict,1
+partner,9FOH,s873,2,0,1,p2rank,strict,1
+partner,9GP4,s977,1,1,1,p2rank,strict,1
+partner,9GTW,s899,1,0,0,p2rank,strict,1
+partner,9JIT,s831,3,0,1,p2rank,strict,1
+partner,9HCO,s717,2,1,1,p2rank,strict,1
+partner,9IK6,s769,13,1,1,p2rank,strict,1
+partner,9LBD,s114,10,1,1,p2rank,strict,1
+partner,9UX4,s955,1,0,0,p2rank,strict,1
+partner,9UKS,s286,3,0,0,p2rank,strict,1
+partner,6S8Q,s963,2,0,0,p2rank,strict,1
+partner,7VDA,s134,4,0,0,p2rank,strict,1
+partner,1RYP,s525,1,0,0,p2rank,strict,1
+stripped,1AO0,s15,1,1,1,p2rank,strict,1
+stripped,1B4K,s348,1,0,0,p2rank,strict,1
+stripped,1DKU,s749,1,0,0,p2rank,strict,1
+stripped,1FAP,s939,1,1,1,p2rank,strict,1
+stripped,1EXV,s709,2,0,1,p2rank,strict,1
+stripped,1FX2,s460,1,1,1,p2rank,strict,1
+stripped,1FIY,s191,1,0,0,p2rank,strict,1
+stripped,1I1Q,s21,1,0,1,p2rank,strict,1
+stripped,1IQ5,s652,1,0,0,p2rank,strict,1
+stripped,1I2D,s28,1,0,0,p2rank,strict,1
+stripped,1L5G,s719,1,0,1,p2rank,strict,1
+stripped,1MSV,s637,1,1,1,p2rank,strict,1
+stripped,1NJJ,s389,1,0,0,p2rank,strict,1
+stripped,1NE7,s117,1,0,1,p2rank,strict,1
+stripped,1QQA,s281,1,0,0,p2rank,strict,1
+stripped,1UM8,s314,1,0,0,p2rank,strict,1
+stripped,1PCQ,s147,1,1,1,p2rank,strict,1
+stripped,1W25,s394,1,0,0,p2rank,strict,1
+stripped,1T36,s60,2,1,1,p2rank,strict,1
+stripped,1XJF,s220,1,0,0,p2rank,strict,1
+stripped,1XTU,s246,1,0,1,p2rank,strict,1
+stripped,2EWN,s39,1,1,1,p2rank,strict,1
+stripped,2HH7,s474,1,0,0,p2rank,strict,1
+stripped,2J0X,s358,1,0,0,p2rank,strict,1
+stripped,2JFN,s270,1,0,0,p2rank,strict,1
+stripped,2NS8,s368,1,0,1,p2rank,strict,1
+stripped,2ORO,s387,1,1,1,p2rank,strict,1
+stripped,2PBK,s354,1,0,0,p2rank,strict,1
+stripped,2QMX,s199,1,0,1,p2rank,strict,1
+stripped,2RDE,s521,1,1,1,p2rank,strict,1
+stripped,2RD5,s184,1,0,1,p2rank,strict,1
+stripped,2VPR,s374,1,1,1,p2rank,strict,1
+stripped,3ALO,s819,1,0,1,p2rank,strict,1
+stripped,3AV0,s423,1,0,0,p2rank,strict,1
+stripped,3B1U,s930,2,0,0,p2rank,strict,1
+stripped,3CDE,s301,1,0,0,p2rank,strict,1
+stripped,3F6H,s336,1,0,0,p2rank,strict,1
+stripped,3HNF,s602,1,0,0,p2rank,strict,1
+stripped,3KH5,s19,1,0,0,p2rank,strict,1
+stripped,3LC6,s414,1,1,1,p2rank,strict,1
+stripped,3MWB,s200,1,0,0,p2rank,strict,1
+stripped,3PA8,s520,1,0,0,p2rank,strict,1
+stripped,3V4F,s854,1,0,0,p2rank,strict,1
+stripped,3WMG,s583,1,0,0,p2rank,strict,1
+stripped,3ZQF,s369,1,1,1,p2rank,strict,1
+stripped,3ZQG,s370,1,0,1,p2rank,strict,1
+stripped,3ZQH,s371,1,1,1,p2rank,strict,1
+stripped,4BQH,s116,1,1,1,p2rank,strict,1
+stripped,4CFH,s970,1,0,1,p2rank,strict,1
+stripped,4EJF,s654,1,0,0,p2rank,strict,1
+stripped,4FKZ,s238,1,0,0,p2rank,strict,1
+stripped,4H36,s905,1,0,0,p2rank,strict,1
+stripped,4H39,s903,1,1,1,p2rank,strict,1
+stripped,4GVL,s461,1,0,0,p2rank,strict,1
+stripped,4H3B,s904,1,0,1,p2rank,strict,1
+stripped,4JA8,s726,1,1,1,p2rank,strict,1
+stripped,4JN4,s417,1,1,1,p2rank,strict,1
+stripped,4JKT,s416,1,0,1,p2rank,strict,1
+stripped,4MBS,s63,1,0,0,p2rank,strict,1
+stripped,4O3T,s154,1,0,0,p2rank,strict,1
+stripped,4O3U,s155,1,0,0,p2rank,strict,1
+stripped,4OV4,s624,1,1,1,p2rank,strict,1
+stripped,4P86,s577,1,0,1,p2rank,strict,1
+stripped,4P02,s395,1,0,0,p2rank,strict,1
+stripped,4Q9O,s505,1,1,1,p2rank,strict,1
+stripped,4QPL,s940,1,1,1,p2rank,strict,1
+stripped,4RW6,s542,1,0,0,p2rank,strict,1
+stripped,4TVG,s500,1,0,1,p2rank,strict,1
+stripped,5AA4,s562,1,0,0,p2rank,strict,1
+stripped,4ZHT,s773,1,0,0,p2rank,strict,1
+stripped,5CRL,s563,1,0,0,p2rank,strict,1
+stripped,4YPL,s619,1,0,0,p2rank,strict,1
+stripped,4Z87,s80,3,0,1,p2rank,strict,1
+stripped,5DIG,s837,1,1,1,p2rank,strict,1
+stripped,5FII,s742,1,0,1,p2rank,strict,1
+stripped,5HTB,s989,1,0,1,p2rank,strict,1
+stripped,5HTC,s988,1,0,1,p2rank,strict,1
+stripped,5IWD,s547,1,0,0,p2rank,strict,1
+stripped,5HUD,s598,1,0,1,p2rank,strict,1
+stripped,5J94,s820,1,0,1,p2rank,strict,1
+stripped,5J6F,s518,1,0,1,p2rank,strict,1
+stripped,5K5M,s573,1,0,0,p2rank,strict,1
+stripped,5KGW,s306,1,1,1,p2rank,strict,1
+stripped,5KLQ,s540,1,0,0,p2rank,strict,1
+stripped,5LM4,s901,1,1,1,p2rank,strict,1
+stripped,5FTJ,s900,1,0,0,p2rank,strict,1
+stripped,5O2D,s966,1,1,1,p2rank,strict,1
+stripped,5NPP,s567,1,0,0,p2rank,strict,1
+stripped,5OLK,s587,1,0,0,p2rank,strict,1
+stripped,5U7O,s556,1,0,0,p2rank,strict,1
+stripped,5W40,s553,1,0,0,p2rank,strict,1
+stripped,5W6Y,s504,1,0,0,p2rank,strict,1
+stripped,5X7D,s840,1,0,1,p2rank,strict,1
+stripped,6BMU,s753,2,0,0,p2rank,strict,1
+partner,1CEV,s469,3,0,0,passer,strict,1
+partner,1BR2,s359,2,0,0,passer,strict,1
+partner,1A49,s581,2,0,0,passer,strict,1
+partner,1G94,s513,1,0,0,passer,strict,1
+partner,1BSR,s256,1,0,0,passer,strict,1
+partner,1H7B,s223,4,0,0,passer,strict,1
+partner,1IIN,s454,1,0,0,passer,strict,1
+partner,1KGI,s459,1,1,1,passer,strict,1
+partner,1KMO,s95,3,0,0,passer,strict,1
+partner,1KY8,s137,7,0,0,passer,strict,1
+partner,1LDB,s172,2,0,0,passer,strict,1
+partner,1MJN,s721,6,0,1,passer,strict,1
+partner,1HW1,s468,1,0,0,passer,strict,1
+partner,1LLQ,s182,1,0,0,passer,strict,1
+partner,1PYY,s605,1,0,0,passer,strict,1
+partner,1QX2,s522,3,1,1,passer,strict,1
+partner,1OS8,s398,2,0,0,passer,strict,1
+partner,1R1U,s337,1,0,0,passer,strict,1
+partner,1SXV,s545,2,0,1,passer,strict,1
+partner,1TX2,s475,4,0,0,passer,strict,1
+partner,1U7G,s564,1,0,0,passer,strict,1
+partner,1Q06,s618,1,0,0,passer,strict,1
+partner,1E5X,s227,1,0,0,passer,strict,1
+partner,1WPT,s160,3,0,1,passer,strict,1
+partner,1XOZ,s744,1,1,1,passer,strict,1
+partner,1Z0N,s17,2,0,0,passer,strict,1
+partner,1F9N,s326,1,1,1,passer,strict,1
+partner,1Z8O,s76,2,0,0,passer,strict,1
+partner,1YGY,s195,1,0,0,passer,strict,1
+partner,2A65,s413,4,0,1,passer,strict,1
+partner,2B5T,s812,7,0,0,passer,strict,1
+partner,2I1Q,s435,2,1,1,passer,strict,1
+partner,2I87,s77,1,0,0,passer,strict,1
+partner,2AIR,s24,27,0,0,passer,strict,1
+partner,2NW9,s228,1,0,1,passer,strict,1
+partner,2O3E,s473,1,0,0,passer,strict,1
+partner,2O6I,s382,2,0,0,passer,strict,1
+partner,2OB3,s187,1,0,0,passer,strict,1
+partner,2PFK,s808,1,0,1,passer,strict,1
+partner,2NXW,s189,2,0,0,passer,strict,1
+partner,2P2D,s181,2,0,1,passer,strict,1
+partner,2PUW,s458,3,0,0,passer,strict,1
+partner,2QXF,s378,1,0,0,passer,strict,1
+partner,2V0H,s115,1,0,0,passer,strict,1
+partner,2W72,s807,17,0,0,passer,strict,1
+partner,2W93,s204,2,1,1,passer,strict,1
+partner,2ZRJ,s214,1,0,0,passer,strict,1
+partner,3AOV,s889,1,0,0,passer,strict,1
+partner,3D0S,s969,4,0,1,passer,strict,1
+partner,2Q3E,s853,2,0,0,passer,strict,1
+partner,3E6D,s381,4,0,1,passer,strict,1
+partner,2XAP,s219,2,0,0,passer,strict,1
+partner,3GLK,s365,1,0,0,passer,strict,1
+partner,3GH0,s771,3,1,1,passer,strict,1
+partner,3EZW,s138,1,0,0,passer,strict,1
+partner,3K8U,s549,1,0,0,passer,strict,1
+partner,3LGI,s258,2,0,0,passer,strict,1
+partner,3N1C,s193,2,0,1,passer,strict,1
+partner,3N4I,s248,1,0,0,passer,strict,1
+partner,3NT1,s332,3,0,1,passer,strict,1
+partner,3P7L,s162,1,0,0,passer,strict,1
+partner,3PID,s376,1,0,0,passer,strict,1
+partner,3U9W,s925,1,0,0,passer,strict,1
+partner,3V7D,s334,1,0,0,passer,strict,1
+partner,3X1J,s560,2,1,1,passer,strict,1
+partner,3ZG5,s472,2,0,0,passer,strict,1
+partner,3WG9,s606,1,0,0,passer,strict,1
+partner,3ZOU,s601,1,0,0,passer,strict,1
+partner,45PC,s349,1,0,0,passer,strict,1
+partner,4AFY,s383,1,0,0,passer,strict,1
+partner,4AVA,s379,2,0,0,passer,strict,1
+partner,4BNW,s397,16,0,0,passer,strict,1
+partner,4CLF,s935,16,0,1,passer,strict,1
+partner,4ETX,s443,3,0,0,passer,strict,1
+partner,4F29,s614,3,0,0,passer,strict,1
+partner,3UOA,s927,1,0,0,passer,strict,1
+partner,4FOI,s714,3,0,0,passer,strict,1
+partner,4G63,s503,1,0,0,passer,strict,1
+partner,4GMU,s533,1,1,1,passer,strict,1
+partner,4FDZ,s532,1,0,0,passer,strict,1
+partner,4GZC,s610,1,0,0,passer,strict,1
+partner,4BKX,s887,1,0,0,passer,strict,1
+partner,4NAI,s319,9,0,0,passer,strict,1
+partner,4P9E,s82,2,0,0,passer,strict,1
+partner,4NCZ,s530,2,0,0,passer,strict,1
+partner,4JAD,s68,3,0,0,passer,strict,1
+partner,4PXD,s457,1,0,0,passer,strict,1
+partner,4QEK,s546,2,0,0,passer,strict,1
+partner,4U3E,s539,1,0,0,passer,strict,1
+partner,4WWF,s440,2,1,1,passer,strict,1
+partner,4XD0,s597,1,0,0,passer,strict,1
+partner,4YSE,s364,3,0,0,passer,strict,1
+partner,4ZSB,s442,4,0,0,passer,strict,1
+partner,4YI9,s215,2,0,0,passer,strict,1
+partner,4W82,s866,1,0,0,passer,strict,1
+partner,5CG5,s822,25,0,0,passer,strict,1
+partner,5DEC,s534,1,0,0,passer,strict,1
+partner,5DK4,s235,6,0,0,passer,strict,1
+partner,5F6E,s971,2,0,1,passer,strict,1
+partner,5E4H,s386,4,0,0,passer,strict,1
+partner,5FTG,s928,1,0,0,passer,strict,1
+partner,5J71,s754,5,0,0,passer,strict,1
+partner,5JWA,s548,1,0,0,passer,strict,1
+partner,5NAK,s579,1,1,1,passer,strict,1
+partner,5NZG,s574,3,0,0,passer,strict,1
+partner,5T46,s821,3,0,0,passer,strict,1
+partner,5KYC,s850,2,1,1,passer,strict,1
+partner,5VCC,s666,1,0,0,passer,strict,1
+partner,5WO7,s612,1,0,0,passer,strict,1
+partner,5X12,s591,3,0,1,passer,strict,1
+partner,5YK9,s623,2,0,1,passer,strict,1
+partner,5UE3,s965,1,0,0,passer,strict,1
+partner,6CGM,s586,2,0,1,passer,strict,1
+partner,6BRG,s616,2,1,1,passer,strict,1
+partner,6D2M,s625,1,0,0,passer,strict,1
+partner,6CZL,s593,1,0,0,passer,strict,1
+partner,6EXM,s396,1,1,1,passer,strict,1
+partner,6GPK,s975,1,0,1,passer,strict,1
+partner,6HL7,s585,1,1,1,passer,strict,1
+partner,6MWD,s558,4,0,1,passer,strict,1
+partner,6NRH,s990,1,0,0,passer,strict,1
+partner,6LVS,s979,1,0,0,passer,strict,1
+partner,6R8U,s10,1,0,0,passer,strict,1
+partner,6T7K,s544,2,0,0,passer,strict,1
+partner,6TLE,s984,34,0,0,passer,strict,1
+partner,6R29,s320,2,0,0,passer,strict,1
+partner,6TN1,s976,1,0,0,passer,strict,1
+partner,6AM7,s234,1,1,1,passer,strict,1
+partner,6X88,s190,1,0,0,passer,strict,1
+partner,6Z4N,s186,1,0,0,passer,strict,1
+partner,7AIS,s9,5,0,0,passer,strict,1
+partner,7BES,s244,1,0,1,passer,strict,1
+partner,7BRI,s161,3,0,0,passer,strict,1
+partner,7FQI,s961,4,0,1,passer,strict,1
+partner,7G2W,s578,3,1,1,passer,strict,1
+partner,7KKG,s89,2,1,1,passer,strict,1
+partner,7LKL,s232,21,1,1,passer,strict,1
+partner,7L6Q,s519,1,0,0,passer,strict,1
+partner,7RWG,s960,1,1,1,passer,strict,1
+partner,7UE7,s741,1,1,1,passer,strict,1
+partner,7UZ1,s620,1,1,1,passer,strict,1
+partner,7WJV,s113,14,0,0,passer,strict,1
+partner,8CCW,s959,1,0,0,passer,strict,1
+partner,8E0S,s2,1,1,1,passer,strict,1
+partner,8E1A,s861,21,0,0,passer,strict,1
+partner,8FV9,s75,1,0,0,passer,strict,1
+partner,8E71,s331,1,0,0,passer,strict,1
+partner,8GRG,s973,3,0,0,passer,strict,1
+partner,8PDD,s589,2,1,1,passer,strict,1
+partner,8RZ9,s937,5,1,1,passer,strict,1
+partner,8SHR,s888,4,0,0,passer,strict,1
+partner,8SLB,s390,3,0,0,passer,strict,1
+partner,9EZ2,s882,1,0,1,passer,strict,1
+partner,9FOH,s873,2,0,0,passer,strict,1
+partner,9GP4,s977,1,1,1,passer,strict,1
+partner,9GTW,s899,1,0,0,passer,strict,1
+partner,9JIT,s831,3,0,1,passer,strict,1
+partner,9HCO,s717,2,1,1,passer,strict,1
+partner,9IK6,s769,13,1,1,passer,strict,1
+partner,9LBD,s114,10,0,0,passer,strict,1
+partner,9UX4,s955,1,0,1,passer,strict,1
+partner,9UKS,s286,3,0,0,passer,strict,1
+partner,6S8Q,s963,2,0,0,passer,strict,1
+partner,7VDA,s134,4,0,0,passer,strict,1
+partner,1RYP,s525,1,0,0,passer,strict,1
+stripped,1AO0,s15,1,1,1,passer,strict,1
+stripped,1B4K,s348,1,0,0,passer,strict,1
+stripped,1DKU,s749,1,1,1,passer,strict,1
+stripped,1FAP,s939,1,1,1,passer,strict,1
+stripped,1EXV,s709,2,1,1,passer,strict,1
+stripped,1FX2,s460,1,0,0,passer,strict,1
+stripped,1FIY,s191,1,0,0,passer,strict,1
+stripped,1I1Q,s21,1,0,1,passer,strict,1
+stripped,1IQ5,s652,1,0,0,passer,strict,1
+stripped,1I2D,s28,1,0,0,passer,strict,1
+stripped,1L5G,s719,1,0,0,passer,strict,1
+stripped,1MSV,s637,1,0,0,passer,strict,1
+stripped,1NJJ,s389,1,0,0,passer,strict,1
+stripped,1NE7,s117,1,0,0,passer,strict,1
+stripped,1QQA,s281,1,1,1,passer,strict,1
+stripped,1UM8,s314,1,0,0,passer,strict,1
+stripped,1PCQ,s147,1,0,0,passer,strict,1
+stripped,1W25,s394,1,0,0,passer,strict,1
+stripped,1T36,s60,2,0,0,passer,strict,1
+stripped,1XJF,s220,1,0,1,passer,strict,1
+stripped,1XTU,s246,1,1,1,passer,strict,1
+stripped,2EWN,s39,1,0,1,passer,strict,1
+stripped,2HH7,s474,1,0,0,passer,strict,1
+stripped,2J0X,s358,1,0,1,passer,strict,1
+stripped,2JFN,s270,1,0,0,passer,strict,1
+stripped,2NS8,s368,1,0,0,passer,strict,1
+stripped,2ORO,s387,1,1,1,passer,strict,1
+stripped,2PBK,s354,1,0,0,passer,strict,1
+stripped,2QMX,s199,1,0,0,passer,strict,1
+stripped,2RDE,s521,1,0,1,passer,strict,1
+stripped,2RD5,s184,1,0,0,passer,strict,1
+stripped,2VPR,s374,1,1,1,passer,strict,1
+stripped,3ALO,s819,1,0,1,passer,strict,1
+stripped,3AV0,s423,1,0,0,passer,strict,1
+stripped,3B1U,s930,2,0,0,passer,strict,1
+stripped,3CDE,s301,1,0,0,passer,strict,1
+stripped,3F6H,s336,1,0,0,passer,strict,1
+stripped,3HNF,s602,1,0,0,passer,strict,1
+stripped,3KH5,s19,1,1,1,passer,strict,1
+stripped,3LC6,s414,1,1,1,passer,strict,1
+stripped,3MWB,s200,1,0,0,passer,strict,1
+stripped,3PA8,s520,1,0,1,passer,strict,1
+stripped,3V4F,s854,1,0,0,passer,strict,1
+stripped,3WMG,s583,1,0,0,passer,strict,1
+stripped,3ZQF,s369,1,0,0,passer,strict,1
+stripped,3ZQG,s370,1,0,1,passer,strict,1
+stripped,3ZQH,s371,1,1,1,passer,strict,1
+stripped,4BQH,s116,1,1,1,passer,strict,1
+stripped,4CFH,s970,1,0,0,passer,strict,1
+stripped,4EJF,s654,1,0,0,passer,strict,1
+stripped,4FKZ,s238,1,0,1,passer,strict,1
+stripped,4H36,s905,1,0,0,passer,strict,1
+stripped,4H39,s903,1,0,1,passer,strict,1
+stripped,4GVL,s461,1,0,0,passer,strict,1
+stripped,4H3B,s904,1,0,1,passer,strict,1
+stripped,4JA8,s726,1,1,1,passer,strict,1
+stripped,4JN4,s417,1,0,0,passer,strict,1
+stripped,4JKT,s416,1,1,1,passer,strict,1
+stripped,4MBS,s63,1,0,0,passer,strict,1
+stripped,4O3T,s154,1,0,0,passer,strict,1
+stripped,4O3U,s155,1,0,0,passer,strict,1
+stripped,4OV4,s624,1,1,1,passer,strict,1
+stripped,4P86,s577,1,0,0,passer,strict,1
+stripped,4P02,s395,1,0,0,passer,strict,1
+stripped,4Q9O,s505,1,1,1,passer,strict,1
+stripped,4QPL,s940,1,0,0,passer,strict,1
+stripped,4RW6,s542,1,0,0,passer,strict,1
+stripped,4TVG,s500,1,0,0,passer,strict,1
+stripped,5AA4,s562,1,1,1,passer,strict,1
+stripped,4ZHT,s773,1,0,0,passer,strict,1
+stripped,5CRL,s563,1,0,0,passer,strict,1
+stripped,4YPL,s619,1,0,0,passer,strict,1
+stripped,4Z87,s80,3,0,0,passer,strict,1
+stripped,5DIG,s837,1,0,1,passer,strict,1
+stripped,5FII,s742,1,0,1,passer,strict,1
+stripped,5HTB,s989,1,0,0,passer,strict,1
+stripped,5HTC,s988,1,0,0,passer,strict,1
+stripped,5IWD,s547,1,0,0,passer,strict,1
+stripped,5HUD,s598,1,0,0,passer,strict,1
+stripped,5J94,s820,1,0,0,passer,strict,1
+stripped,5J6F,s518,1,0,0,passer,strict,1
+stripped,5K5M,s573,1,1,1,passer,strict,1
+stripped,5KGW,s306,1,0,1,passer,strict,1
+stripped,5KLQ,s540,1,0,0,passer,strict,1
+stripped,5LM4,s901,1,0,0,passer,strict,1
+stripped,5FTJ,s900,1,0,0,passer,strict,1
+stripped,5O2D,s966,1,1,1,passer,strict,1
+stripped,5NPP,s567,1,0,0,passer,strict,1
+stripped,5OLK,s587,1,0,0,passer,strict,1
+stripped,5U7O,s556,1,1,1,passer,strict,1
+stripped,5W40,s553,1,0,0,passer,strict,1
+stripped,5W6Y,s504,1,1,1,passer,strict,1
+stripped,5X7D,s840,1,0,1,passer,strict,1
+stripped,6BMU,s753,2,1,1,passer,strict,1
+partner,1CEV,s469,3,1,1,AlloPlex,lenient,1
+partner,1BR2,s359,2,1,1,AlloPlex,lenient,1
+partner,1A49,s581,2,0,0,AlloPlex,lenient,1
+partner,1G94,s513,1,1,1,AlloPlex,lenient,1
+partner,1BSR,s256,1,0,1,AlloPlex,lenient,1
+partner,1H7B,s223,4,1,1,AlloPlex,lenient,1
+partner,1IIN,s454,1,1,1,AlloPlex,lenient,1
+partner,1KGI,s459,1,1,1,AlloPlex,lenient,1
+partner,1KMO,s95,3,0,1,AlloPlex,lenient,1
+partner,1KY8,s137,7,0,1,AlloPlex,lenient,1
+partner,1LDB,s172,2,0,1,AlloPlex,lenient,1
+partner,1MJN,s721,6,0,0,AlloPlex,lenient,1
+partner,1HW1,s468,1,1,1,AlloPlex,lenient,1
+partner,1LLQ,s182,1,0,1,AlloPlex,lenient,1
+partner,1PYY,s605,1,0,0,AlloPlex,lenient,1
+partner,1QX2,s522,3,1,1,AlloPlex,lenient,1
+partner,1OS8,s398,2,0,1,AlloPlex,lenient,1
+partner,1R1U,s337,1,0,0,AlloPlex,lenient,1
+partner,1SXV,s545,2,1,1,AlloPlex,lenient,1
+partner,1TX2,s475,4,0,1,AlloPlex,lenient,1
+partner,1U7G,s564,1,0,0,AlloPlex,lenient,1
+partner,1Q06,s618,1,0,1,AlloPlex,lenient,1
+partner,1E5X,s227,1,1,1,AlloPlex,lenient,1
+partner,1WPT,s160,3,1,1,AlloPlex,lenient,1
+partner,1XOZ,s744,1,1,1,AlloPlex,lenient,1
+partner,1Z0N,s17,2,0,0,AlloPlex,lenient,1
+partner,1F9N,s326,1,1,1,AlloPlex,lenient,1
+partner,1Z8O,s76,2,1,1,AlloPlex,lenient,1
+partner,1YGY,s195,1,1,1,AlloPlex,lenient,1
+partner,2A65,s413,4,1,1,AlloPlex,lenient,1
+partner,2B5T,s812,7,1,1,AlloPlex,lenient,1
+partner,2I1Q,s435,2,1,1,AlloPlex,lenient,1
+partner,2I87,s77,1,0,0,AlloPlex,lenient,1
+partner,2AIR,s24,27,0,1,AlloPlex,lenient,1
+partner,2NW9,s228,1,0,1,AlloPlex,lenient,1
+partner,2O3E,s473,1,1,1,AlloPlex,lenient,1
+partner,2O6I,s382,2,0,1,AlloPlex,lenient,1
+partner,2OB3,s187,1,0,0,AlloPlex,lenient,1
+partner,2PFK,s808,1,1,1,AlloPlex,lenient,1
+partner,2NXW,s189,2,0,0,AlloPlex,lenient,1
+partner,2P2D,s181,2,0,1,AlloPlex,lenient,1
+partner,2PUW,s458,3,0,0,AlloPlex,lenient,1
+partner,2QXF,s378,1,0,0,AlloPlex,lenient,1
+partner,2V0H,s115,1,0,0,AlloPlex,lenient,1
+partner,2W72,s807,17,1,1,AlloPlex,lenient,1
+partner,2W93,s204,2,1,1,AlloPlex,lenient,1
+partner,2ZRJ,s214,1,0,0,AlloPlex,lenient,1
+partner,3AOV,s889,1,0,1,AlloPlex,lenient,1
+partner,3D0S,s969,4,1,1,AlloPlex,lenient,1
+partner,2Q3E,s853,2,1,1,AlloPlex,lenient,1
+partner,3E6D,s381,4,1,1,AlloPlex,lenient,1
+partner,2XAP,s219,2,1,1,AlloPlex,lenient,1
+partner,3GLK,s365,1,0,1,AlloPlex,lenient,1
+partner,3GH0,s771,3,1,1,AlloPlex,lenient,1
+partner,3EZW,s138,1,0,0,AlloPlex,lenient,1
+partner,3K8U,s549,1,0,0,AlloPlex,lenient,1
+partner,3LGI,s258,2,1,1,AlloPlex,lenient,1
+partner,3N1C,s193,2,0,1,AlloPlex,lenient,1
+partner,3N4I,s248,1,0,0,AlloPlex,lenient,1
+partner,3NT1,s332,3,1,1,AlloPlex,lenient,1
+partner,3P7L,s162,1,0,0,AlloPlex,lenient,1
+partner,3PID,s376,1,0,1,AlloPlex,lenient,1
+partner,3U9W,s925,1,0,0,AlloPlex,lenient,1
+partner,3V7D,s334,1,0,0,AlloPlex,lenient,1
+partner,3X1J,s560,2,1,1,AlloPlex,lenient,1
+partner,3ZG5,s472,2,1,1,AlloPlex,lenient,1
+partner,3WG9,s606,1,1,1,AlloPlex,lenient,1
+partner,3ZOU,s601,1,1,1,AlloPlex,lenient,1
+partner,45PC,s349,1,1,1,AlloPlex,lenient,1
+partner,4AFY,s383,1,1,1,AlloPlex,lenient,1
+partner,4AVA,s379,2,0,1,AlloPlex,lenient,1
+partner,4BNW,s397,16,1,1,AlloPlex,lenient,1
+partner,4CLF,s935,16,1,1,AlloPlex,lenient,1
+partner,4ETX,s443,3,0,1,AlloPlex,lenient,1
+partner,4F29,s614,3,1,1,AlloPlex,lenient,1
+partner,3UOA,s927,1,0,0,AlloPlex,lenient,1
+partner,4FOI,s714,3,1,1,AlloPlex,lenient,1
+partner,4G63,s503,1,0,1,AlloPlex,lenient,1
+partner,4GMU,s533,1,0,1,AlloPlex,lenient,1
+partner,4FDZ,s532,1,0,0,AlloPlex,lenient,1
+partner,4GZC,s610,1,0,1,AlloPlex,lenient,1
+partner,4BKX,s887,1,1,1,AlloPlex,lenient,1
+partner,4NAI,s319,9,1,1,AlloPlex,lenient,1
+partner,4P9E,s82,2,0,0,AlloPlex,lenient,1
+partner,4NCZ,s530,2,1,1,AlloPlex,lenient,1
+partner,4JAD,s68,3,0,1,AlloPlex,lenient,1
+partner,4PXD,s457,1,1,1,AlloPlex,lenient,1
+partner,4QEK,s546,2,0,0,AlloPlex,lenient,1
+partner,4U3E,s539,1,1,1,AlloPlex,lenient,1
+partner,4WWF,s440,2,1,1,AlloPlex,lenient,1
+partner,4XD0,s597,1,0,1,AlloPlex,lenient,1
+partner,4YSE,s364,3,0,0,AlloPlex,lenient,1
+partner,4ZSB,s442,4,1,1,AlloPlex,lenient,1
+partner,4YI9,s215,2,0,0,AlloPlex,lenient,1
+partner,4W82,s866,1,0,0,AlloPlex,lenient,1
+partner,5CG5,s822,25,1,1,AlloPlex,lenient,1
+partner,5DEC,s534,1,1,1,AlloPlex,lenient,1
+partner,5DK4,s235,6,1,1,AlloPlex,lenient,1
+partner,5F6E,s971,2,0,0,AlloPlex,lenient,1
+partner,5E4H,s386,4,0,0,AlloPlex,lenient,1
+partner,5FTG,s928,1,0,1,AlloPlex,lenient,1
+partner,5J71,s754,5,1,1,AlloPlex,lenient,1
+partner,5JWA,s548,1,0,0,AlloPlex,lenient,1
+partner,5NAK,s579,1,1,1,AlloPlex,lenient,1
+partner,5NZG,s574,3,0,0,AlloPlex,lenient,1
+partner,5T46,s821,3,1,1,AlloPlex,lenient,1
+partner,5KYC,s850,2,1,1,AlloPlex,lenient,1
+partner,5VCC,s666,1,1,1,AlloPlex,lenient,1
+partner,5WO7,s612,1,0,0,AlloPlex,lenient,1
+partner,5X12,s591,3,1,1,AlloPlex,lenient,1
+partner,5YK9,s623,2,1,1,AlloPlex,lenient,1
+partner,5UE3,s965,1,0,1,AlloPlex,lenient,1
+partner,6CGM,s586,2,0,1,AlloPlex,lenient,1
+partner,6BRG,s616,2,1,1,AlloPlex,lenient,1
+partner,6D2M,s625,1,0,1,AlloPlex,lenient,1
+partner,6CZL,s593,1,1,1,AlloPlex,lenient,1
+partner,6EXM,s396,1,1,1,AlloPlex,lenient,1
+partner,6GPK,s975,1,1,1,AlloPlex,lenient,1
+partner,6HL7,s585,1,1,1,AlloPlex,lenient,1
+partner,6MWD,s558,4,1,1,AlloPlex,lenient,1
+partner,6NRH,s990,1,1,1,AlloPlex,lenient,1
+partner,6LVS,s979,1,0,1,AlloPlex,lenient,1
+partner,6R8U,s10,1,0,1,AlloPlex,lenient,1
+partner,6T7K,s544,2,1,1,AlloPlex,lenient,1
+partner,6TLE,s984,34,1,1,AlloPlex,lenient,1
+partner,6R29,s320,2,0,0,AlloPlex,lenient,1
+partner,6TN1,s976,1,1,1,AlloPlex,lenient,1
+partner,6AM7,s234,1,1,1,AlloPlex,lenient,1
+partner,6X88,s190,1,1,1,AlloPlex,lenient,1
+partner,6Z4N,s186,1,0,1,AlloPlex,lenient,1
+partner,7AIS,s9,5,1,1,AlloPlex,lenient,1
+partner,7BES,s244,1,1,1,AlloPlex,lenient,1
+partner,7BRI,s161,3,1,1,AlloPlex,lenient,1
+partner,7FQI,s961,4,0,0,AlloPlex,lenient,1
+partner,7G2W,s578,3,1,1,AlloPlex,lenient,1
+partner,7KKG,s89,2,0,1,AlloPlex,lenient,1
+partner,7LKL,s232,21,1,1,AlloPlex,lenient,1
+partner,7L6Q,s519,1,0,0,AlloPlex,lenient,1
+partner,7RWG,s960,1,1,1,AlloPlex,lenient,1
+partner,7UE7,s741,1,1,1,AlloPlex,lenient,1
+partner,7UZ1,s620,1,1,1,AlloPlex,lenient,1
+partner,7WJV,s113,14,0,1,AlloPlex,lenient,1
+partner,8CCW,s959,1,1,1,AlloPlex,lenient,1
+partner,8E0S,s2,1,1,1,AlloPlex,lenient,1
+partner,8E1A,s861,21,0,1,AlloPlex,lenient,1
+partner,8FV9,s75,1,0,0,AlloPlex,lenient,1
+partner,8E71,s331,1,0,0,AlloPlex,lenient,1
+partner,8GRG,s973,3,1,1,AlloPlex,lenient,1
+partner,8PDD,s589,2,1,1,AlloPlex,lenient,1
+partner,8RZ9,s937,5,1,1,AlloPlex,lenient,1
+partner,8SHR,s888,4,0,0,AlloPlex,lenient,1
+partner,8SLB,s390,3,0,0,AlloPlex,lenient,1
+partner,9EZ2,s882,1,1,1,AlloPlex,lenient,1
+partner,9FOH,s873,2,1,1,AlloPlex,lenient,1
+partner,9GP4,s977,1,1,1,AlloPlex,lenient,1
+partner,9GTW,s899,1,0,0,AlloPlex,lenient,1
+partner,9JIT,s831,3,0,1,AlloPlex,lenient,1
+partner,9HCO,s717,2,1,1,AlloPlex,lenient,1
+partner,9IK6,s769,13,1,1,AlloPlex,lenient,1
+partner,9LBD,s114,10,1,1,AlloPlex,lenient,1
+partner,9UX4,s955,1,1,1,AlloPlex,lenient,1
+partner,9UKS,s286,3,1,1,AlloPlex,lenient,1
+partner,6S8Q,s963,2,0,1,AlloPlex,lenient,1
+partner,7VDA,s134,4,0,1,AlloPlex,lenient,1
+partner,1RYP,s525,1,0,0,AlloPlex,lenient,1
+stripped,1AO0,s15,1,1,1,AlloPlex,lenient,1
+stripped,1B4K,s348,1,0,0,AlloPlex,lenient,1
+stripped,1DKU,s749,1,1,1,AlloPlex,lenient,1
+stripped,1FAP,s939,1,1,1,AlloPlex,lenient,1
+stripped,1EXV,s709,2,1,1,AlloPlex,lenient,1
+stripped,1FX2,s460,1,0,1,AlloPlex,lenient,1
+stripped,1FIY,s191,1,0,0,AlloPlex,lenient,1
+stripped,1I1Q,s21,1,1,1,AlloPlex,lenient,1
+stripped,1IQ5,s652,1,0,1,AlloPlex,lenient,1
+stripped,1I2D,s28,1,1,1,AlloPlex,lenient,1
+stripped,1L5G,s719,1,0,0,AlloPlex,lenient,1
+stripped,1MSV,s637,1,0,1,AlloPlex,lenient,1
+stripped,1NJJ,s389,1,0,0,AlloPlex,lenient,1
+stripped,1NE7,s117,1,0,1,AlloPlex,lenient,1
+stripped,1QQA,s281,1,1,1,AlloPlex,lenient,1
+stripped,1UM8,s314,1,1,1,AlloPlex,lenient,1
+stripped,1PCQ,s147,1,1,1,AlloPlex,lenient,1
+stripped,1W25,s394,1,1,1,AlloPlex,lenient,1
+stripped,1T36,s60,2,1,1,AlloPlex,lenient,1
+stripped,1XJF,s220,1,1,1,AlloPlex,lenient,1
+stripped,1XTU,s246,1,1,1,AlloPlex,lenient,1
+stripped,2EWN,s39,1,1,1,AlloPlex,lenient,1
+stripped,2HH7,s474,1,0,1,AlloPlex,lenient,1
+stripped,2J0X,s358,1,0,1,AlloPlex,lenient,1
+stripped,2JFN,s270,1,0,1,AlloPlex,lenient,1
+stripped,2NS8,s368,1,1,1,AlloPlex,lenient,1
+stripped,2ORO,s387,1,1,1,AlloPlex,lenient,1
+stripped,2PBK,s354,1,1,1,AlloPlex,lenient,1
+stripped,2QMX,s199,1,1,1,AlloPlex,lenient,1
+stripped,2RDE,s521,1,1,1,AlloPlex,lenient,1
+stripped,2RD5,s184,1,0,0,AlloPlex,lenient,1
+stripped,2VPR,s374,1,1,1,AlloPlex,lenient,1
+stripped,3ALO,s819,1,1,1,AlloPlex,lenient,1
+stripped,3AV0,s423,1,1,1,AlloPlex,lenient,1
+stripped,3B1U,s930,2,1,1,AlloPlex,lenient,1
+stripped,3CDE,s301,1,1,1,AlloPlex,lenient,1
+stripped,3F6H,s336,1,0,0,AlloPlex,lenient,1
+stripped,3HNF,s602,1,0,1,AlloPlex,lenient,1
+stripped,3KH5,s19,1,1,1,AlloPlex,lenient,1
+stripped,3LC6,s414,1,1,1,AlloPlex,lenient,1
+stripped,3MWB,s200,1,1,1,AlloPlex,lenient,1
+stripped,3PA8,s520,1,0,1,AlloPlex,lenient,1
+stripped,3V4F,s854,1,0,0,AlloPlex,lenient,1
+stripped,3WMG,s583,1,0,0,AlloPlex,lenient,1
+stripped,3ZQF,s369,1,1,1,AlloPlex,lenient,1
+stripped,3ZQG,s370,1,1,1,AlloPlex,lenient,1
+stripped,3ZQH,s371,1,1,1,AlloPlex,lenient,1
+stripped,4BQH,s116,1,0,1,AlloPlex,lenient,1
+stripped,4CFH,s970,1,1,1,AlloPlex,lenient,1
+stripped,4EJF,s654,1,0,1,AlloPlex,lenient,1
+stripped,4FKZ,s238,1,1,1,AlloPlex,lenient,1
+stripped,4H36,s905,1,0,0,AlloPlex,lenient,1
+stripped,4H39,s903,1,1,1,AlloPlex,lenient,1
+stripped,4GVL,s461,1,0,0,AlloPlex,lenient,1
+stripped,4H3B,s904,1,1,1,AlloPlex,lenient,1
+stripped,4JA8,s726,1,1,1,AlloPlex,lenient,1
+stripped,4JN4,s417,1,1,1,AlloPlex,lenient,1
+stripped,4JKT,s416,1,1,1,AlloPlex,lenient,1
+stripped,4MBS,s63,1,1,1,AlloPlex,lenient,1
+stripped,4O3T,s154,1,1,1,AlloPlex,lenient,1
+stripped,4O3U,s155,1,0,0,AlloPlex,lenient,1
+stripped,4OV4,s624,1,1,1,AlloPlex,lenient,1
+stripped,4P86,s577,1,1,1,AlloPlex,lenient,1
+stripped,4P02,s395,1,0,0,AlloPlex,lenient,1
+stripped,4Q9O,s505,1,1,1,AlloPlex,lenient,1
+stripped,4QPL,s940,1,1,1,AlloPlex,lenient,1
+stripped,4RW6,s542,1,0,0,AlloPlex,lenient,1
+stripped,4TVG,s500,1,0,0,AlloPlex,lenient,1
+stripped,5AA4,s562,1,1,1,AlloPlex,lenient,1
+stripped,4ZHT,s773,1,1,1,AlloPlex,lenient,1
+stripped,5CRL,s563,1,0,1,AlloPlex,lenient,1
+stripped,4YPL,s619,1,0,0,AlloPlex,lenient,1
+stripped,4Z87,s80,3,1,1,AlloPlex,lenient,1
+stripped,5DIG,s837,1,1,1,AlloPlex,lenient,1
+stripped,5FII,s742,1,1,1,AlloPlex,lenient,1
+stripped,5HTB,s989,1,1,1,AlloPlex,lenient,1
+stripped,5HTC,s988,1,1,1,AlloPlex,lenient,1
+stripped,5IWD,s547,1,0,0,AlloPlex,lenient,1
+stripped,5HUD,s598,1,1,1,AlloPlex,lenient,1
+stripped,5J94,s820,1,0,1,AlloPlex,lenient,1
+stripped,5J6F,s518,1,1,1,AlloPlex,lenient,1
+stripped,5K5M,s573,1,0,1,AlloPlex,lenient,1
+stripped,5KGW,s306,1,1,1,AlloPlex,lenient,1
+stripped,5KLQ,s540,1,0,0,AlloPlex,lenient,1
+stripped,5LM4,s901,1,0,1,AlloPlex,lenient,1
+stripped,5FTJ,s900,1,1,1,AlloPlex,lenient,1
+stripped,5O2D,s966,1,1,1,AlloPlex,lenient,1
+stripped,5NPP,s567,1,1,1,AlloPlex,lenient,1
+stripped,5OLK,s587,1,1,1,AlloPlex,lenient,1
+stripped,5U7O,s556,1,1,1,AlloPlex,lenient,1
+stripped,5W40,s553,1,0,0,AlloPlex,lenient,1
+stripped,5W6Y,s504,1,1,1,AlloPlex,lenient,1
+stripped,5X7D,s840,1,0,1,AlloPlex,lenient,1
+stripped,6BMU,s753,2,1,1,AlloPlex,lenient,1
+partner,1CEV,s469,3,1,1,fpocket druggability,lenient,1
+partner,1BR2,s359,2,0,1,fpocket druggability,lenient,1
+partner,1A49,s581,2,0,0,fpocket druggability,lenient,1
+partner,1G94,s513,1,0,1,fpocket druggability,lenient,1
+partner,1BSR,s256,1,1,1,fpocket druggability,lenient,1
+partner,1H7B,s223,4,1,1,fpocket druggability,lenient,1
+partner,1IIN,s454,1,1,1,fpocket druggability,lenient,1
+partner,1KGI,s459,1,1,1,fpocket druggability,lenient,1
+partner,1KMO,s95,3,0,0,fpocket druggability,lenient,1
+partner,1KY8,s137,7,0,1,fpocket druggability,lenient,1
+partner,1LDB,s172,2,1,1,fpocket druggability,lenient,1
+partner,1MJN,s721,6,0,1,fpocket druggability,lenient,1
+partner,1HW1,s468,1,1,1,fpocket druggability,lenient,1
+partner,1LLQ,s182,1,0,0,fpocket druggability,lenient,1
+partner,1PYY,s605,1,0,0,fpocket druggability,lenient,1
+partner,1QX2,s522,3,0,1,fpocket druggability,lenient,1
+partner,1OS8,s398,2,0,0,fpocket druggability,lenient,1
+partner,1R1U,s337,1,0,0,fpocket druggability,lenient,1
+partner,1SXV,s545,2,1,1,fpocket druggability,lenient,1
+partner,1TX2,s475,4,1,1,fpocket druggability,lenient,1
+partner,1U7G,s564,1,0,0,fpocket druggability,lenient,1
+partner,1Q06,s618,1,0,1,fpocket druggability,lenient,1
+partner,1E5X,s227,1,0,1,fpocket druggability,lenient,1
+partner,1WPT,s160,3,1,1,fpocket druggability,lenient,1
+partner,1XOZ,s744,1,1,1,fpocket druggability,lenient,1
+partner,1Z0N,s17,2,0,0,fpocket druggability,lenient,1
+partner,1F9N,s326,1,0,0,fpocket druggability,lenient,1
+partner,1Z8O,s76,2,1,1,fpocket druggability,lenient,1
+partner,1YGY,s195,1,0,0,fpocket druggability,lenient,1
+partner,2A65,s413,4,0,1,fpocket druggability,lenient,1
+partner,2B5T,s812,7,1,1,fpocket druggability,lenient,1
+partner,2I1Q,s435,2,1,1,fpocket druggability,lenient,1
+partner,2I87,s77,1,0,0,fpocket druggability,lenient,1
+partner,2AIR,s24,27,0,0,fpocket druggability,lenient,1
+partner,2NW9,s228,1,0,1,fpocket druggability,lenient,1
+partner,2O3E,s473,1,1,1,fpocket druggability,lenient,1
+partner,2O6I,s382,2,0,0,fpocket druggability,lenient,1
+partner,2OB3,s187,1,0,0,fpocket druggability,lenient,1
+partner,2PFK,s808,1,0,0,fpocket druggability,lenient,1
+partner,2NXW,s189,2,0,1,fpocket druggability,lenient,1
+partner,2P2D,s181,2,0,0,fpocket druggability,lenient,1
+partner,2PUW,s458,3,0,0,fpocket druggability,lenient,1
+partner,2QXF,s378,1,0,1,fpocket druggability,lenient,1
+partner,2V0H,s115,1,0,0,fpocket druggability,lenient,1
+partner,2W72,s807,17,1,1,fpocket druggability,lenient,1
+partner,2W93,s204,2,0,0,fpocket druggability,lenient,1
+partner,2ZRJ,s214,1,1,1,fpocket druggability,lenient,1
+partner,3AOV,s889,1,0,0,fpocket druggability,lenient,1
+partner,3D0S,s969,4,0,1,fpocket druggability,lenient,1
+partner,2Q3E,s853,2,1,1,fpocket druggability,lenient,1
+partner,3E6D,s381,4,1,1,fpocket druggability,lenient,1
+partner,2XAP,s219,2,1,1,fpocket druggability,lenient,1
+partner,3GLK,s365,1,0,1,fpocket druggability,lenient,1
+partner,3GH0,s771,3,1,1,fpocket druggability,lenient,1
+partner,3EZW,s138,1,0,0,fpocket druggability,lenient,1
+partner,3K8U,s549,1,0,0,fpocket druggability,lenient,1
+partner,3LGI,s258,2,1,1,fpocket druggability,lenient,1
+partner,3N1C,s193,2,0,1,fpocket druggability,lenient,1
+partner,3N4I,s248,1,0,0,fpocket druggability,lenient,1
+partner,3NT1,s332,3,1,1,fpocket druggability,lenient,1
+partner,3P7L,s162,1,0,0,fpocket druggability,lenient,1
+partner,3PID,s376,1,0,1,fpocket druggability,lenient,1
+partner,3U9W,s925,1,0,0,fpocket druggability,lenient,1
+partner,3V7D,s334,1,0,0,fpocket druggability,lenient,1
+partner,3X1J,s560,2,1,1,fpocket druggability,lenient,1
+partner,3ZG5,s472,2,1,1,fpocket druggability,lenient,1
+partner,3WG9,s606,1,1,1,fpocket druggability,lenient,1
+partner,3ZOU,s601,1,1,1,fpocket druggability,lenient,1
+partner,45PC,s349,1,1,1,fpocket druggability,lenient,1
+partner,4AFY,s383,1,0,1,fpocket druggability,lenient,1
+partner,4AVA,s379,2,0,0,fpocket druggability,lenient,1
+partner,4BNW,s397,16,1,1,fpocket druggability,lenient,1
+partner,4CLF,s935,16,1,1,fpocket druggability,lenient,1
+partner,4ETX,s443,3,0,0,fpocket druggability,lenient,1
+partner,4F29,s614,3,1,1,fpocket druggability,lenient,1
+partner,3UOA,s927,1,0,1,fpocket druggability,lenient,1
+partner,4FOI,s714,3,1,1,fpocket druggability,lenient,1
+partner,4G63,s503,1,0,1,fpocket druggability,lenient,1
+partner,4GMU,s533,1,0,1,fpocket druggability,lenient,1
+partner,4FDZ,s532,1,0,0,fpocket druggability,lenient,1
+partner,4GZC,s610,1,0,0,fpocket druggability,lenient,1
+partner,4BKX,s887,1,1,1,fpocket druggability,lenient,1
+partner,4NAI,s319,9,0,0,fpocket druggability,lenient,1
+partner,4P9E,s82,2,0,0,fpocket druggability,lenient,1
+partner,4NCZ,s530,2,1,1,fpocket druggability,lenient,1
+partner,4JAD,s68,3,0,0,fpocket druggability,lenient,1
+partner,4PXD,s457,1,0,1,fpocket druggability,lenient,1
+partner,4QEK,s546,2,0,0,fpocket druggability,lenient,1
+partner,4U3E,s539,1,1,1,fpocket druggability,lenient,1
+partner,4WWF,s440,2,1,1,fpocket druggability,lenient,1
+partner,4XD0,s597,1,0,1,fpocket druggability,lenient,1
+partner,4YSE,s364,3,0,1,fpocket druggability,lenient,1
+partner,4ZSB,s442,4,1,1,fpocket druggability,lenient,1
+partner,4YI9,s215,2,0,0,fpocket druggability,lenient,1
+partner,4W82,s866,1,0,0,fpocket druggability,lenient,1
+partner,5CG5,s822,25,0,0,fpocket druggability,lenient,1
+partner,5DEC,s534,1,1,1,fpocket druggability,lenient,1
+partner,5DK4,s235,6,1,1,fpocket druggability,lenient,1
+partner,5F6E,s971,2,0,1,fpocket druggability,lenient,1
+partner,5E4H,s386,4,0,0,fpocket druggability,lenient,1
+partner,5FTG,s928,1,1,1,fpocket druggability,lenient,1
+partner,5J71,s754,5,0,1,fpocket druggability,lenient,1
+partner,5JWA,s548,1,0,0,fpocket druggability,lenient,1
+partner,5NAK,s579,1,1,1,fpocket druggability,lenient,1
+partner,5NZG,s574,3,0,0,fpocket druggability,lenient,1
+partner,5T46,s821,3,1,1,fpocket druggability,lenient,1
+partner,5KYC,s850,2,1,1,fpocket druggability,lenient,1
+partner,5VCC,s666,1,1,1,fpocket druggability,lenient,1
+partner,5WO7,s612,1,0,1,fpocket druggability,lenient,1
+partner,5X12,s591,3,1,1,fpocket druggability,lenient,1
+partner,5YK9,s623,2,0,1,fpocket druggability,lenient,1
+partner,5UE3,s965,1,0,1,fpocket druggability,lenient,1
+partner,6CGM,s586,2,1,1,fpocket druggability,lenient,1
+partner,6BRG,s616,2,1,1,fpocket druggability,lenient,1
+partner,6D2M,s625,1,0,0,fpocket druggability,lenient,1
+partner,6CZL,s593,1,1,1,fpocket druggability,lenient,1
+partner,6EXM,s396,1,1,1,fpocket druggability,lenient,1
+partner,6GPK,s975,1,0,1,fpocket druggability,lenient,1
+partner,6HL7,s585,1,0,1,fpocket druggability,lenient,1
+partner,6MWD,s558,4,1,1,fpocket druggability,lenient,1
+partner,6NRH,s990,1,1,1,fpocket druggability,lenient,1
+partner,6LVS,s979,1,0,0,fpocket druggability,lenient,1
+partner,6R8U,s10,1,0,0,fpocket druggability,lenient,1
+partner,6T7K,s544,2,1,1,fpocket druggability,lenient,1
+partner,6TLE,s984,34,0,1,fpocket druggability,lenient,1
+partner,6R29,s320,2,0,0,fpocket druggability,lenient,1
+partner,6TN1,s976,1,1,1,fpocket druggability,lenient,1
+partner,6AM7,s234,1,1,1,fpocket druggability,lenient,1
+partner,6X88,s190,1,0,1,fpocket druggability,lenient,1
+partner,6Z4N,s186,1,0,1,fpocket druggability,lenient,1
+partner,7AIS,s9,5,1,1,fpocket druggability,lenient,1
+partner,7BES,s244,1,1,1,fpocket druggability,lenient,1
+partner,7BRI,s161,3,1,1,fpocket druggability,lenient,1
+partner,7FQI,s961,4,0,1,fpocket druggability,lenient,1
+partner,7G2W,s578,3,1,1,fpocket druggability,lenient,1
+partner,7KKG,s89,2,0,1,fpocket druggability,lenient,1
+partner,7LKL,s232,21,1,1,fpocket druggability,lenient,1
+partner,7L6Q,s519,1,0,0,fpocket druggability,lenient,1
+partner,7RWG,s960,1,0,1,fpocket druggability,lenient,1
+partner,7UE7,s741,1,1,1,fpocket druggability,lenient,1
+partner,7UZ1,s620,1,0,1,fpocket druggability,lenient,1
+partner,7WJV,s113,14,0,0,fpocket druggability,lenient,1
+partner,8CCW,s959,1,1,1,fpocket druggability,lenient,1
+partner,8E0S,s2,1,1,1,fpocket druggability,lenient,1
+partner,8E1A,s861,21,0,1,fpocket druggability,lenient,1
+partner,8FV9,s75,1,0,0,fpocket druggability,lenient,1
+partner,8E71,s331,1,0,1,fpocket druggability,lenient,1
+partner,8GRG,s973,3,1,1,fpocket druggability,lenient,1
+partner,8PDD,s589,2,1,1,fpocket druggability,lenient,1
+partner,8RZ9,s937,5,1,1,fpocket druggability,lenient,1
+partner,8SHR,s888,4,0,0,fpocket druggability,lenient,1
+partner,8SLB,s390,3,0,0,fpocket druggability,lenient,1
+partner,9EZ2,s882,1,1,1,fpocket druggability,lenient,1
+partner,9FOH,s873,2,1,1,fpocket druggability,lenient,1
+partner,9GP4,s977,1,1,1,fpocket druggability,lenient,1
+partner,9GTW,s899,1,0,0,fpocket druggability,lenient,1
+partner,9JIT,s831,3,1,1,fpocket druggability,lenient,1
+partner,9HCO,s717,2,1,1,fpocket druggability,lenient,1
+partner,9IK6,s769,13,0,0,fpocket druggability,lenient,1
+partner,9LBD,s114,10,0,1,fpocket druggability,lenient,1
+partner,9UX4,s955,1,0,0,fpocket druggability,lenient,1
+partner,9UKS,s286,3,0,0,fpocket druggability,lenient,1
+partner,6S8Q,s963,2,0,1,fpocket druggability,lenient,1
+partner,7VDA,s134,4,0,0,fpocket druggability,lenient,1
+partner,1RYP,s525,1,0,0,fpocket druggability,lenient,1
+stripped,1AO0,s15,1,1,1,fpocket druggability,lenient,1
+stripped,1B4K,s348,1,0,0,fpocket druggability,lenient,1
+stripped,1DKU,s749,1,1,1,fpocket druggability,lenient,1
+stripped,1FAP,s939,1,1,1,fpocket druggability,lenient,1
+stripped,1EXV,s709,2,0,0,fpocket druggability,lenient,1
+stripped,1FX2,s460,1,0,0,fpocket druggability,lenient,1
+stripped,1FIY,s191,1,0,0,fpocket druggability,lenient,1
+stripped,1I1Q,s21,1,1,1,fpocket druggability,lenient,1
+stripped,1IQ5,s652,1,1,1,fpocket druggability,lenient,1
+stripped,1I2D,s28,1,0,1,fpocket druggability,lenient,1
+stripped,1L5G,s719,1,0,1,fpocket druggability,lenient,1
+stripped,1MSV,s637,1,1,1,fpocket druggability,lenient,1
+stripped,1NJJ,s389,1,0,0,fpocket druggability,lenient,1
+stripped,1NE7,s117,1,1,1,fpocket druggability,lenient,1
+stripped,1QQA,s281,1,1,1,fpocket druggability,lenient,1
+stripped,1UM8,s314,1,0,1,fpocket druggability,lenient,1
+stripped,1PCQ,s147,1,1,1,fpocket druggability,lenient,1
+stripped,1W25,s394,1,0,0,fpocket druggability,lenient,1
+stripped,1T36,s60,2,0,0,fpocket druggability,lenient,1
+stripped,1XJF,s220,1,1,1,fpocket druggability,lenient,1
+stripped,1XTU,s246,1,0,0,fpocket druggability,lenient,1
+stripped,2EWN,s39,1,0,1,fpocket druggability,lenient,1
+stripped,2HH7,s474,1,0,0,fpocket druggability,lenient,1
+stripped,2J0X,s358,1,0,1,fpocket druggability,lenient,1
+stripped,2JFN,s270,1,0,0,fpocket druggability,lenient,1
+stripped,2NS8,s368,1,1,1,fpocket druggability,lenient,1
+stripped,2ORO,s387,1,1,1,fpocket druggability,lenient,1
+stripped,2PBK,s354,1,1,1,fpocket druggability,lenient,1
+stripped,2QMX,s199,1,1,1,fpocket druggability,lenient,1
+stripped,2RDE,s521,1,0,0,fpocket druggability,lenient,1
+stripped,2RD5,s184,1,0,1,fpocket druggability,lenient,1
+stripped,2VPR,s374,1,1,1,fpocket druggability,lenient,1
+stripped,3ALO,s819,1,1,1,fpocket druggability,lenient,1
+stripped,3AV0,s423,1,0,0,fpocket druggability,lenient,1
+stripped,3B1U,s930,2,1,1,fpocket druggability,lenient,1
+stripped,3CDE,s301,1,0,0,fpocket druggability,lenient,1
+stripped,3F6H,s336,1,0,0,fpocket druggability,lenient,1
+stripped,3HNF,s602,1,0,1,fpocket druggability,lenient,1
+stripped,3KH5,s19,1,0,1,fpocket druggability,lenient,1
+stripped,3LC6,s414,1,0,0,fpocket druggability,lenient,1
+stripped,3MWB,s200,1,1,1,fpocket druggability,lenient,1
+stripped,3PA8,s520,1,1,1,fpocket druggability,lenient,1
+stripped,3V4F,s854,1,0,0,fpocket druggability,lenient,1
+stripped,3WMG,s583,1,0,1,fpocket druggability,lenient,1
+stripped,3ZQF,s369,1,1,1,fpocket druggability,lenient,1
+stripped,3ZQG,s370,1,1,1,fpocket druggability,lenient,1
+stripped,3ZQH,s371,1,1,1,fpocket druggability,lenient,1
+stripped,4BQH,s116,1,1,1,fpocket druggability,lenient,1
+stripped,4CFH,s970,1,0,1,fpocket druggability,lenient,1
+stripped,4EJF,s654,1,0,0,fpocket druggability,lenient,1
+stripped,4FKZ,s238,1,1,1,fpocket druggability,lenient,1
+stripped,4H36,s905,1,0,0,fpocket druggability,lenient,1
+stripped,4H39,s903,1,1,1,fpocket druggability,lenient,1
+stripped,4GVL,s461,1,0,0,fpocket druggability,lenient,1
+stripped,4H3B,s904,1,1,1,fpocket druggability,lenient,1
+stripped,4JA8,s726,1,1,1,fpocket druggability,lenient,1
+stripped,4JN4,s417,1,0,0,fpocket druggability,lenient,1
+stripped,4JKT,s416,1,1,1,fpocket druggability,lenient,1
+stripped,4MBS,s63,1,1,1,fpocket druggability,lenient,1
+stripped,4O3T,s154,1,1,1,fpocket druggability,lenient,1
+stripped,4O3U,s155,1,0,0,fpocket druggability,lenient,1
+stripped,4OV4,s624,1,0,1,fpocket druggability,lenient,1
+stripped,4P86,s577,1,1,1,fpocket druggability,lenient,1
+stripped,4P02,s395,1,0,0,fpocket druggability,lenient,1
+stripped,4Q9O,s505,1,1,1,fpocket druggability,lenient,1
+stripped,4QPL,s940,1,1,1,fpocket druggability,lenient,1
+stripped,4RW6,s542,1,0,1,fpocket druggability,lenient,1
+stripped,4TVG,s500,1,1,1,fpocket druggability,lenient,1
+stripped,5AA4,s562,1,1,1,fpocket druggability,lenient,1
+stripped,4ZHT,s773,1,1,1,fpocket druggability,lenient,1
+stripped,5CRL,s563,1,0,0,fpocket druggability,lenient,1
+stripped,4YPL,s619,1,0,0,fpocket druggability,lenient,1
+stripped,4Z87,s80,3,0,1,fpocket druggability,lenient,1
+stripped,5DIG,s837,1,1,1,fpocket druggability,lenient,1
+stripped,5FII,s742,1,1,1,fpocket druggability,lenient,1
+stripped,5HTB,s989,1,1,1,fpocket druggability,lenient,1
+stripped,5HTC,s988,1,1,1,fpocket druggability,lenient,1
+stripped,5IWD,s547,1,0,0,fpocket druggability,lenient,1
+stripped,5HUD,s598,1,0,0,fpocket druggability,lenient,1
+stripped,5J94,s820,1,0,1,fpocket druggability,lenient,1
+stripped,5J6F,s518,1,0,0,fpocket druggability,lenient,1
+stripped,5K5M,s573,1,0,0,fpocket druggability,lenient,1
+stripped,5KGW,s306,1,1,1,fpocket druggability,lenient,1
+stripped,5KLQ,s540,1,0,0,fpocket druggability,lenient,1
+stripped,5LM4,s901,1,0,1,fpocket druggability,lenient,1
+stripped,5FTJ,s900,1,0,1,fpocket druggability,lenient,1
+stripped,5O2D,s966,1,1,1,fpocket druggability,lenient,1
+stripped,5NPP,s567,1,1,1,fpocket druggability,lenient,1
+stripped,5OLK,s587,1,0,1,fpocket druggability,lenient,1
+stripped,5U7O,s556,1,1,1,fpocket druggability,lenient,1
+stripped,5W40,s553,1,0,0,fpocket druggability,lenient,1
+stripped,5W6Y,s504,1,1,1,fpocket druggability,lenient,1
+stripped,5X7D,s840,1,0,1,fpocket druggability,lenient,1
+stripped,6BMU,s753,2,1,1,fpocket druggability,lenient,1
+partner,1CEV,s469,3,1,1,apop,lenient,1
+partner,1BR2,s359,2,0,0,apop,lenient,1
+partner,1A49,s581,2,0,0,apop,lenient,1
+partner,1G94,s513,1,1,1,apop,lenient,1
+partner,1BSR,s256,1,1,1,apop,lenient,1
+partner,1H7B,s223,4,1,1,apop,lenient,1
+partner,1IIN,s454,1,0,1,apop,lenient,1
+partner,1KGI,s459,1,1,1,apop,lenient,1
+partner,1KMO,s95,3,1,1,apop,lenient,1
+partner,1KY8,s137,7,1,1,apop,lenient,1
+partner,1LDB,s172,2,0,1,apop,lenient,1
+partner,1MJN,s721,6,1,1,apop,lenient,1
+partner,1HW1,s468,1,1,1,apop,lenient,1
+partner,1LLQ,s182,1,0,0,apop,lenient,1
+partner,1PYY,s605,1,1,1,apop,lenient,1
+partner,1QX2,s522,3,0,1,apop,lenient,1
+partner,1OS8,s398,2,0,0,apop,lenient,1
+partner,1R1U,s337,1,0,0,apop,lenient,1
+partner,1SXV,s545,2,1,1,apop,lenient,1
+partner,1TX2,s475,4,0,1,apop,lenient,1
+partner,1U7G,s564,1,0,0,apop,lenient,1
+partner,1Q06,s618,1,0,0,apop,lenient,1
+partner,1E5X,s227,1,0,1,apop,lenient,1
+partner,1WPT,s160,3,1,1,apop,lenient,1
+partner,1XOZ,s744,1,1,1,apop,lenient,1
+partner,1Z0N,s17,2,0,0,apop,lenient,1
+partner,1F9N,s326,1,1,1,apop,lenient,1
+partner,1Z8O,s76,2,1,1,apop,lenient,1
+partner,1YGY,s195,1,0,0,apop,lenient,1
+partner,2A65,s413,4,1,1,apop,lenient,1
+partner,2B5T,s812,7,1,1,apop,lenient,1
+partner,2I1Q,s435,2,0,1,apop,lenient,1
+partner,2I87,s77,1,0,1,apop,lenient,1
+partner,2AIR,s24,27,0,0,apop,lenient,1
+partner,2NW9,s228,1,1,1,apop,lenient,1
+partner,2O3E,s473,1,1,1,apop,lenient,1
+partner,2O6I,s382,2,0,0,apop,lenient,1
+partner,2OB3,s187,1,0,0,apop,lenient,1
+partner,2PFK,s808,1,0,1,apop,lenient,1
+partner,2NXW,s189,2,0,0,apop,lenient,1
+partner,2P2D,s181,2,0,0,apop,lenient,1
+partner,2PUW,s458,3,0,0,apop,lenient,1
+partner,2QXF,s378,1,0,0,apop,lenient,1
+partner,2V0H,s115,1,0,0,apop,lenient,1
+partner,2W72,s807,17,1,1,apop,lenient,1
+partner,2W93,s204,2,0,1,apop,lenient,1
+partner,2ZRJ,s214,1,0,1,apop,lenient,1
+partner,3AOV,s889,1,0,1,apop,lenient,1
+partner,3D0S,s969,4,1,1,apop,lenient,1
+partner,2Q3E,s853,2,0,0,apop,lenient,1
+partner,3E6D,s381,4,0,1,apop,lenient,1
+partner,2XAP,s219,2,0,0,apop,lenient,1
+partner,3GLK,s365,1,0,1,apop,lenient,1
+partner,3GH0,s771,3,1,1,apop,lenient,1
+partner,3EZW,s138,1,0,0,apop,lenient,1
+partner,3K8U,s549,1,0,1,apop,lenient,1
+partner,3LGI,s258,2,1,1,apop,lenient,1
+partner,3N1C,s193,2,0,1,apop,lenient,1
+partner,3N4I,s248,1,0,0,apop,lenient,1
+partner,3NT1,s332,3,1,1,apop,lenient,1
+partner,3P7L,s162,1,0,0,apop,lenient,1
+partner,3PID,s376,1,1,1,apop,lenient,1
+partner,3U9W,s925,1,0,0,apop,lenient,1
+partner,3V7D,s334,1,0,0,apop,lenient,1
+partner,3X1J,s560,2,1,1,apop,lenient,1
+partner,3ZG5,s472,2,1,1,apop,lenient,1
+partner,3WG9,s606,1,0,1,apop,lenient,1
+partner,3ZOU,s601,1,1,1,apop,lenient,1
+partner,45PC,s349,1,1,1,apop,lenient,1
+partner,4AFY,s383,1,1,1,apop,lenient,1
+partner,4AVA,s379,2,0,0,apop,lenient,1
+partner,4BNW,s397,16,0,1,apop,lenient,1
+partner,4CLF,s935,16,1,1,apop,lenient,1
+partner,4ETX,s443,3,0,0,apop,lenient,1
+partner,4F29,s614,3,1,1,apop,lenient,1
+partner,3UOA,s927,1,0,0,apop,lenient,1
+partner,4FOI,s714,3,0,1,apop,lenient,1
+partner,4G63,s503,1,0,0,apop,lenient,1
+partner,4GMU,s533,1,1,1,apop,lenient,1
+partner,4FDZ,s532,1,0,0,apop,lenient,1
+partner,4GZC,s610,1,0,0,apop,lenient,1
+partner,4BKX,s887,1,0,1,apop,lenient,1
+partner,4NAI,s319,9,0,0,apop,lenient,1
+partner,4P9E,s82,2,1,1,apop,lenient,1
+partner,4NCZ,s530,2,0,0,apop,lenient,1
+partner,4JAD,s68,3,0,0,apop,lenient,1
+partner,4PXD,s457,1,0,1,apop,lenient,1
+partner,4QEK,s546,2,0,0,apop,lenient,1
+partner,4U3E,s539,1,1,1,apop,lenient,1
+partner,4WWF,s440,2,0,1,apop,lenient,1
+partner,4XD0,s597,1,0,0,apop,lenient,1
+partner,4YSE,s364,3,0,0,apop,lenient,1
+partner,4ZSB,s442,4,1,1,apop,lenient,1
+partner,4YI9,s215,2,0,0,apop,lenient,1
+partner,4W82,s866,1,0,1,apop,lenient,1
+partner,5CG5,s822,25,0,0,apop,lenient,1
+partner,5DEC,s534,1,1,1,apop,lenient,1
+partner,5DK4,s235,6,1,1,apop,lenient,1
+partner,5F6E,s971,2,0,1,apop,lenient,1
+partner,5E4H,s386,4,0,0,apop,lenient,1
+partner,5FTG,s928,1,0,0,apop,lenient,1
+partner,5J71,s754,5,0,0,apop,lenient,1
+partner,5JWA,s548,1,0,0,apop,lenient,1
+partner,5NAK,s579,1,1,1,apop,lenient,1
+partner,5NZG,s574,3,1,1,apop,lenient,1
+partner,5T46,s821,3,1,1,apop,lenient,1
+partner,5KYC,s850,2,1,1,apop,lenient,1
+partner,5VCC,s666,1,1,1,apop,lenient,1
+partner,5WO7,s612,1,0,1,apop,lenient,1
+partner,5X12,s591,3,1,1,apop,lenient,1
+partner,5YK9,s623,2,1,1,apop,lenient,1
+partner,5UE3,s965,1,1,1,apop,lenient,1
+partner,6CGM,s586,2,0,1,apop,lenient,1
+partner,6BRG,s616,2,1,1,apop,lenient,1
+partner,6D2M,s625,1,0,0,apop,lenient,1
+partner,6CZL,s593,1,0,0,apop,lenient,1
+partner,6EXM,s396,1,1,1,apop,lenient,1
+partner,6GPK,s975,1,1,1,apop,lenient,1
+partner,6HL7,s585,1,1,1,apop,lenient,1
+partner,6MWD,s558,4,1,1,apop,lenient,1
+partner,6NRH,s990,1,1,1,apop,lenient,1
+partner,6LVS,s979,1,0,1,apop,lenient,1
+partner,6R8U,s10,1,0,1,apop,lenient,1
+partner,6T7K,s544,2,1,1,apop,lenient,1
+partner,6TLE,s984,34,0,1,apop,lenient,1
+partner,6R29,s320,2,0,0,apop,lenient,1
+partner,6TN1,s976,1,1,1,apop,lenient,1
+partner,6AM7,s234,1,1,1,apop,lenient,1
+partner,6X88,s190,1,0,1,apop,lenient,1
+partner,6Z4N,s186,1,0,1,apop,lenient,1
+partner,7AIS,s9,5,1,1,apop,lenient,1
+partner,7BES,s244,1,1,1,apop,lenient,1
+partner,7BRI,s161,3,1,1,apop,lenient,1
+partner,7FQI,s961,4,0,0,apop,lenient,1
+partner,7G2W,s578,3,1,1,apop,lenient,1
+partner,7KKG,s89,2,1,1,apop,lenient,1
+partner,7LKL,s232,21,1,1,apop,lenient,1
+partner,7L6Q,s519,1,0,0,apop,lenient,1
+partner,7RWG,s960,1,1,1,apop,lenient,1
+partner,7UE7,s741,1,1,1,apop,lenient,1
+partner,7UZ1,s620,1,1,1,apop,lenient,1
+partner,7WJV,s113,14,0,1,apop,lenient,1
+partner,8CCW,s959,1,1,1,apop,lenient,1
+partner,8E0S,s2,1,1,1,apop,lenient,1
+partner,8E1A,s861,21,0,1,apop,lenient,1
+partner,8FV9,s75,1,0,0,apop,lenient,1
+partner,8E71,s331,1,0,0,apop,lenient,1
+partner,8GRG,s973,3,1,1,apop,lenient,1
+partner,8PDD,s589,2,1,1,apop,lenient,1
+partner,8RZ9,s937,5,0,1,apop,lenient,1
+partner,8SHR,s888,4,0,1,apop,lenient,1
+partner,8SLB,s390,3,0,0,apop,lenient,1
+partner,9EZ2,s882,1,1,1,apop,lenient,1
+partner,9FOH,s873,2,1,1,apop,lenient,1
+partner,9GP4,s977,1,0,1,apop,lenient,1
+partner,9GTW,s899,1,0,0,apop,lenient,1
+partner,9JIT,s831,3,0,1,apop,lenient,1
+partner,9HCO,s717,2,1,1,apop,lenient,1
+partner,9IK6,s769,13,1,1,apop,lenient,1
+partner,9LBD,s114,10,0,0,apop,lenient,1
+partner,9UX4,s955,1,0,0,apop,lenient,1
+partner,9UKS,s286,3,0,0,apop,lenient,1
+partner,6S8Q,s963,2,1,1,apop,lenient,1
+partner,7VDA,s134,4,0,0,apop,lenient,1
+partner,1RYP,s525,1,0,0,apop,lenient,1
+stripped,1AO0,s15,1,1,1,apop,lenient,1
+stripped,1B4K,s348,1,0,0,apop,lenient,1
+stripped,1DKU,s749,1,1,1,apop,lenient,1
+stripped,1FAP,s939,1,1,1,apop,lenient,1
+stripped,1EXV,s709,2,1,1,apop,lenient,1
+stripped,1FX2,s460,1,0,1,apop,lenient,1
+stripped,1FIY,s191,1,0,0,apop,lenient,1
+stripped,1I1Q,s21,1,0,1,apop,lenient,1
+stripped,1IQ5,s652,1,0,1,apop,lenient,1
+stripped,1I2D,s28,1,0,0,apop,lenient,1
+stripped,1L5G,s719,1,0,0,apop,lenient,1
+stripped,1MSV,s637,1,1,1,apop,lenient,1
+stripped,1NJJ,s389,1,0,0,apop,lenient,1
+stripped,1NE7,s117,1,0,1,apop,lenient,1
+stripped,1QQA,s281,1,1,1,apop,lenient,1
+stripped,1UM8,s314,1,0,1,apop,lenient,1
+stripped,1PCQ,s147,1,0,0,apop,lenient,1
+stripped,1W25,s394,1,1,1,apop,lenient,1
+stripped,1T36,s60,2,0,0,apop,lenient,1
+stripped,1XJF,s220,1,1,1,apop,lenient,1
+stripped,1XTU,s246,1,1,1,apop,lenient,1
+stripped,2EWN,s39,1,0,1,apop,lenient,1
+stripped,2HH7,s474,1,0,0,apop,lenient,1
+stripped,2J0X,s358,1,0,0,apop,lenient,1
+stripped,2JFN,s270,1,0,1,apop,lenient,1
+stripped,2NS8,s368,1,1,1,apop,lenient,1
+stripped,2ORO,s387,1,0,1,apop,lenient,1
+stripped,2PBK,s354,1,1,1,apop,lenient,1
+stripped,2QMX,s199,1,1,1,apop,lenient,1
+stripped,2RDE,s521,1,0,0,apop,lenient,1
+stripped,2RD5,s184,1,0,0,apop,lenient,1
+stripped,2VPR,s374,1,1,1,apop,lenient,1
+stripped,3ALO,s819,1,1,1,apop,lenient,1
+stripped,3AV0,s423,1,0,0,apop,lenient,1
+stripped,3B1U,s930,2,0,0,apop,lenient,1
+stripped,3CDE,s301,1,1,1,apop,lenient,1
+stripped,3F6H,s336,1,0,0,apop,lenient,1
+stripped,3HNF,s602,1,0,1,apop,lenient,1
+stripped,3KH5,s19,1,1,1,apop,lenient,1
+stripped,3LC6,s414,1,0,1,apop,lenient,1
+stripped,3MWB,s200,1,0,1,apop,lenient,1
+stripped,3PA8,s520,1,1,1,apop,lenient,1
+stripped,3V4F,s854,1,0,0,apop,lenient,1
+stripped,3WMG,s583,1,0,0,apop,lenient,1
+stripped,3ZQF,s369,1,1,1,apop,lenient,1
+stripped,3ZQG,s370,1,1,1,apop,lenient,1
+stripped,3ZQH,s371,1,1,1,apop,lenient,1
+stripped,4BQH,s116,1,1,1,apop,lenient,1
+stripped,4CFH,s970,1,0,1,apop,lenient,1
+stripped,4EJF,s654,1,0,1,apop,lenient,1
+stripped,4FKZ,s238,1,1,1,apop,lenient,1
+stripped,4H36,s905,1,0,0,apop,lenient,1
+stripped,4H39,s903,1,1,1,apop,lenient,1
+stripped,4GVL,s461,1,0,0,apop,lenient,1
+stripped,4H3B,s904,1,1,1,apop,lenient,1
+stripped,4JA8,s726,1,1,1,apop,lenient,1
+stripped,4JN4,s417,1,1,1,apop,lenient,1
+stripped,4JKT,s416,1,1,1,apop,lenient,1
+stripped,4MBS,s63,1,1,1,apop,lenient,1
+stripped,4O3T,s154,1,1,1,apop,lenient,1
+stripped,4O3U,s155,1,0,0,apop,lenient,1
+stripped,4OV4,s624,1,1,1,apop,lenient,1
+stripped,4P86,s577,1,0,1,apop,lenient,1
+stripped,4P02,s395,1,0,0,apop,lenient,1
+stripped,4Q9O,s505,1,1,1,apop,lenient,1
+stripped,4QPL,s940,1,1,1,apop,lenient,1
+stripped,4RW6,s542,1,0,0,apop,lenient,1
+stripped,4TVG,s500,1,0,1,apop,lenient,1
+stripped,5AA4,s562,1,1,1,apop,lenient,1
+stripped,4ZHT,s773,1,1,1,apop,lenient,1
+stripped,5CRL,s563,1,0,0,apop,lenient,1
+stripped,4YPL,s619,1,0,0,apop,lenient,1
+stripped,4Z87,s80,3,0,0,apop,lenient,1
+stripped,5DIG,s837,1,1,1,apop,lenient,1
+stripped,5FII,s742,1,1,1,apop,lenient,1
+stripped,5HTB,s989,1,1,1,apop,lenient,1
+stripped,5HTC,s988,1,1,1,apop,lenient,1
+stripped,5IWD,s547,1,0,1,apop,lenient,1
+stripped,5HUD,s598,1,0,0,apop,lenient,1
+stripped,5J94,s820,1,0,1,apop,lenient,1
+stripped,5J6F,s518,1,0,1,apop,lenient,1
+stripped,5K5M,s573,1,1,1,apop,lenient,1
+stripped,5KGW,s306,1,1,1,apop,lenient,1
+stripped,5KLQ,s540,1,0,0,apop,lenient,1
+stripped,5LM4,s901,1,0,1,apop,lenient,1
+stripped,5FTJ,s900,1,0,0,apop,lenient,1
+stripped,5O2D,s966,1,1,1,apop,lenient,1
+stripped,5NPP,s567,1,0,1,apop,lenient,1
+stripped,5OLK,s587,1,1,1,apop,lenient,1
+stripped,5U7O,s556,1,1,1,apop,lenient,1
+stripped,5W40,s553,1,0,0,apop,lenient,1
+stripped,5W6Y,s504,1,1,1,apop,lenient,1
+stripped,5X7D,s840,1,0,1,apop,lenient,1
+stripped,6BMU,s753,2,1,1,apop,lenient,1
+partner,1CEV,s469,3,1,1,deepallo,lenient,1
+partner,1BR2,s359,2,0,0,deepallo,lenient,1
+partner,1A49,s581,2,0,0,deepallo,lenient,1
+partner,1G94,s513,1,1,1,deepallo,lenient,1
+partner,1BSR,s256,1,1,1,deepallo,lenient,1
+partner,1H7B,s223,4,1,1,deepallo,lenient,1
+partner,1IIN,s454,1,0,0,deepallo,lenient,1
+partner,1KGI,s459,1,1,1,deepallo,lenient,1
+partner,1KMO,s95,3,0,0,deepallo,lenient,1
+partner,1KY8,s137,7,1,1,deepallo,lenient,1
+partner,1LDB,s172,2,0,1,deepallo,lenient,1
+partner,1MJN,s721,6,1,1,deepallo,lenient,1
+partner,1HW1,s468,1,1,1,deepallo,lenient,1
+partner,1LLQ,s182,1,1,1,deepallo,lenient,1
+partner,1PYY,s605,1,0,0,deepallo,lenient,1
+partner,1QX2,s522,3,1,1,deepallo,lenient,1
+partner,1OS8,s398,2,1,1,deepallo,lenient,1
+partner,1R1U,s337,1,0,0,deepallo,lenient,1
+partner,1SXV,s545,2,1,1,deepallo,lenient,1
+partner,1TX2,s475,4,0,0,deepallo,lenient,1
+partner,1U7G,s564,1,0,0,deepallo,lenient,1
+partner,1Q06,s618,1,0,0,deepallo,lenient,1
+partner,1E5X,s227,1,0,1,deepallo,lenient,1
+partner,1WPT,s160,3,1,1,deepallo,lenient,1
+partner,1XOZ,s744,1,1,1,deepallo,lenient,1
+partner,1Z0N,s17,2,0,0,deepallo,lenient,1
+partner,1F9N,s326,1,0,0,deepallo,lenient,1
+partner,1Z8O,s76,2,1,1,deepallo,lenient,1
+partner,1YGY,s195,1,0,0,deepallo,lenient,1
+partner,2A65,s413,4,1,1,deepallo,lenient,1
+partner,2B5T,s812,7,0,0,deepallo,lenient,1
+partner,2I1Q,s435,2,1,1,deepallo,lenient,1
+partner,2I87,s77,1,1,1,deepallo,lenient,1
+partner,2AIR,s24,27,0,1,deepallo,lenient,1
+partner,2NW9,s228,1,0,0,deepallo,lenient,1
+partner,2O3E,s473,1,1,1,deepallo,lenient,1
+partner,2O6I,s382,2,0,0,deepallo,lenient,1
+partner,2OB3,s187,1,0,0,deepallo,lenient,1
+partner,2PFK,s808,1,0,0,deepallo,lenient,1
+partner,2NXW,s189,2,1,1,deepallo,lenient,1
+partner,2P2D,s181,2,1,1,deepallo,lenient,1
+partner,2PUW,s458,3,1,1,deepallo,lenient,1
+partner,2QXF,s378,1,1,1,deepallo,lenient,1
+partner,2V0H,s115,1,1,1,deepallo,lenient,1
+partner,2W72,s807,17,1,1,deepallo,lenient,1
+partner,2W93,s204,2,1,1,deepallo,lenient,1
+partner,2ZRJ,s214,1,0,0,deepallo,lenient,1
+partner,3AOV,s889,1,1,1,deepallo,lenient,1
+partner,3D0S,s969,4,1,1,deepallo,lenient,1
+partner,2Q3E,s853,2,1,1,deepallo,lenient,1
+partner,3E6D,s381,4,1,1,deepallo,lenient,1
+partner,2XAP,s219,2,1,1,deepallo,lenient,1
+partner,3GLK,s365,1,1,1,deepallo,lenient,1
+partner,3GH0,s771,3,1,1,deepallo,lenient,1
+partner,3EZW,s138,1,0,0,deepallo,lenient,1
+partner,3K8U,s549,1,0,0,deepallo,lenient,1
+partner,3LGI,s258,2,1,1,deepallo,lenient,1
+partner,3N1C,s193,2,1,1,deepallo,lenient,1
+partner,3N4I,s248,1,0,0,deepallo,lenient,1
+partner,3NT1,s332,3,1,1,deepallo,lenient,1
+partner,3P7L,s162,1,0,1,deepallo,lenient,1
+partner,3PID,s376,1,1,1,deepallo,lenient,1
+partner,3U9W,s925,1,0,0,deepallo,lenient,1
+partner,3V7D,s334,1,0,0,deepallo,lenient,1
+partner,3X1J,s560,2,1,1,deepallo,lenient,1
+partner,3ZG5,s472,2,1,1,deepallo,lenient,1
+partner,3WG9,s606,1,1,1,deepallo,lenient,1
+partner,3ZOU,s601,1,1,1,deepallo,lenient,1
+partner,45PC,s349,1,0,1,deepallo,lenient,1
+partner,4AFY,s383,1,1,1,deepallo,lenient,1
+partner,4AVA,s379,2,1,1,deepallo,lenient,1
+partner,4BNW,s397,16,1,1,deepallo,lenient,1
+partner,4CLF,s935,16,1,1,deepallo,lenient,1
+partner,4ETX,s443,3,1,1,deepallo,lenient,1
+partner,4F29,s614,3,1,1,deepallo,lenient,1
+partner,3UOA,s927,1,1,1,deepallo,lenient,1
+partner,4FOI,s714,3,1,1,deepallo,lenient,1
+partner,4G63,s503,1,0,0,deepallo,lenient,1
+partner,4GMU,s533,1,0,0,deepallo,lenient,1
+partner,4FDZ,s532,1,0,0,deepallo,lenient,1
+partner,4GZC,s610,1,0,0,deepallo,lenient,1
+partner,4BKX,s887,1,0,0,deepallo,lenient,1
+partner,4NAI,s319,9,1,1,deepallo,lenient,1
+partner,4P9E,s82,2,0,0,deepallo,lenient,1
+partner,4NCZ,s530,2,1,1,deepallo,lenient,1
+partner,4JAD,s68,3,1,1,deepallo,lenient,1
+partner,4PXD,s457,1,0,1,deepallo,lenient,1
+partner,4QEK,s546,2,0,0,deepallo,lenient,1
+partner,4U3E,s539,1,0,1,deepallo,lenient,1
+partner,4WWF,s440,2,1,1,deepallo,lenient,1
+partner,4XD0,s597,1,0,1,deepallo,lenient,1
+partner,4YSE,s364,3,1,1,deepallo,lenient,1
+partner,4ZSB,s442,4,1,1,deepallo,lenient,1
+partner,4YI9,s215,2,0,1,deepallo,lenient,1
+partner,4W82,s866,1,1,1,deepallo,lenient,1
+partner,5CG5,s822,25,1,1,deepallo,lenient,1
+partner,5DEC,s534,1,1,1,deepallo,lenient,1
+partner,5DK4,s235,6,0,1,deepallo,lenient,1
+partner,5F6E,s971,2,0,0,deepallo,lenient,1
+partner,5E4H,s386,4,0,0,deepallo,lenient,1
+partner,5FTG,s928,1,1,1,deepallo,lenient,1
+partner,5J71,s754,5,1,1,deepallo,lenient,1
+partner,5JWA,s548,1,0,0,deepallo,lenient,1
+partner,5NAK,s579,1,0,1,deepallo,lenient,1
+partner,5NZG,s574,3,0,0,deepallo,lenient,1
+partner,5T46,s821,3,1,1,deepallo,lenient,1
+partner,5KYC,s850,2,1,1,deepallo,lenient,1
+partner,5VCC,s666,1,1,1,deepallo,lenient,1
+partner,5WO7,s612,1,0,0,deepallo,lenient,1
+partner,5X12,s591,3,0,1,deepallo,lenient,1
+partner,5YK9,s623,2,0,0,deepallo,lenient,1
+partner,5UE3,s965,1,0,0,deepallo,lenient,1
+partner,6CGM,s586,2,0,0,deepallo,lenient,1
+partner,6BRG,s616,2,0,1,deepallo,lenient,1
+partner,6D2M,s625,1,0,0,deepallo,lenient,1
+partner,6CZL,s593,1,1,1,deepallo,lenient,1
+partner,6EXM,s396,1,1,1,deepallo,lenient,1
+partner,6GPK,s975,1,0,1,deepallo,lenient,1
+partner,6HL7,s585,1,0,1,deepallo,lenient,1
+partner,6MWD,s558,4,0,1,deepallo,lenient,1
+partner,6NRH,s990,1,1,1,deepallo,lenient,1
+partner,6LVS,s979,1,1,1,deepallo,lenient,1
+partner,6R8U,s10,1,0,0,deepallo,lenient,1
+partner,6T7K,s544,2,1,1,deepallo,lenient,1
+partner,6TLE,s984,34,1,1,deepallo,lenient,1
+partner,6R29,s320,2,0,0,deepallo,lenient,1
+partner,6TN1,s976,1,1,1,deepallo,lenient,1
+partner,6AM7,s234,1,0,1,deepallo,lenient,1
+partner,6X88,s190,1,1,1,deepallo,lenient,1
+partner,6Z4N,s186,1,0,0,deepallo,lenient,1
+partner,7AIS,s9,5,1,1,deepallo,lenient,1
+partner,7BES,s244,1,0,1,deepallo,lenient,1
+partner,7BRI,s161,3,1,1,deepallo,lenient,1
+partner,7FQI,s961,4,0,1,deepallo,lenient,1
+partner,7G2W,s578,3,1,1,deepallo,lenient,1
+partner,7KKG,s89,2,1,1,deepallo,lenient,1
+partner,7LKL,s232,21,0,1,deepallo,lenient,1
+partner,7L6Q,s519,1,1,1,deepallo,lenient,1
+partner,7RWG,s960,1,0,1,deepallo,lenient,1
+partner,7UE7,s741,1,1,1,deepallo,lenient,1
+partner,7UZ1,s620,1,1,1,deepallo,lenient,1
+partner,7WJV,s113,14,1,1,deepallo,lenient,1
+partner,8CCW,s959,1,0,0,deepallo,lenient,1
+partner,8E0S,s2,1,0,1,deepallo,lenient,1
+partner,8E1A,s861,21,1,1,deepallo,lenient,1
+partner,8FV9,s75,1,0,1,deepallo,lenient,1
+partner,8E71,s331,1,0,0,deepallo,lenient,1
+partner,8GRG,s973,3,1,1,deepallo,lenient,1
+partner,8PDD,s589,2,1,1,deepallo,lenient,1
+partner,8RZ9,s937,5,1,1,deepallo,lenient,1
+partner,8SHR,s888,4,1,1,deepallo,lenient,1
+partner,8SLB,s390,3,0,0,deepallo,lenient,1
+partner,9EZ2,s882,1,1,1,deepallo,lenient,1
+partner,9FOH,s873,2,1,1,deepallo,lenient,1
+partner,9GP4,s977,1,0,1,deepallo,lenient,1
+partner,9GTW,s899,1,0,0,deepallo,lenient,1
+partner,9JIT,s831,3,1,1,deepallo,lenient,1
+partner,9HCO,s717,2,0,1,deepallo,lenient,1
+partner,9IK6,s769,13,1,1,deepallo,lenient,1
+partner,9LBD,s114,10,0,1,deepallo,lenient,1
+partner,9UX4,s955,1,0,1,deepallo,lenient,1
+partner,9UKS,s286,3,1,1,deepallo,lenient,1
+partner,6S8Q,s963,2,0,0,deepallo,lenient,1
+partner,7VDA,s134,4,1,1,deepallo,lenient,1
+partner,1RYP,s525,1,0,0,deepallo,lenient,1
+stripped,1AO0,s15,1,1,1,deepallo,lenient,1
+stripped,1B4K,s348,1,1,1,deepallo,lenient,1
+stripped,1DKU,s749,1,1,1,deepallo,lenient,1
+stripped,1FAP,s939,1,0,0,deepallo,lenient,1
+stripped,1EXV,s709,2,1,1,deepallo,lenient,1
+stripped,1FX2,s460,1,1,1,deepallo,lenient,1
+stripped,1FIY,s191,1,0,1,deepallo,lenient,1
+stripped,1I1Q,s21,1,1,1,deepallo,lenient,1
+stripped,1IQ5,s652,1,1,1,deepallo,lenient,1
+stripped,1I2D,s28,1,1,1,deepallo,lenient,1
+stripped,1L5G,s719,1,0,0,deepallo,lenient,1
+stripped,1MSV,s637,1,1,1,deepallo,lenient,1
+stripped,1NJJ,s389,1,0,0,deepallo,lenient,1
+stripped,1NE7,s117,1,0,0,deepallo,lenient,1
+stripped,1QQA,s281,1,1,1,deepallo,lenient,1
+stripped,1UM8,s314,1,0,1,deepallo,lenient,1
+stripped,1PCQ,s147,1,0,0,deepallo,lenient,1
+stripped,1W25,s394,1,1,1,deepallo,lenient,1
+stripped,1T36,s60,2,1,1,deepallo,lenient,1
+stripped,1XJF,s220,1,1,1,deepallo,lenient,1
+stripped,1XTU,s246,1,1,1,deepallo,lenient,1
+stripped,2EWN,s39,1,1,1,deepallo,lenient,1
+stripped,2HH7,s474,1,0,0,deepallo,lenient,1
+stripped,2J0X,s358,1,0,0,deepallo,lenient,1
+stripped,2JFN,s270,1,1,1,deepallo,lenient,1
+stripped,2NS8,s368,1,0,0,deepallo,lenient,1
+stripped,2ORO,s387,1,1,1,deepallo,lenient,1
+stripped,2PBK,s354,1,1,1,deepallo,lenient,1
+stripped,2QMX,s199,1,0,0,deepallo,lenient,1
+stripped,2RDE,s521,1,1,1,deepallo,lenient,1
+stripped,2RD5,s184,1,1,1,deepallo,lenient,1
+stripped,2VPR,s374,1,1,1,deepallo,lenient,1
+stripped,3ALO,s819,1,0,0,deepallo,lenient,1
+stripped,3AV0,s423,1,1,1,deepallo,lenient,1
+stripped,3B1U,s930,2,0,0,deepallo,lenient,1
+stripped,3CDE,s301,1,1,1,deepallo,lenient,1
+stripped,3F6H,s336,1,0,0,deepallo,lenient,1
+stripped,3HNF,s602,1,0,0,deepallo,lenient,1
+stripped,3KH5,s19,1,1,1,deepallo,lenient,1
+stripped,3LC6,s414,1,1,1,deepallo,lenient,1
+stripped,3MWB,s200,1,1,1,deepallo,lenient,1
+stripped,3PA8,s520,1,1,1,deepallo,lenient,1
+stripped,3V4F,s854,1,1,1,deepallo,lenient,1
+stripped,3WMG,s583,1,0,0,deepallo,lenient,1
+stripped,3ZQF,s369,1,0,0,deepallo,lenient,1
+stripped,3ZQG,s370,1,0,0,deepallo,lenient,1
+stripped,3ZQH,s371,1,0,0,deepallo,lenient,1
+stripped,4BQH,s116,1,1,1,deepallo,lenient,1
+stripped,4CFH,s970,1,1,1,deepallo,lenient,1
+stripped,4EJF,s654,1,0,0,deepallo,lenient,1
+stripped,4FKZ,s238,1,1,1,deepallo,lenient,1
+stripped,4H36,s905,1,0,0,deepallo,lenient,1
+stripped,4H39,s903,1,0,0,deepallo,lenient,1
+stripped,4GVL,s461,1,0,0,deepallo,lenient,1
+stripped,4H3B,s904,1,0,0,deepallo,lenient,1
+stripped,4JA8,s726,1,1,1,deepallo,lenient,1
+stripped,4JN4,s417,1,1,1,deepallo,lenient,1
+stripped,4JKT,s416,1,1,1,deepallo,lenient,1
+stripped,4MBS,s63,1,1,1,deepallo,lenient,1
+stripped,4O3T,s154,1,0,0,deepallo,lenient,1
+stripped,4O3U,s155,1,0,0,deepallo,lenient,1
+stripped,4OV4,s624,1,0,1,deepallo,lenient,1
+stripped,4P86,s577,1,1,1,deepallo,lenient,1
+stripped,4P02,s395,1,0,0,deepallo,lenient,1
+stripped,4Q9O,s505,1,1,1,deepallo,lenient,1
+stripped,4QPL,s940,1,1,1,deepallo,lenient,1
+stripped,4RW6,s542,1,0,1,deepallo,lenient,1
+stripped,4TVG,s500,1,0,1,deepallo,lenient,1
+stripped,5AA4,s562,1,1,1,deepallo,lenient,1
+stripped,4ZHT,s773,1,1,1,deepallo,lenient,1
+stripped,5CRL,s563,1,0,0,deepallo,lenient,1
+stripped,4YPL,s619,1,0,0,deepallo,lenient,1
+stripped,4Z87,s80,3,0,1,deepallo,lenient,1
+stripped,5DIG,s837,1,0,1,deepallo,lenient,1
+stripped,5FII,s742,1,0,0,deepallo,lenient,1
+stripped,5HTB,s989,1,0,0,deepallo,lenient,1
+stripped,5HTC,s988,1,0,0,deepallo,lenient,1
+stripped,5IWD,s547,1,0,0,deepallo,lenient,1
+stripped,5HUD,s598,1,0,1,deepallo,lenient,1
+stripped,5J94,s820,1,0,0,deepallo,lenient,1
+stripped,5J6F,s518,1,0,0,deepallo,lenient,1
+stripped,5K5M,s573,1,1,1,deepallo,lenient,1
+stripped,5KGW,s306,1,1,1,deepallo,lenient,1
+stripped,5KLQ,s540,1,0,1,deepallo,lenient,1
+stripped,5LM4,s901,1,0,1,deepallo,lenient,1
+stripped,5FTJ,s900,1,1,1,deepallo,lenient,1
+stripped,5O2D,s966,1,1,1,deepallo,lenient,1
+stripped,5NPP,s567,1,0,1,deepallo,lenient,1
+stripped,5OLK,s587,1,0,0,deepallo,lenient,1
+stripped,5U7O,s556,1,1,1,deepallo,lenient,1
+stripped,5W40,s553,1,0,0,deepallo,lenient,1
+stripped,5W6Y,s504,1,0,1,deepallo,lenient,1
+stripped,5X7D,s840,1,0,0,deepallo,lenient,1
+stripped,6BMU,s753,2,0,0,deepallo,lenient,1
+partner,1CEV,s469,3,0,1,p2rank,lenient,1
+partner,1BR2,s359,2,0,1,p2rank,lenient,1
+partner,1A49,s581,2,0,0,p2rank,lenient,1
+partner,1G94,s513,1,1,1,p2rank,lenient,1
+partner,1BSR,s256,1,0,1,p2rank,lenient,1
+partner,1H7B,s223,4,0,0,p2rank,lenient,1
+partner,1IIN,s454,1,0,0,p2rank,lenient,1
+partner,1KGI,s459,1,1,1,p2rank,lenient,1
+partner,1KMO,s95,3,0,1,p2rank,lenient,1
+partner,1KY8,s137,7,0,0,p2rank,lenient,1
+partner,1LDB,s172,2,1,1,p2rank,lenient,1
+partner,1MJN,s721,6,0,1,p2rank,lenient,1
+partner,1HW1,s468,1,0,1,p2rank,lenient,1
+partner,1LLQ,s182,1,0,1,p2rank,lenient,1
+partner,1PYY,s605,1,1,1,p2rank,lenient,1
+partner,1QX2,s522,3,0,0,p2rank,lenient,1
+partner,1OS8,s398,2,1,1,p2rank,lenient,1
+partner,1R1U,s337,1,0,0,p2rank,lenient,1
+partner,1SXV,s545,2,0,1,p2rank,lenient,1
+partner,1TX2,s475,4,0,0,p2rank,lenient,1
+partner,1U7G,s564,1,0,0,p2rank,lenient,1
+partner,1Q06,s618,1,0,1,p2rank,lenient,1
+partner,1E5X,s227,1,1,1,p2rank,lenient,1
+partner,1WPT,s160,3,1,1,p2rank,lenient,1
+partner,1XOZ,s744,1,1,1,p2rank,lenient,1
+partner,1Z0N,s17,2,0,0,p2rank,lenient,1
+partner,1F9N,s326,1,1,1,p2rank,lenient,1
+partner,1Z8O,s76,2,1,1,p2rank,lenient,1
+partner,1YGY,s195,1,0,0,p2rank,lenient,1
+partner,2A65,s413,4,1,1,p2rank,lenient,1
+partner,2B5T,s812,7,0,1,p2rank,lenient,1
+partner,2I1Q,s435,2,1,1,p2rank,lenient,1
+partner,2I87,s77,1,0,1,p2rank,lenient,1
+partner,2AIR,s24,27,0,0,p2rank,lenient,1
+partner,2NW9,s228,1,0,1,p2rank,lenient,1
+partner,2O3E,s473,1,0,1,p2rank,lenient,1
+partner,2O6I,s382,2,0,0,p2rank,lenient,1
+partner,2OB3,s187,1,0,0,p2rank,lenient,1
+partner,2PFK,s808,1,0,0,p2rank,lenient,1
+partner,2NXW,s189,2,0,1,p2rank,lenient,1
+partner,2P2D,s181,2,1,1,p2rank,lenient,1
+partner,2PUW,s458,3,0,0,p2rank,lenient,1
+partner,2QXF,s378,1,0,0,p2rank,lenient,1
+partner,2V0H,s115,1,0,0,p2rank,lenient,1
+partner,2W72,s807,17,1,1,p2rank,lenient,1
+partner,2W93,s204,2,0,1,p2rank,lenient,1
+partner,2ZRJ,s214,1,0,0,p2rank,lenient,1
+partner,3AOV,s889,1,0,1,p2rank,lenient,1
+partner,3D0S,s969,4,0,1,p2rank,lenient,1
+partner,2Q3E,s853,2,1,1,p2rank,lenient,1
+partner,3E6D,s381,4,1,1,p2rank,lenient,1
+partner,2XAP,s219,2,1,1,p2rank,lenient,1
+partner,3GLK,s365,1,1,1,p2rank,lenient,1
+partner,3GH0,s771,3,1,1,p2rank,lenient,1
+partner,3EZW,s138,1,0,1,p2rank,lenient,1
+partner,3K8U,s549,1,0,0,p2rank,lenient,1
+partner,3LGI,s258,2,1,1,p2rank,lenient,1
+partner,3N1C,s193,2,0,0,p2rank,lenient,1
+partner,3N4I,s248,1,0,0,p2rank,lenient,1
+partner,3NT1,s332,3,1,1,p2rank,lenient,1
+partner,3P7L,s162,1,0,0,p2rank,lenient,1
+partner,3PID,s376,1,1,1,p2rank,lenient,1
+partner,3U9W,s925,1,0,0,p2rank,lenient,1
+partner,3V7D,s334,1,0,0,p2rank,lenient,1
+partner,3X1J,s560,2,1,1,p2rank,lenient,1
+partner,3ZG5,s472,2,0,1,p2rank,lenient,1
+partner,3WG9,s606,1,1,1,p2rank,lenient,1
+partner,3ZOU,s601,1,0,0,p2rank,lenient,1
+partner,45PC,s349,1,1,1,p2rank,lenient,1
+partner,4AFY,s383,1,1,1,p2rank,lenient,1
+partner,4AVA,s379,2,0,0,p2rank,lenient,1
+partner,4BNW,s397,16,1,1,p2rank,lenient,1
+partner,4CLF,s935,16,0,1,p2rank,lenient,1
+partner,4ETX,s443,3,0,1,p2rank,lenient,1
+partner,4F29,s614,3,0,1,p2rank,lenient,1
+partner,3UOA,s927,1,0,0,p2rank,lenient,1
+partner,4FOI,s714,3,0,1,p2rank,lenient,1
+partner,4G63,s503,1,1,1,p2rank,lenient,1
+partner,4GMU,s533,1,1,1,p2rank,lenient,1
+partner,4FDZ,s532,1,0,0,p2rank,lenient,1
+partner,4GZC,s610,1,0,0,p2rank,lenient,1
+partner,4BKX,s887,1,0,1,p2rank,lenient,1
+partner,4NAI,s319,9,1,1,p2rank,lenient,1
+partner,4P9E,s82,2,0,0,p2rank,lenient,1
+partner,4NCZ,s530,2,1,1,p2rank,lenient,1
+partner,4JAD,s68,3,0,0,p2rank,lenient,1
+partner,4PXD,s457,1,1,1,p2rank,lenient,1
+partner,4QEK,s546,2,0,0,p2rank,lenient,1
+partner,4U3E,s539,1,0,0,p2rank,lenient,1
+partner,4WWF,s440,2,1,1,p2rank,lenient,1
+partner,4XD0,s597,1,0,1,p2rank,lenient,1
+partner,4YSE,s364,3,0,0,p2rank,lenient,1
+partner,4ZSB,s442,4,1,1,p2rank,lenient,1
+partner,4YI9,s215,2,0,0,p2rank,lenient,1
+partner,4W82,s866,1,0,1,p2rank,lenient,1
+partner,5CG5,s822,25,1,1,p2rank,lenient,1
+partner,5DEC,s534,1,1,1,p2rank,lenient,1
+partner,5DK4,s235,6,1,1,p2rank,lenient,1
+partner,5F6E,s971,2,0,0,p2rank,lenient,1
+partner,5E4H,s386,4,0,0,p2rank,lenient,1
+partner,5FTG,s928,1,1,1,p2rank,lenient,1
+partner,5J71,s754,5,1,1,p2rank,lenient,1
+partner,5JWA,s548,1,1,1,p2rank,lenient,1
+partner,5NAK,s579,1,1,1,p2rank,lenient,1
+partner,5NZG,s574,3,1,1,p2rank,lenient,1
+partner,5T46,s821,3,1,1,p2rank,lenient,1
+partner,5KYC,s850,2,1,1,p2rank,lenient,1
+partner,5VCC,s666,1,1,1,p2rank,lenient,1
+partner,5WO7,s612,1,1,1,p2rank,lenient,1
+partner,5X12,s591,3,1,1,p2rank,lenient,1
+partner,5YK9,s623,2,1,1,p2rank,lenient,1
+partner,5UE3,s965,1,0,1,p2rank,lenient,1
+partner,6CGM,s586,2,0,1,p2rank,lenient,1
+partner,6BRG,s616,2,1,1,p2rank,lenient,1
+partner,6D2M,s625,1,0,0,p2rank,lenient,1
+partner,6CZL,s593,1,0,1,p2rank,lenient,1
+partner,6EXM,s396,1,1,1,p2rank,lenient,1
+partner,6GPK,s975,1,0,1,p2rank,lenient,1
+partner,6HL7,s585,1,0,1,p2rank,lenient,1
+partner,6MWD,s558,4,1,1,p2rank,lenient,1
+partner,6NRH,s990,1,1,1,p2rank,lenient,1
+partner,6LVS,s979,1,0,0,p2rank,lenient,1
+partner,6R8U,s10,1,0,0,p2rank,lenient,1
+partner,6T7K,s544,2,1,1,p2rank,lenient,1
+partner,6TLE,s984,34,1,1,p2rank,lenient,1
+partner,6R29,s320,2,0,0,p2rank,lenient,1
+partner,6TN1,s976,1,1,1,p2rank,lenient,1
+partner,6AM7,s234,1,1,1,p2rank,lenient,1
+partner,6X88,s190,1,0,1,p2rank,lenient,1
+partner,6Z4N,s186,1,1,1,p2rank,lenient,1
+partner,7AIS,s9,5,1,1,p2rank,lenient,1
+partner,7BES,s244,1,0,0,p2rank,lenient,1
+partner,7BRI,s161,3,1,1,p2rank,lenient,1
+partner,7FQI,s961,4,0,0,p2rank,lenient,1
+partner,7G2W,s578,3,1,1,p2rank,lenient,1
+partner,7KKG,s89,2,1,1,p2rank,lenient,1
+partner,7LKL,s232,21,1,1,p2rank,lenient,1
+partner,7L6Q,s519,1,0,0,p2rank,lenient,1
+partner,7RWG,s960,1,0,1,p2rank,lenient,1
+partner,7UE7,s741,1,1,1,p2rank,lenient,1
+partner,7UZ1,s620,1,1,1,p2rank,lenient,1
+partner,7WJV,s113,14,0,0,p2rank,lenient,1
+partner,8CCW,s959,1,1,1,p2rank,lenient,1
+partner,8E0S,s2,1,1,1,p2rank,lenient,1
+partner,8E1A,s861,21,0,1,p2rank,lenient,1
+partner,8FV9,s75,1,0,1,p2rank,lenient,1
+partner,8E71,s331,1,0,0,p2rank,lenient,1
+partner,8GRG,s973,3,0,1,p2rank,lenient,1
+partner,8PDD,s589,2,1,1,p2rank,lenient,1
+partner,8RZ9,s937,5,1,1,p2rank,lenient,1
+partner,8SHR,s888,4,0,0,p2rank,lenient,1
+partner,8SLB,s390,3,0,0,p2rank,lenient,1
+partner,9EZ2,s882,1,1,1,p2rank,lenient,1
+partner,9FOH,s873,2,1,1,p2rank,lenient,1
+partner,9GP4,s977,1,1,1,p2rank,lenient,1
+partner,9GTW,s899,1,0,0,p2rank,lenient,1
+partner,9JIT,s831,3,0,1,p2rank,lenient,1
+partner,9HCO,s717,2,1,1,p2rank,lenient,1
+partner,9IK6,s769,13,1,1,p2rank,lenient,1
+partner,9LBD,s114,10,1,1,p2rank,lenient,1
+partner,9UX4,s955,1,0,0,p2rank,lenient,1
+partner,9UKS,s286,3,0,1,p2rank,lenient,1
+partner,6S8Q,s963,2,1,1,p2rank,lenient,1
+partner,7VDA,s134,4,0,1,p2rank,lenient,1
+partner,1RYP,s525,1,0,0,p2rank,lenient,1
+stripped,1AO0,s15,1,1,1,p2rank,lenient,1
+stripped,1B4K,s348,1,0,0,p2rank,lenient,1
+stripped,1DKU,s749,1,0,0,p2rank,lenient,1
+stripped,1FAP,s939,1,1,1,p2rank,lenient,1
+stripped,1EXV,s709,2,0,1,p2rank,lenient,1
+stripped,1FX2,s460,1,1,1,p2rank,lenient,1
+stripped,1FIY,s191,1,0,0,p2rank,lenient,1
+stripped,1I1Q,s21,1,0,1,p2rank,lenient,1
+stripped,1IQ5,s652,1,0,1,p2rank,lenient,1
+stripped,1I2D,s28,1,0,0,p2rank,lenient,1
+stripped,1L5G,s719,1,0,1,p2rank,lenient,1
+stripped,1MSV,s637,1,1,1,p2rank,lenient,1
+stripped,1NJJ,s389,1,0,1,p2rank,lenient,1
+stripped,1NE7,s117,1,0,1,p2rank,lenient,1
+stripped,1QQA,s281,1,0,0,p2rank,lenient,1
+stripped,1UM8,s314,1,1,1,p2rank,lenient,1
+stripped,1PCQ,s147,1,1,1,p2rank,lenient,1
+stripped,1W25,s394,1,0,0,p2rank,lenient,1
+stripped,1T36,s60,2,1,1,p2rank,lenient,1
+stripped,1XJF,s220,1,0,1,p2rank,lenient,1
+stripped,1XTU,s246,1,0,1,p2rank,lenient,1
+stripped,2EWN,s39,1,1,1,p2rank,lenient,1
+stripped,2HH7,s474,1,0,0,p2rank,lenient,1
+stripped,2J0X,s358,1,0,0,p2rank,lenient,1
+stripped,2JFN,s270,1,0,0,p2rank,lenient,1
+stripped,2NS8,s368,1,1,1,p2rank,lenient,1
+stripped,2ORO,s387,1,1,1,p2rank,lenient,1
+stripped,2PBK,s354,1,1,1,p2rank,lenient,1
+stripped,2QMX,s199,1,0,1,p2rank,lenient,1
+stripped,2RDE,s521,1,1,1,p2rank,lenient,1
+stripped,2RD5,s184,1,0,1,p2rank,lenient,1
+stripped,2VPR,s374,1,1,1,p2rank,lenient,1
+stripped,3ALO,s819,1,1,1,p2rank,lenient,1
+stripped,3AV0,s423,1,0,0,p2rank,lenient,1
+stripped,3B1U,s930,2,0,0,p2rank,lenient,1
+stripped,3CDE,s301,1,1,1,p2rank,lenient,1
+stripped,3F6H,s336,1,0,0,p2rank,lenient,1
+stripped,3HNF,s602,1,0,0,p2rank,lenient,1
+stripped,3KH5,s19,1,1,1,p2rank,lenient,1
+stripped,3LC6,s414,1,1,1,p2rank,lenient,1
+stripped,3MWB,s200,1,0,1,p2rank,lenient,1
+stripped,3PA8,s520,1,0,0,p2rank,lenient,1
+stripped,3V4F,s854,1,0,0,p2rank,lenient,1
+stripped,3WMG,s583,1,0,0,p2rank,lenient,1
+stripped,3ZQF,s369,1,1,1,p2rank,lenient,1
+stripped,3ZQG,s370,1,1,1,p2rank,lenient,1
+stripped,3ZQH,s371,1,1,1,p2rank,lenient,1
+stripped,4BQH,s116,1,1,1,p2rank,lenient,1
+stripped,4CFH,s970,1,0,1,p2rank,lenient,1
+stripped,4EJF,s654,1,0,0,p2rank,lenient,1
+stripped,4FKZ,s238,1,0,0,p2rank,lenient,1
+stripped,4H36,s905,1,0,0,p2rank,lenient,1
+stripped,4H39,s903,1,1,1,p2rank,lenient,1
+stripped,4GVL,s461,1,0,0,p2rank,lenient,1
+stripped,4H3B,s904,1,1,1,p2rank,lenient,1
+stripped,4JA8,s726,1,1,1,p2rank,lenient,1
+stripped,4JN4,s417,1,1,1,p2rank,lenient,1
+stripped,4JKT,s416,1,0,1,p2rank,lenient,1
+stripped,4MBS,s63,1,1,1,p2rank,lenient,1
+stripped,4O3T,s154,1,1,1,p2rank,lenient,1
+stripped,4O3U,s155,1,0,0,p2rank,lenient,1
+stripped,4OV4,s624,1,1,1,p2rank,lenient,1
+stripped,4P86,s577,1,0,1,p2rank,lenient,1
+stripped,4P02,s395,1,0,1,p2rank,lenient,1
+stripped,4Q9O,s505,1,1,1,p2rank,lenient,1
+stripped,4QPL,s940,1,1,1,p2rank,lenient,1
+stripped,4RW6,s542,1,0,0,p2rank,lenient,1
+stripped,4TVG,s500,1,0,1,p2rank,lenient,1
+stripped,5AA4,s562,1,1,1,p2rank,lenient,1
+stripped,4ZHT,s773,1,1,1,p2rank,lenient,1
+stripped,5CRL,s563,1,0,0,p2rank,lenient,1
+stripped,4YPL,s619,1,0,0,p2rank,lenient,1
+stripped,4Z87,s80,3,0,1,p2rank,lenient,1
+stripped,5DIG,s837,1,1,1,p2rank,lenient,1
+stripped,5FII,s742,1,1,1,p2rank,lenient,1
+stripped,5HTB,s989,1,1,1,p2rank,lenient,1
+stripped,5HTC,s988,1,1,1,p2rank,lenient,1
+stripped,5IWD,s547,1,0,0,p2rank,lenient,1
+stripped,5HUD,s598,1,0,1,p2rank,lenient,1
+stripped,5J94,s820,1,0,1,p2rank,lenient,1
+stripped,5J6F,s518,1,1,1,p2rank,lenient,1
+stripped,5K5M,s573,1,0,0,p2rank,lenient,1
+stripped,5KGW,s306,1,1,1,p2rank,lenient,1
+stripped,5KLQ,s540,1,0,0,p2rank,lenient,1
+stripped,5LM4,s901,1,1,1,p2rank,lenient,1
+stripped,5FTJ,s900,1,0,0,p2rank,lenient,1
+stripped,5O2D,s966,1,1,1,p2rank,lenient,1
+stripped,5NPP,s567,1,0,1,p2rank,lenient,1
+stripped,5OLK,s587,1,0,0,p2rank,lenient,1
+stripped,5U7O,s556,1,0,0,p2rank,lenient,1
+stripped,5W40,s553,1,0,0,p2rank,lenient,1
+stripped,5W6Y,s504,1,0,1,p2rank,lenient,1
+stripped,5X7D,s840,1,0,1,p2rank,lenient,1
+stripped,6BMU,s753,2,0,1,p2rank,lenient,1
+partner,1CEV,s469,3,1,1,passer,lenient,1
+partner,1BR2,s359,2,1,1,passer,lenient,1
+partner,1A49,s581,2,0,0,passer,lenient,1
+partner,1G94,s513,1,1,1,passer,lenient,1
+partner,1BSR,s256,1,0,0,passer,lenient,1
+partner,1H7B,s223,4,0,0,passer,lenient,1
+partner,1IIN,s454,1,1,1,passer,lenient,1
+partner,1KGI,s459,1,1,1,passer,lenient,1
+partner,1KMO,s95,3,1,1,passer,lenient,1
+partner,1KY8,s137,7,1,1,passer,lenient,1
+partner,1LDB,s172,2,1,1,passer,lenient,1
+partner,1MJN,s721,6,0,1,passer,lenient,1
+partner,1HW1,s468,1,1,1,passer,lenient,1
+partner,1LLQ,s182,1,0,0,passer,lenient,1
+partner,1PYY,s605,1,1,1,passer,lenient,1
+partner,1QX2,s522,3,1,1,passer,lenient,1
+partner,1OS8,s398,2,0,1,passer,lenient,1
+partner,1R1U,s337,1,0,0,passer,lenient,1
+partner,1SXV,s545,2,1,1,passer,lenient,1
+partner,1TX2,s475,4,0,0,passer,lenient,1
+partner,1U7G,s564,1,0,0,passer,lenient,1
+partner,1Q06,s618,1,0,0,passer,lenient,1
+partner,1E5X,s227,1,0,0,passer,lenient,1
+partner,1WPT,s160,3,1,1,passer,lenient,1
+partner,1XOZ,s744,1,1,1,passer,lenient,1
+partner,1Z0N,s17,2,0,0,passer,lenient,1
+partner,1F9N,s326,1,1,1,passer,lenient,1
+partner,1Z8O,s76,2,1,1,passer,lenient,1
+partner,1YGY,s195,1,0,0,passer,lenient,1
+partner,2A65,s413,4,0,1,passer,lenient,1
+partner,2B5T,s812,7,0,0,passer,lenient,1
+partner,2I1Q,s435,2,1,1,passer,lenient,1
+partner,2I87,s77,1,0,1,passer,lenient,1
+partner,2AIR,s24,27,0,0,passer,lenient,1
+partner,2NW9,s228,1,0,1,passer,lenient,1
+partner,2O3E,s473,1,0,1,passer,lenient,1
+partner,2O6I,s382,2,0,0,passer,lenient,1
+partner,2OB3,s187,1,0,0,passer,lenient,1
+partner,2PFK,s808,1,0,1,passer,lenient,1
+partner,2NXW,s189,2,0,0,passer,lenient,1
+partner,2P2D,s181,2,0,1,passer,lenient,1
+partner,2PUW,s458,3,0,0,passer,lenient,1
+partner,2QXF,s378,1,0,0,passer,lenient,1
+partner,2V0H,s115,1,0,0,passer,lenient,1
+partner,2W72,s807,17,1,1,passer,lenient,1
+partner,2W93,s204,2,1,1,passer,lenient,1
+partner,2ZRJ,s214,1,1,1,passer,lenient,1
+partner,3AOV,s889,1,0,1,passer,lenient,1
+partner,3D0S,s969,4,1,1,passer,lenient,1
+partner,2Q3E,s853,2,0,0,passer,lenient,1
+partner,3E6D,s381,4,0,1,passer,lenient,1
+partner,2XAP,s219,2,0,0,passer,lenient,1
+partner,3GLK,s365,1,0,0,passer,lenient,1
+partner,3GH0,s771,3,1,1,passer,lenient,1
+partner,3EZW,s138,1,0,1,passer,lenient,1
+partner,3K8U,s549,1,0,0,passer,lenient,1
+partner,3LGI,s258,2,0,0,passer,lenient,1
+partner,3N1C,s193,2,0,1,passer,lenient,1
+partner,3N4I,s248,1,0,0,passer,lenient,1
+partner,3NT1,s332,3,0,1,passer,lenient,1
+partner,3P7L,s162,1,0,0,passer,lenient,1
+partner,3PID,s376,1,1,1,passer,lenient,1
+partner,3U9W,s925,1,0,1,passer,lenient,1
+partner,3V7D,s334,1,0,0,passer,lenient,1
+partner,3X1J,s560,2,1,1,passer,lenient,1
+partner,3ZG5,s472,2,1,1,passer,lenient,1
+partner,3WG9,s606,1,0,0,passer,lenient,1
+partner,3ZOU,s601,1,1,1,passer,lenient,1
+partner,45PC,s349,1,0,0,passer,lenient,1
+partner,4AFY,s383,1,1,1,passer,lenient,1
+partner,4AVA,s379,2,0,0,passer,lenient,1
+partner,4BNW,s397,16,0,1,passer,lenient,1
+partner,4CLF,s935,16,0,1,passer,lenient,1
+partner,4ETX,s443,3,0,0,passer,lenient,1
+partner,4F29,s614,3,1,1,passer,lenient,1
+partner,3UOA,s927,1,0,0,passer,lenient,1
+partner,4FOI,s714,3,1,1,passer,lenient,1
+partner,4G63,s503,1,0,0,passer,lenient,1
+partner,4GMU,s533,1,1,1,passer,lenient,1
+partner,4FDZ,s532,1,0,0,passer,lenient,1
+partner,4GZC,s610,1,0,0,passer,lenient,1
+partner,4BKX,s887,1,0,0,passer,lenient,1
+partner,4NAI,s319,9,1,1,passer,lenient,1
+partner,4P9E,s82,2,1,1,passer,lenient,1
+partner,4NCZ,s530,2,0,0,passer,lenient,1
+partner,4JAD,s68,3,0,0,passer,lenient,1
+partner,4PXD,s457,1,1,1,passer,lenient,1
+partner,4QEK,s546,2,0,0,passer,lenient,1
+partner,4U3E,s539,1,0,0,passer,lenient,1
+partner,4WWF,s440,2,1,1,passer,lenient,1
+partner,4XD0,s597,1,0,0,passer,lenient,1
+partner,4YSE,s364,3,0,0,passer,lenient,1
+partner,4ZSB,s442,4,0,0,passer,lenient,1
+partner,4YI9,s215,2,0,0,passer,lenient,1
+partner,4W82,s866,1,0,1,passer,lenient,1
+partner,5CG5,s822,25,1,1,passer,lenient,1
+partner,5DEC,s534,1,1,1,passer,lenient,1
+partner,5DK4,s235,6,0,0,passer,lenient,1
+partner,5F6E,s971,2,0,1,passer,lenient,1
+partner,5E4H,s386,4,0,0,passer,lenient,1
+partner,5FTG,s928,1,0,1,passer,lenient,1
+partner,5J71,s754,5,0,1,passer,lenient,1
+partner,5JWA,s548,1,0,0,passer,lenient,1
+partner,5NAK,s579,1,1,1,passer,lenient,1
+partner,5NZG,s574,3,1,1,passer,lenient,1
+partner,5T46,s821,3,1,1,passer,lenient,1
+partner,5KYC,s850,2,1,1,passer,lenient,1
+partner,5VCC,s666,1,0,0,passer,lenient,1
+partner,5WO7,s612,1,0,0,passer,lenient,1
+partner,5X12,s591,3,1,1,passer,lenient,1
+partner,5YK9,s623,2,0,1,passer,lenient,1
+partner,5UE3,s965,1,0,1,passer,lenient,1
+partner,6CGM,s586,2,0,1,passer,lenient,1
+partner,6BRG,s616,2,1,1,passer,lenient,1
+partner,6D2M,s625,1,0,0,passer,lenient,1
+partner,6CZL,s593,1,0,0,passer,lenient,1
+partner,6EXM,s396,1,1,1,passer,lenient,1
+partner,6GPK,s975,1,1,1,passer,lenient,1
+partner,6HL7,s585,1,1,1,passer,lenient,1
+partner,6MWD,s558,4,0,1,passer,lenient,1
+partner,6NRH,s990,1,0,0,passer,lenient,1
+partner,6LVS,s979,1,0,0,passer,lenient,1
+partner,6R8U,s10,1,0,0,passer,lenient,1
+partner,6T7K,s544,2,1,1,passer,lenient,1
+partner,6TLE,s984,34,0,1,passer,lenient,1
+partner,6R29,s320,2,0,0,passer,lenient,1
+partner,6TN1,s976,1,1,1,passer,lenient,1
+partner,6AM7,s234,1,1,1,passer,lenient,1
+partner,6X88,s190,1,0,0,passer,lenient,1
+partner,6Z4N,s186,1,0,1,passer,lenient,1
+partner,7AIS,s9,5,0,0,passer,lenient,1
+partner,7BES,s244,1,1,1,passer,lenient,1
+partner,7BRI,s161,3,0,0,passer,lenient,1
+partner,7FQI,s961,4,0,1,passer,lenient,1
+partner,7G2W,s578,3,1,1,passer,lenient,1
+partner,7KKG,s89,2,1,1,passer,lenient,1
+partner,7LKL,s232,21,1,1,passer,lenient,1
+partner,7L6Q,s519,1,0,0,passer,lenient,1
+partner,7RWG,s960,1,1,1,passer,lenient,1
+partner,7UE7,s741,1,1,1,passer,lenient,1
+partner,7UZ1,s620,1,1,1,passer,lenient,1
+partner,7WJV,s113,14,0,1,passer,lenient,1
+partner,8CCW,s959,1,0,0,passer,lenient,1
+partner,8E0S,s2,1,1,1,passer,lenient,1
+partner,8E1A,s861,21,0,1,passer,lenient,1
+partner,8FV9,s75,1,0,0,passer,lenient,1
+partner,8E71,s331,1,0,0,passer,lenient,1
+partner,8GRG,s973,3,0,1,passer,lenient,1
+partner,8PDD,s589,2,1,1,passer,lenient,1
+partner,8RZ9,s937,5,1,1,passer,lenient,1
+partner,8SHR,s888,4,0,1,passer,lenient,1
+partner,8SLB,s390,3,0,0,passer,lenient,1
+partner,9EZ2,s882,1,1,1,passer,lenient,1
+partner,9FOH,s873,2,1,1,passer,lenient,1
+partner,9GP4,s977,1,1,1,passer,lenient,1
+partner,9GTW,s899,1,0,0,passer,lenient,1
+partner,9JIT,s831,3,0,1,passer,lenient,1
+partner,9HCO,s717,2,1,1,passer,lenient,1
+partner,9IK6,s769,13,1,1,passer,lenient,1
+partner,9LBD,s114,10,1,1,passer,lenient,1
+partner,9UX4,s955,1,0,1,passer,lenient,1
+partner,9UKS,s286,3,0,0,passer,lenient,1
+partner,6S8Q,s963,2,0,0,passer,lenient,1
+partner,7VDA,s134,4,0,0,passer,lenient,1
+partner,1RYP,s525,1,0,0,passer,lenient,1
+stripped,1AO0,s15,1,1,1,passer,lenient,1
+stripped,1B4K,s348,1,0,0,passer,lenient,1
+stripped,1DKU,s749,1,1,1,passer,lenient,1
+stripped,1FAP,s939,1,1,1,passer,lenient,1
+stripped,1EXV,s709,2,1,1,passer,lenient,1
+stripped,1FX2,s460,1,0,0,passer,lenient,1
+stripped,1FIY,s191,1,0,0,passer,lenient,1
+stripped,1I1Q,s21,1,0,1,passer,lenient,1
+stripped,1IQ5,s652,1,0,1,passer,lenient,1
+stripped,1I2D,s28,1,0,0,passer,lenient,1
+stripped,1L5G,s719,1,0,0,passer,lenient,1
+stripped,1MSV,s637,1,0,1,passer,lenient,1
+stripped,1NJJ,s389,1,0,1,passer,lenient,1
+stripped,1NE7,s117,1,0,1,passer,lenient,1
+stripped,1QQA,s281,1,1,1,passer,lenient,1
+stripped,1UM8,s314,1,0,1,passer,lenient,1
+stripped,1PCQ,s147,1,0,0,passer,lenient,1
+stripped,1W25,s394,1,1,1,passer,lenient,1
+stripped,1T36,s60,2,0,0,passer,lenient,1
+stripped,1XJF,s220,1,0,1,passer,lenient,1
+stripped,1XTU,s246,1,1,1,passer,lenient,1
+stripped,2EWN,s39,1,0,1,passer,lenient,1
+stripped,2HH7,s474,1,0,0,passer,lenient,1
+stripped,2J0X,s358,1,0,1,passer,lenient,1
+stripped,2JFN,s270,1,0,0,passer,lenient,1
+stripped,2NS8,s368,1,0,0,passer,lenient,1
+stripped,2ORO,s387,1,1,1,passer,lenient,1
+stripped,2PBK,s354,1,0,1,passer,lenient,1
+stripped,2QMX,s199,1,0,0,passer,lenient,1
+stripped,2RDE,s521,1,0,1,passer,lenient,1
+stripped,2RD5,s184,1,0,0,passer,lenient,1
+stripped,2VPR,s374,1,1,1,passer,lenient,1
+stripped,3ALO,s819,1,1,1,passer,lenient,1
+stripped,3AV0,s423,1,0,0,passer,lenient,1
+stripped,3B1U,s930,2,0,0,passer,lenient,1
+stripped,3CDE,s301,1,1,1,passer,lenient,1
+stripped,3F6H,s336,1,0,0,passer,lenient,1
+stripped,3HNF,s602,1,0,0,passer,lenient,1
+stripped,3KH5,s19,1,1,1,passer,lenient,1
+stripped,3LC6,s414,1,1,1,passer,lenient,1
+stripped,3MWB,s200,1,0,0,passer,lenient,1
+stripped,3PA8,s520,1,1,1,passer,lenient,1
+stripped,3V4F,s854,1,0,0,passer,lenient,1
+stripped,3WMG,s583,1,0,0,passer,lenient,1
+stripped,3ZQF,s369,1,0,0,passer,lenient,1
+stripped,3ZQG,s370,1,1,1,passer,lenient,1
+stripped,3ZQH,s371,1,1,1,passer,lenient,1
+stripped,4BQH,s116,1,1,1,passer,lenient,1
+stripped,4CFH,s970,1,1,1,passer,lenient,1
+stripped,4EJF,s654,1,0,0,passer,lenient,1
+stripped,4FKZ,s238,1,0,1,passer,lenient,1
+stripped,4H36,s905,1,0,0,passer,lenient,1
+stripped,4H39,s903,1,1,1,passer,lenient,1
+stripped,4GVL,s461,1,0,0,passer,lenient,1
+stripped,4H3B,s904,1,1,1,passer,lenient,1
+stripped,4JA8,s726,1,1,1,passer,lenient,1
+stripped,4JN4,s417,1,1,1,passer,lenient,1
+stripped,4JKT,s416,1,1,1,passer,lenient,1
+stripped,4MBS,s63,1,1,1,passer,lenient,1
+stripped,4O3T,s154,1,1,1,passer,lenient,1
+stripped,4O3U,s155,1,0,0,passer,lenient,1
+stripped,4OV4,s624,1,1,1,passer,lenient,1
+stripped,4P86,s577,1,0,1,passer,lenient,1
+stripped,4P02,s395,1,0,0,passer,lenient,1
+stripped,4Q9O,s505,1,1,1,passer,lenient,1
+stripped,4QPL,s940,1,1,1,passer,lenient,1
+stripped,4RW6,s542,1,0,0,passer,lenient,1
+stripped,4TVG,s500,1,0,0,passer,lenient,1
+stripped,5AA4,s562,1,1,1,passer,lenient,1
+stripped,4ZHT,s773,1,0,0,passer,lenient,1
+stripped,5CRL,s563,1,0,0,passer,lenient,1
+stripped,4YPL,s619,1,0,0,passer,lenient,1
+stripped,4Z87,s80,3,0,0,passer,lenient,1
+stripped,5DIG,s837,1,1,1,passer,lenient,1
+stripped,5FII,s742,1,1,1,passer,lenient,1
+stripped,5HTB,s989,1,1,1,passer,lenient,1
+stripped,5HTC,s988,1,0,0,passer,lenient,1
+stripped,5IWD,s547,1,0,0,passer,lenient,1
+stripped,5HUD,s598,1,0,0,passer,lenient,1
+stripped,5J94,s820,1,0,0,passer,lenient,1
+stripped,5J6F,s518,1,1,1,passer,lenient,1
+stripped,5K5M,s573,1,1,1,passer,lenient,1
+stripped,5KGW,s306,1,1,1,passer,lenient,1
+stripped,5KLQ,s540,1,0,0,passer,lenient,1
+stripped,5LM4,s901,1,1,1,passer,lenient,1
+stripped,5FTJ,s900,1,0,0,passer,lenient,1
+stripped,5O2D,s966,1,1,1,passer,lenient,1
+stripped,5NPP,s567,1,0,0,passer,lenient,1
+stripped,5OLK,s587,1,0,1,passer,lenient,1
+stripped,5U7O,s556,1,1,1,passer,lenient,1
+stripped,5W40,s553,1,0,0,passer,lenient,1
+stripped,5W6Y,s504,1,1,1,passer,lenient,1
+stripped,5X7D,s840,1,0,1,passer,lenient,1
+stripped,6BMU,s753,2,1,1,passer,lenient,1
+stripped,1AO0,s15,1,0,0,AlloPlex,jaccard0.2,1
+stripped,1B4K,s348,1,0,0,AlloPlex,jaccard0.2,1
+stripped,1DKU,s749,1,0,0,AlloPlex,jaccard0.2,1
+stripped,1FAP,s939,1,1,1,AlloPlex,jaccard0.2,1
+stripped,1EXV,s709,2,1,1,AlloPlex,jaccard0.2,1
+stripped,1FX2,s460,1,0,1,AlloPlex,jaccard0.2,1
+stripped,1FIY,s191,1,0,0,AlloPlex,jaccard0.2,1
+stripped,1I1Q,s21,1,1,1,AlloPlex,jaccard0.2,1
+stripped,1IQ5,s652,1,0,0,AlloPlex,jaccard0.2,1
+stripped,1I2D,s28,1,1,1,AlloPlex,jaccard0.2,1
+stripped,1L5G,s719,1,0,0,AlloPlex,jaccard0.2,1
+stripped,1MSV,s637,1,0,1,AlloPlex,jaccard0.2,1
+stripped,1NJJ,s389,1,0,0,AlloPlex,jaccard0.2,1
+stripped,1NE7,s117,1,0,1,AlloPlex,jaccard0.2,1
+stripped,1QQA,s281,1,0,0,AlloPlex,jaccard0.2,1
+stripped,1UM8,s314,1,1,1,AlloPlex,jaccard0.2,1
+stripped,1PCQ,s147,1,1,1,AlloPlex,jaccard0.2,1
+stripped,1W25,s394,1,0,0,AlloPlex,jaccard0.2,1
+stripped,1T36,s60,2,1,1,AlloPlex,jaccard0.2,1
+stripped,1XJF,s220,1,1,1,AlloPlex,jaccard0.2,1
+stripped,1XTU,s246,1,0,0,AlloPlex,jaccard0.2,1
+stripped,2EWN,s39,1,1,1,AlloPlex,jaccard0.2,1
+stripped,2HH7,s474,1,0,1,AlloPlex,jaccard0.2,1
+stripped,2J0X,s358,1,0,1,AlloPlex,jaccard0.2,1
+stripped,2JFN,s270,1,0,1,AlloPlex,jaccard0.2,1
+stripped,2NS8,s368,1,0,1,AlloPlex,jaccard0.2,1
+stripped,2ORO,s387,1,1,1,AlloPlex,jaccard0.2,1
+stripped,2PBK,s354,1,0,0,AlloPlex,jaccard0.2,1
+stripped,2QMX,s199,1,1,1,AlloPlex,jaccard0.2,1
+stripped,2RDE,s521,1,1,1,AlloPlex,jaccard0.2,1
+stripped,2RD5,s184,1,0,0,AlloPlex,jaccard0.2,1
+stripped,2VPR,s374,1,1,1,AlloPlex,jaccard0.2,1
+stripped,3ALO,s819,1,0,1,AlloPlex,jaccard0.2,1
+stripped,3AV0,s423,1,1,1,AlloPlex,jaccard0.2,1
+stripped,3B1U,s930,2,0,0,AlloPlex,jaccard0.2,1
+stripped,3CDE,s301,1,0,0,AlloPlex,jaccard0.2,1
+stripped,3F6H,s336,1,0,0,AlloPlex,jaccard0.2,1
+stripped,3HNF,s602,1,1,1,AlloPlex,jaccard0.2,1
+stripped,3KH5,s19,1,1,1,AlloPlex,jaccard0.2,1
+stripped,3LC6,s414,1,1,1,AlloPlex,jaccard0.2,1
+stripped,3MWB,s200,1,1,1,AlloPlex,jaccard0.2,1
+stripped,3PA8,s520,1,0,1,AlloPlex,jaccard0.2,1
+stripped,3V4F,s854,1,0,0,AlloPlex,jaccard0.2,1
+stripped,3WMG,s583,1,0,0,AlloPlex,jaccard0.2,1
+stripped,3ZQF,s369,1,1,1,AlloPlex,jaccard0.2,1
+stripped,3ZQG,s370,1,1,1,AlloPlex,jaccard0.2,1
+stripped,3ZQH,s371,1,1,1,AlloPlex,jaccard0.2,1
+stripped,4BQH,s116,1,0,1,AlloPlex,jaccard0.2,1
+stripped,4CFH,s970,1,0,0,AlloPlex,jaccard0.2,1
+stripped,4EJF,s654,1,0,0,AlloPlex,jaccard0.2,1
+stripped,4FKZ,s238,1,0,1,AlloPlex,jaccard0.2,1
+stripped,4H36,s905,1,0,0,AlloPlex,jaccard0.2,1
+stripped,4H39,s903,1,0,0,AlloPlex,jaccard0.2,1
+stripped,4GVL,s461,1,0,0,AlloPlex,jaccard0.2,1
+stripped,4H3B,s904,1,0,1,AlloPlex,jaccard0.2,1
+stripped,4JA8,s726,1,1,1,AlloPlex,jaccard0.2,1
+stripped,4JN4,s417,1,0,0,AlloPlex,jaccard0.2,1
+stripped,4JKT,s416,1,0,0,AlloPlex,jaccard0.2,1
+stripped,4MBS,s63,1,1,1,AlloPlex,jaccard0.2,1
+stripped,4O3T,s154,1,0,0,AlloPlex,jaccard0.2,1
+stripped,4O3U,s155,1,0,0,AlloPlex,jaccard0.2,1
+stripped,4OV4,s624,1,1,1,AlloPlex,jaccard0.2,1
+stripped,4P86,s577,1,0,0,AlloPlex,jaccard0.2,1
+stripped,4P02,s395,1,0,0,AlloPlex,jaccard0.2,1
+stripped,4Q9O,s505,1,1,1,AlloPlex,jaccard0.2,1
+stripped,4QPL,s940,1,0,1,AlloPlex,jaccard0.2,1
+stripped,4RW6,s542,1,0,0,AlloPlex,jaccard0.2,1
+stripped,4TVG,s500,1,0,0,AlloPlex,jaccard0.2,1
+stripped,5AA4,s562,1,0,1,AlloPlex,jaccard0.2,1
+stripped,4ZHT,s773,1,0,1,AlloPlex,jaccard0.2,1
+stripped,5CRL,s563,1,0,1,AlloPlex,jaccard0.2,1
+stripped,4YPL,s619,1,0,0,AlloPlex,jaccard0.2,1
+stripped,4Z87,s80,3,0,1,AlloPlex,jaccard0.2,1
+stripped,5DIG,s837,1,1,1,AlloPlex,jaccard0.2,1
+stripped,5FII,s742,1,1,1,AlloPlex,jaccard0.2,1
+stripped,5HTB,s989,1,0,1,AlloPlex,jaccard0.2,1
+stripped,5HTC,s988,1,0,1,AlloPlex,jaccard0.2,1
+stripped,5IWD,s547,1,0,0,AlloPlex,jaccard0.2,1
+stripped,5HUD,s598,1,0,0,AlloPlex,jaccard0.2,1
+stripped,5J94,s820,1,0,0,AlloPlex,jaccard0.2,1
+stripped,5J6F,s518,1,1,1,AlloPlex,jaccard0.2,1
+stripped,5K5M,s573,1,0,1,AlloPlex,jaccard0.2,1
+stripped,5KGW,s306,1,1,1,AlloPlex,jaccard0.2,1
+stripped,5KLQ,s540,1,0,0,AlloPlex,jaccard0.2,1
+stripped,5LM4,s901,1,0,0,AlloPlex,jaccard0.2,1
+stripped,5FTJ,s900,1,0,1,AlloPlex,jaccard0.2,1
+stripped,5O2D,s966,1,1,1,AlloPlex,jaccard0.2,1
+stripped,5NPP,s567,1,1,1,AlloPlex,jaccard0.2,1
+stripped,5OLK,s587,1,1,1,AlloPlex,jaccard0.2,1
+stripped,5U7O,s556,1,1,1,AlloPlex,jaccard0.2,1
+stripped,5W40,s553,1,0,0,AlloPlex,jaccard0.2,1
+stripped,5W6Y,s504,1,0,1,AlloPlex,jaccard0.2,1
+stripped,5X7D,s840,1,0,1,AlloPlex,jaccard0.2,1
+stripped,6BMU,s753,2,1,1,AlloPlex,jaccard0.2,1
+stripped,1AO0,s15,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,1B4K,s348,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,1DKU,s749,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,1FAP,s939,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,1EXV,s709,2,0,0,fpocket druggability,jaccard0.2,1
+stripped,1FX2,s460,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,1FIY,s191,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,1I1Q,s21,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,1IQ5,s652,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,1I2D,s28,1,0,1,fpocket druggability,jaccard0.2,1
+stripped,1L5G,s719,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,1MSV,s637,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,1NJJ,s389,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,1NE7,s117,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,1QQA,s281,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,1UM8,s314,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,1PCQ,s147,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,1W25,s394,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,1T36,s60,2,0,0,fpocket druggability,jaccard0.2,1
+stripped,1XJF,s220,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,1XTU,s246,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,2EWN,s39,1,0,1,fpocket druggability,jaccard0.2,1
+stripped,2HH7,s474,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,2J0X,s358,1,0,1,fpocket druggability,jaccard0.2,1
+stripped,2JFN,s270,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,2NS8,s368,1,0,1,fpocket druggability,jaccard0.2,1
+stripped,2ORO,s387,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,2PBK,s354,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,2QMX,s199,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,2RDE,s521,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,2RD5,s184,1,0,1,fpocket druggability,jaccard0.2,1
+stripped,2VPR,s374,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,3ALO,s819,1,0,1,fpocket druggability,jaccard0.2,1
+stripped,3AV0,s423,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,3B1U,s930,2,0,0,fpocket druggability,jaccard0.2,1
+stripped,3CDE,s301,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,3F6H,s336,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,3HNF,s602,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,3KH5,s19,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,3LC6,s414,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,3MWB,s200,1,0,1,fpocket druggability,jaccard0.2,1
+stripped,3PA8,s520,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,3V4F,s854,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,3WMG,s583,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,3ZQF,s369,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,3ZQG,s370,1,0,1,fpocket druggability,jaccard0.2,1
+stripped,3ZQH,s371,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,4BQH,s116,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,4CFH,s970,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,4EJF,s654,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,4FKZ,s238,1,0,1,fpocket druggability,jaccard0.2,1
+stripped,4H36,s905,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,4H39,s903,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,4GVL,s461,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,4H3B,s904,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,4JA8,s726,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,4JN4,s417,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,4JKT,s416,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,4MBS,s63,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,4O3T,s154,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,4O3U,s155,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,4OV4,s624,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,4P86,s577,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,4P02,s395,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,4Q9O,s505,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,4QPL,s940,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,4RW6,s542,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,4TVG,s500,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,5AA4,s562,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,4ZHT,s773,1,0,1,fpocket druggability,jaccard0.2,1
+stripped,5CRL,s563,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,4YPL,s619,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,4Z87,s80,3,0,1,fpocket druggability,jaccard0.2,1
+stripped,5DIG,s837,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,5FII,s742,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,5HTB,s989,1,0,1,fpocket druggability,jaccard0.2,1
+stripped,5HTC,s988,1,0,1,fpocket druggability,jaccard0.2,1
+stripped,5IWD,s547,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,5HUD,s598,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,5J94,s820,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,5J6F,s518,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,5K5M,s573,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,5KGW,s306,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,5KLQ,s540,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,5LM4,s901,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,5FTJ,s900,1,0,1,fpocket druggability,jaccard0.2,1
+stripped,5O2D,s966,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,5NPP,s567,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,5OLK,s587,1,0,1,fpocket druggability,jaccard0.2,1
+stripped,5U7O,s556,1,1,1,fpocket druggability,jaccard0.2,1
+stripped,5W40,s553,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,5W6Y,s504,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,5X7D,s840,1,0,0,fpocket druggability,jaccard0.2,1
+stripped,6BMU,s753,2,0,1,fpocket druggability,jaccard0.2,1
+stripped,1AO0,s15,1,0,0,apop,jaccard0.2,1
+stripped,1B4K,s348,1,0,0,apop,jaccard0.2,1
+stripped,1DKU,s749,1,0,0,apop,jaccard0.2,1
+stripped,1FAP,s939,1,1,1,apop,jaccard0.2,1
+stripped,1EXV,s709,2,1,1,apop,jaccard0.2,1
+stripped,1FX2,s460,1,0,0,apop,jaccard0.2,1
+stripped,1FIY,s191,1,0,0,apop,jaccard0.2,1
+stripped,1I1Q,s21,1,0,0,apop,jaccard0.2,1
+stripped,1IQ5,s652,1,0,0,apop,jaccard0.2,1
+stripped,1I2D,s28,1,0,0,apop,jaccard0.2,1
+stripped,1L5G,s719,1,0,0,apop,jaccard0.2,1
+stripped,1MSV,s637,1,1,1,apop,jaccard0.2,1
+stripped,1NJJ,s389,1,0,0,apop,jaccard0.2,1
+stripped,1NE7,s117,1,0,0,apop,jaccard0.2,1
+stripped,1QQA,s281,1,0,0,apop,jaccard0.2,1
+stripped,1UM8,s314,1,0,0,apop,jaccard0.2,1
+stripped,1PCQ,s147,1,0,0,apop,jaccard0.2,1
+stripped,1W25,s394,1,0,0,apop,jaccard0.2,1
+stripped,1T36,s60,2,0,0,apop,jaccard0.2,1
+stripped,1XJF,s220,1,1,1,apop,jaccard0.2,1
+stripped,1XTU,s246,1,0,1,apop,jaccard0.2,1
+stripped,2EWN,s39,1,0,1,apop,jaccard0.2,1
+stripped,2HH7,s474,1,0,0,apop,jaccard0.2,1
+stripped,2J0X,s358,1,0,0,apop,jaccard0.2,1
+stripped,2JFN,s270,1,0,1,apop,jaccard0.2,1
+stripped,2NS8,s368,1,0,1,apop,jaccard0.2,1
+stripped,2ORO,s387,1,0,1,apop,jaccard0.2,1
+stripped,2PBK,s354,1,0,0,apop,jaccard0.2,1
+stripped,2QMX,s199,1,1,1,apop,jaccard0.2,1
+stripped,2RDE,s521,1,0,0,apop,jaccard0.2,1
+stripped,2RD5,s184,1,0,0,apop,jaccard0.2,1
+stripped,2VPR,s374,1,1,1,apop,jaccard0.2,1
+stripped,3ALO,s819,1,0,1,apop,jaccard0.2,1
+stripped,3AV0,s423,1,0,0,apop,jaccard0.2,1
+stripped,3B1U,s930,2,0,0,apop,jaccard0.2,1
+stripped,3CDE,s301,1,1,1,apop,jaccard0.2,1
+stripped,3F6H,s336,1,0,0,apop,jaccard0.2,1
+stripped,3HNF,s602,1,0,1,apop,jaccard0.2,1
+stripped,3KH5,s19,1,1,1,apop,jaccard0.2,1
+stripped,3LC6,s414,1,0,1,apop,jaccard0.2,1
+stripped,3MWB,s200,1,0,0,apop,jaccard0.2,1
+stripped,3PA8,s520,1,0,0,apop,jaccard0.2,1
+stripped,3V4F,s854,1,0,0,apop,jaccard0.2,1
+stripped,3WMG,s583,1,0,0,apop,jaccard0.2,1
+stripped,3ZQF,s369,1,1,1,apop,jaccard0.2,1
+stripped,3ZQG,s370,1,1,1,apop,jaccard0.2,1
+stripped,3ZQH,s371,1,1,1,apop,jaccard0.2,1
+stripped,4BQH,s116,1,1,1,apop,jaccard0.2,1
+stripped,4CFH,s970,1,0,0,apop,jaccard0.2,1
+stripped,4EJF,s654,1,0,0,apop,jaccard0.2,1
+stripped,4FKZ,s238,1,0,1,apop,jaccard0.2,1
+stripped,4H36,s905,1,0,0,apop,jaccard0.2,1
+stripped,4H39,s903,1,0,0,apop,jaccard0.2,1
+stripped,4GVL,s461,1,0,0,apop,jaccard0.2,1
+stripped,4H3B,s904,1,0,1,apop,jaccard0.2,1
+stripped,4JA8,s726,1,1,1,apop,jaccard0.2,1
+stripped,4JN4,s417,1,0,0,apop,jaccard0.2,1
+stripped,4JKT,s416,1,0,0,apop,jaccard0.2,1
+stripped,4MBS,s63,1,1,1,apop,jaccard0.2,1
+stripped,4O3T,s154,1,0,0,apop,jaccard0.2,1
+stripped,4O3U,s155,1,0,0,apop,jaccard0.2,1
+stripped,4OV4,s624,1,1,1,apop,jaccard0.2,1
+stripped,4P86,s577,1,0,0,apop,jaccard0.2,1
+stripped,4P02,s395,1,0,0,apop,jaccard0.2,1
+stripped,4Q9O,s505,1,1,1,apop,jaccard0.2,1
+stripped,4QPL,s940,1,0,1,apop,jaccard0.2,1
+stripped,4RW6,s542,1,0,0,apop,jaccard0.2,1
+stripped,4TVG,s500,1,0,1,apop,jaccard0.2,1
+stripped,5AA4,s562,1,0,1,apop,jaccard0.2,1
+stripped,4ZHT,s773,1,1,1,apop,jaccard0.2,1
+stripped,5CRL,s563,1,0,0,apop,jaccard0.2,1
+stripped,4YPL,s619,1,0,0,apop,jaccard0.2,1
+stripped,4Z87,s80,3,0,0,apop,jaccard0.2,1
+stripped,5DIG,s837,1,0,1,apop,jaccard0.2,1
+stripped,5FII,s742,1,1,1,apop,jaccard0.2,1
+stripped,5HTB,s989,1,0,1,apop,jaccard0.2,1
+stripped,5HTC,s988,1,0,1,apop,jaccard0.2,1
+stripped,5IWD,s547,1,0,1,apop,jaccard0.2,1
+stripped,5HUD,s598,1,0,0,apop,jaccard0.2,1
+stripped,5J94,s820,1,0,0,apop,jaccard0.2,1
+stripped,5J6F,s518,1,0,1,apop,jaccard0.2,1
+stripped,5K5M,s573,1,1,1,apop,jaccard0.2,1
+stripped,5KGW,s306,1,1,1,apop,jaccard0.2,1
+stripped,5KLQ,s540,1,0,0,apop,jaccard0.2,1
+stripped,5LM4,s901,1,0,0,apop,jaccard0.2,1
+stripped,5FTJ,s900,1,0,0,apop,jaccard0.2,1
+stripped,5O2D,s966,1,1,1,apop,jaccard0.2,1
+stripped,5NPP,s567,1,0,1,apop,jaccard0.2,1
+stripped,5OLK,s587,1,1,1,apop,jaccard0.2,1
+stripped,5U7O,s556,1,1,1,apop,jaccard0.2,1
+stripped,5W40,s553,1,0,0,apop,jaccard0.2,1
+stripped,5W6Y,s504,1,0,1,apop,jaccard0.2,1
+stripped,5X7D,s840,1,0,1,apop,jaccard0.2,1
+stripped,6BMU,s753,2,1,1,apop,jaccard0.2,1
+stripped,1AO0,s15,1,0,0,deepallo,jaccard0.2,1
+stripped,1B4K,s348,1,1,1,deepallo,jaccard0.2,1
+stripped,1DKU,s749,1,0,0,deepallo,jaccard0.2,1
+stripped,1FAP,s939,1,0,0,deepallo,jaccard0.2,1
+stripped,1EXV,s709,2,1,1,deepallo,jaccard0.2,1
+stripped,1FX2,s460,1,1,1,deepallo,jaccard0.2,1
+stripped,1FIY,s191,1,0,1,deepallo,jaccard0.2,1
+stripped,1I1Q,s21,1,0,1,deepallo,jaccard0.2,1
+stripped,1IQ5,s652,1,0,0,deepallo,jaccard0.2,1
+stripped,1I2D,s28,1,1,1,deepallo,jaccard0.2,1
+stripped,1L5G,s719,1,0,0,deepallo,jaccard0.2,1
+stripped,1MSV,s637,1,1,1,deepallo,jaccard0.2,1
+stripped,1NJJ,s389,1,0,0,deepallo,jaccard0.2,1
+stripped,1NE7,s117,1,0,0,deepallo,jaccard0.2,1
+stripped,1QQA,s281,1,0,0,deepallo,jaccard0.2,1
+stripped,1UM8,s314,1,0,1,deepallo,jaccard0.2,1
+stripped,1PCQ,s147,1,0,0,deepallo,jaccard0.2,1
+stripped,1W25,s394,1,0,0,deepallo,jaccard0.2,1
+stripped,1T36,s60,2,0,0,deepallo,jaccard0.2,1
+stripped,1XJF,s220,1,1,1,deepallo,jaccard0.2,1
+stripped,1XTU,s246,1,1,1,deepallo,jaccard0.2,1
+stripped,2EWN,s39,1,1,1,deepallo,jaccard0.2,1
+stripped,2HH7,s474,1,0,0,deepallo,jaccard0.2,1
+stripped,2J0X,s358,1,0,0,deepallo,jaccard0.2,1
+stripped,2JFN,s270,1,0,0,deepallo,jaccard0.2,1
+stripped,2NS8,s368,1,0,0,deepallo,jaccard0.2,1
+stripped,2ORO,s387,1,1,1,deepallo,jaccard0.2,1
+stripped,2PBK,s354,1,0,0,deepallo,jaccard0.2,1
+stripped,2QMX,s199,1,0,0,deepallo,jaccard0.2,1
+stripped,2RDE,s521,1,1,1,deepallo,jaccard0.2,1
+stripped,2RD5,s184,1,1,1,deepallo,jaccard0.2,1
+stripped,2VPR,s374,1,1,1,deepallo,jaccard0.2,1
+stripped,3ALO,s819,1,0,0,deepallo,jaccard0.2,1
+stripped,3AV0,s423,1,1,1,deepallo,jaccard0.2,1
+stripped,3B1U,s930,2,0,0,deepallo,jaccard0.2,1
+stripped,3CDE,s301,1,1,1,deepallo,jaccard0.2,1
+stripped,3F6H,s336,1,0,0,deepallo,jaccard0.2,1
+stripped,3HNF,s602,1,1,1,deepallo,jaccard0.2,1
+stripped,3KH5,s19,1,1,1,deepallo,jaccard0.2,1
+stripped,3LC6,s414,1,1,1,deepallo,jaccard0.2,1
+stripped,3MWB,s200,1,0,1,deepallo,jaccard0.2,1
+stripped,3PA8,s520,1,1,1,deepallo,jaccard0.2,1
+stripped,3V4F,s854,1,1,1,deepallo,jaccard0.2,1
+stripped,3WMG,s583,1,0,0,deepallo,jaccard0.2,1
+stripped,3ZQF,s369,1,0,0,deepallo,jaccard0.2,1
+stripped,3ZQG,s370,1,0,0,deepallo,jaccard0.2,1
+stripped,3ZQH,s371,1,0,0,deepallo,jaccard0.2,1
+stripped,4BQH,s116,1,1,1,deepallo,jaccard0.2,1
+stripped,4CFH,s970,1,0,1,deepallo,jaccard0.2,1
+stripped,4EJF,s654,1,0,0,deepallo,jaccard0.2,1
+stripped,4FKZ,s238,1,1,1,deepallo,jaccard0.2,1
+stripped,4H36,s905,1,0,0,deepallo,jaccard0.2,1
+stripped,4H39,s903,1,0,0,deepallo,jaccard0.2,1
+stripped,4GVL,s461,1,0,0,deepallo,jaccard0.2,1
+stripped,4H3B,s904,1,0,0,deepallo,jaccard0.2,1
+stripped,4JA8,s726,1,1,1,deepallo,jaccard0.2,1
+stripped,4JN4,s417,1,1,1,deepallo,jaccard0.2,1
+stripped,4JKT,s416,1,0,0,deepallo,jaccard0.2,1
+stripped,4MBS,s63,1,1,1,deepallo,jaccard0.2,1
+stripped,4O3T,s154,1,0,0,deepallo,jaccard0.2,1
+stripped,4O3U,s155,1,0,0,deepallo,jaccard0.2,1
+stripped,4OV4,s624,1,0,1,deepallo,jaccard0.2,1
+stripped,4P86,s577,1,1,1,deepallo,jaccard0.2,1
+stripped,4P02,s395,1,0,0,deepallo,jaccard0.2,1
+stripped,4Q9O,s505,1,1,1,deepallo,jaccard0.2,1
+stripped,4QPL,s940,1,1,1,deepallo,jaccard0.2,1
+stripped,4RW6,s542,1,0,0,deepallo,jaccard0.2,1
+stripped,4TVG,s500,1,0,1,deepallo,jaccard0.2,1
+stripped,5AA4,s562,1,1,1,deepallo,jaccard0.2,1
+stripped,4ZHT,s773,1,0,1,deepallo,jaccard0.2,1
+stripped,5CRL,s563,1,0,0,deepallo,jaccard0.2,1
+stripped,4YPL,s619,1,0,0,deepallo,jaccard0.2,1
+stripped,4Z87,s80,3,0,0,deepallo,jaccard0.2,1
+stripped,5DIG,s837,1,0,1,deepallo,jaccard0.2,1
+stripped,5FII,s742,1,0,0,deepallo,jaccard0.2,1
+stripped,5HTB,s989,1,0,0,deepallo,jaccard0.2,1
+stripped,5HTC,s988,1,0,0,deepallo,jaccard0.2,1
+stripped,5IWD,s547,1,0,0,deepallo,jaccard0.2,1
+stripped,5HUD,s598,1,0,1,deepallo,jaccard0.2,1
+stripped,5J94,s820,1,0,0,deepallo,jaccard0.2,1
+stripped,5J6F,s518,1,0,0,deepallo,jaccard0.2,1
+stripped,5K5M,s573,1,1,1,deepallo,jaccard0.2,1
+stripped,5KGW,s306,1,1,1,deepallo,jaccard0.2,1
+stripped,5KLQ,s540,1,0,1,deepallo,jaccard0.2,1
+stripped,5LM4,s901,1,0,0,deepallo,jaccard0.2,1
+stripped,5FTJ,s900,1,0,0,deepallo,jaccard0.2,1
+stripped,5O2D,s966,1,1,1,deepallo,jaccard0.2,1
+stripped,5NPP,s567,1,0,1,deepallo,jaccard0.2,1
+stripped,5OLK,s587,1,0,0,deepallo,jaccard0.2,1
+stripped,5U7O,s556,1,0,1,deepallo,jaccard0.2,1
+stripped,5W40,s553,1,0,0,deepallo,jaccard0.2,1
+stripped,5W6Y,s504,1,0,0,deepallo,jaccard0.2,1
+stripped,5X7D,s840,1,0,0,deepallo,jaccard0.2,1
+stripped,6BMU,s753,2,0,0,deepallo,jaccard0.2,1
+stripped,1AO0,s15,1,0,0,p2rank,jaccard0.2,1
+stripped,1B4K,s348,1,0,0,p2rank,jaccard0.2,1
+stripped,1DKU,s749,1,0,0,p2rank,jaccard0.2,1
+stripped,1FAP,s939,1,1,1,p2rank,jaccard0.2,1
+stripped,1EXV,s709,2,0,1,p2rank,jaccard0.2,1
+stripped,1FX2,s460,1,1,1,p2rank,jaccard0.2,1
+stripped,1FIY,s191,1,0,0,p2rank,jaccard0.2,1
+stripped,1I1Q,s21,1,0,1,p2rank,jaccard0.2,1
+stripped,1IQ5,s652,1,0,0,p2rank,jaccard0.2,1
+stripped,1I2D,s28,1,0,0,p2rank,jaccard0.2,1
+stripped,1L5G,s719,1,0,1,p2rank,jaccard0.2,1
+stripped,1MSV,s637,1,1,1,p2rank,jaccard0.2,1
+stripped,1NJJ,s389,1,0,0,p2rank,jaccard0.2,1
+stripped,1NE7,s117,1,0,1,p2rank,jaccard0.2,1
+stripped,1QQA,s281,1,0,0,p2rank,jaccard0.2,1
+stripped,1UM8,s314,1,1,1,p2rank,jaccard0.2,1
+stripped,1PCQ,s147,1,1,1,p2rank,jaccard0.2,1
+stripped,1W25,s394,1,0,0,p2rank,jaccard0.2,1
+stripped,1T36,s60,2,1,1,p2rank,jaccard0.2,1
+stripped,1XJF,s220,1,0,0,p2rank,jaccard0.2,1
+stripped,1XTU,s246,1,0,1,p2rank,jaccard0.2,1
+stripped,2EWN,s39,1,1,1,p2rank,jaccard0.2,1
+stripped,2HH7,s474,1,0,0,p2rank,jaccard0.2,1
+stripped,2J0X,s358,1,0,0,p2rank,jaccard0.2,1
+stripped,2JFN,s270,1,0,0,p2rank,jaccard0.2,1
+stripped,2NS8,s368,1,0,1,p2rank,jaccard0.2,1
+stripped,2ORO,s387,1,1,1,p2rank,jaccard0.2,1
+stripped,2PBK,s354,1,0,0,p2rank,jaccard0.2,1
+stripped,2QMX,s199,1,0,1,p2rank,jaccard0.2,1
+stripped,2RDE,s521,1,1,1,p2rank,jaccard0.2,1
+stripped,2RD5,s184,1,0,1,p2rank,jaccard0.2,1
+stripped,2VPR,s374,1,1,1,p2rank,jaccard0.2,1
+stripped,3ALO,s819,1,0,1,p2rank,jaccard0.2,1
+stripped,3AV0,s423,1,0,0,p2rank,jaccard0.2,1
+stripped,3B1U,s930,2,0,0,p2rank,jaccard0.2,1
+stripped,3CDE,s301,1,0,1,p2rank,jaccard0.2,1
+stripped,3F6H,s336,1,0,0,p2rank,jaccard0.2,1
+stripped,3HNF,s602,1,0,1,p2rank,jaccard0.2,1
+stripped,3KH5,s19,1,0,0,p2rank,jaccard0.2,1
+stripped,3LC6,s414,1,1,1,p2rank,jaccard0.2,1
+stripped,3MWB,s200,1,0,0,p2rank,jaccard0.2,1
+stripped,3PA8,s520,1,0,0,p2rank,jaccard0.2,1
+stripped,3V4F,s854,1,0,0,p2rank,jaccard0.2,1
+stripped,3WMG,s583,1,0,0,p2rank,jaccard0.2,1
+stripped,3ZQF,s369,1,1,1,p2rank,jaccard0.2,1
+stripped,3ZQG,s370,1,0,1,p2rank,jaccard0.2,1
+stripped,3ZQH,s371,1,1,1,p2rank,jaccard0.2,1
+stripped,4BQH,s116,1,1,1,p2rank,jaccard0.2,1
+stripped,4CFH,s970,1,0,1,p2rank,jaccard0.2,1
+stripped,4EJF,s654,1,0,0,p2rank,jaccard0.2,1
+stripped,4FKZ,s238,1,0,0,p2rank,jaccard0.2,1
+stripped,4H36,s905,1,0,0,p2rank,jaccard0.2,1
+stripped,4H39,s903,1,0,0,p2rank,jaccard0.2,1
+stripped,4GVL,s461,1,0,0,p2rank,jaccard0.2,1
+stripped,4H3B,s904,1,0,1,p2rank,jaccard0.2,1
+stripped,4JA8,s726,1,1,1,p2rank,jaccard0.2,1
+stripped,4JN4,s417,1,1,1,p2rank,jaccard0.2,1
+stripped,4JKT,s416,1,0,1,p2rank,jaccard0.2,1
+stripped,4MBS,s63,1,0,0,p2rank,jaccard0.2,1
+stripped,4O3T,s154,1,0,0,p2rank,jaccard0.2,1
+stripped,4O3U,s155,1,0,0,p2rank,jaccard0.2,1
+stripped,4OV4,s624,1,1,1,p2rank,jaccard0.2,1
+stripped,4P86,s577,1,0,1,p2rank,jaccard0.2,1
+stripped,4P02,s395,1,0,0,p2rank,jaccard0.2,1
+stripped,4Q9O,s505,1,1,1,p2rank,jaccard0.2,1
+stripped,4QPL,s940,1,1,1,p2rank,jaccard0.2,1
+stripped,4RW6,s542,1,0,0,p2rank,jaccard0.2,1
+stripped,4TVG,s500,1,0,1,p2rank,jaccard0.2,1
+stripped,5AA4,s562,1,0,0,p2rank,jaccard0.2,1
+stripped,4ZHT,s773,1,0,0,p2rank,jaccard0.2,1
+stripped,5CRL,s563,1,0,0,p2rank,jaccard0.2,1
+stripped,4YPL,s619,1,0,0,p2rank,jaccard0.2,1
+stripped,4Z87,s80,3,0,1,p2rank,jaccard0.2,1
+stripped,5DIG,s837,1,1,1,p2rank,jaccard0.2,1
+stripped,5FII,s742,1,1,1,p2rank,jaccard0.2,1
+stripped,5HTB,s989,1,0,1,p2rank,jaccard0.2,1
+stripped,5HTC,s988,1,0,1,p2rank,jaccard0.2,1
+stripped,5IWD,s547,1,0,0,p2rank,jaccard0.2,1
+stripped,5HUD,s598,1,0,1,p2rank,jaccard0.2,1
+stripped,5J94,s820,1,0,0,p2rank,jaccard0.2,1
+stripped,5J6F,s518,1,0,1,p2rank,jaccard0.2,1
+stripped,5K5M,s573,1,0,0,p2rank,jaccard0.2,1
+stripped,5KGW,s306,1,1,1,p2rank,jaccard0.2,1
+stripped,5KLQ,s540,1,0,0,p2rank,jaccard0.2,1
+stripped,5LM4,s901,1,1,1,p2rank,jaccard0.2,1
+stripped,5FTJ,s900,1,0,0,p2rank,jaccard0.2,1
+stripped,5O2D,s966,1,1,1,p2rank,jaccard0.2,1
+stripped,5NPP,s567,1,0,0,p2rank,jaccard0.2,1
+stripped,5OLK,s587,1,0,0,p2rank,jaccard0.2,1
+stripped,5U7O,s556,1,0,0,p2rank,jaccard0.2,1
+stripped,5W40,s553,1,0,0,p2rank,jaccard0.2,1
+stripped,5W6Y,s504,1,0,0,p2rank,jaccard0.2,1
+stripped,5X7D,s840,1,0,1,p2rank,jaccard0.2,1
+stripped,6BMU,s753,2,0,0,p2rank,jaccard0.2,1
+stripped,1AO0,s15,1,0,0,passer,jaccard0.2,1
+stripped,1B4K,s348,1,0,0,passer,jaccard0.2,1
+stripped,1DKU,s749,1,0,0,passer,jaccard0.2,1
+stripped,1FAP,s939,1,1,1,passer,jaccard0.2,1
+stripped,1EXV,s709,2,1,1,passer,jaccard0.2,1
+stripped,1FX2,s460,1,0,0,passer,jaccard0.2,1
+stripped,1FIY,s191,1,0,0,passer,jaccard0.2,1
+stripped,1I1Q,s21,1,0,1,passer,jaccard0.2,1
+stripped,1IQ5,s652,1,0,0,passer,jaccard0.2,1
+stripped,1I2D,s28,1,0,0,passer,jaccard0.2,1
+stripped,1L5G,s719,1,0,0,passer,jaccard0.2,1
+stripped,1MSV,s637,1,0,0,passer,jaccard0.2,1
+stripped,1NJJ,s389,1,0,0,passer,jaccard0.2,1
+stripped,1NE7,s117,1,0,0,passer,jaccard0.2,1
+stripped,1QQA,s281,1,0,0,passer,jaccard0.2,1
+stripped,1UM8,s314,1,0,1,passer,jaccard0.2,1
+stripped,1PCQ,s147,1,0,0,passer,jaccard0.2,1
+stripped,1W25,s394,1,0,1,passer,jaccard0.2,1
+stripped,1T36,s60,2,0,0,passer,jaccard0.2,1
+stripped,1XJF,s220,1,0,1,passer,jaccard0.2,1
+stripped,1XTU,s246,1,0,0,passer,jaccard0.2,1
+stripped,2EWN,s39,1,0,1,passer,jaccard0.2,1
+stripped,2HH7,s474,1,0,0,passer,jaccard0.2,1
+stripped,2J0X,s358,1,0,1,passer,jaccard0.2,1
+stripped,2JFN,s270,1,0,0,passer,jaccard0.2,1
+stripped,2NS8,s368,1,0,0,passer,jaccard0.2,1
+stripped,2ORO,s387,1,1,1,passer,jaccard0.2,1
+stripped,2PBK,s354,1,0,0,passer,jaccard0.2,1
+stripped,2QMX,s199,1,0,0,passer,jaccard0.2,1
+stripped,2RDE,s521,1,0,1,passer,jaccard0.2,1
+stripped,2RD5,s184,1,0,0,passer,jaccard0.2,1
+stripped,2VPR,s374,1,1,1,passer,jaccard0.2,1
+stripped,3ALO,s819,1,0,1,passer,jaccard0.2,1
+stripped,3AV0,s423,1,0,0,passer,jaccard0.2,1
+stripped,3B1U,s930,2,0,0,passer,jaccard0.2,1
+stripped,3CDE,s301,1,1,1,passer,jaccard0.2,1
+stripped,3F6H,s336,1,0,0,passer,jaccard0.2,1
+stripped,3HNF,s602,1,1,1,passer,jaccard0.2,1
+stripped,3KH5,s19,1,1,1,passer,jaccard0.2,1
+stripped,3LC6,s414,1,1,1,passer,jaccard0.2,1
+stripped,3MWB,s200,1,0,0,passer,jaccard0.2,1
+stripped,3PA8,s520,1,0,1,passer,jaccard0.2,1
+stripped,3V4F,s854,1,0,0,passer,jaccard0.2,1
+stripped,3WMG,s583,1,0,0,passer,jaccard0.2,1
+stripped,3ZQF,s369,1,0,0,passer,jaccard0.2,1
+stripped,3ZQG,s370,1,0,1,passer,jaccard0.2,1
+stripped,3ZQH,s371,1,1,1,passer,jaccard0.2,1
+stripped,4BQH,s116,1,1,1,passer,jaccard0.2,1
+stripped,4CFH,s970,1,0,0,passer,jaccard0.2,1
+stripped,4EJF,s654,1,0,0,passer,jaccard0.2,1
+stripped,4FKZ,s238,1,0,1,passer,jaccard0.2,1
+stripped,4H36,s905,1,0,0,passer,jaccard0.2,1
+stripped,4H39,s903,1,0,0,passer,jaccard0.2,1
+stripped,4GVL,s461,1,0,0,passer,jaccard0.2,1
+stripped,4H3B,s904,1,0,1,passer,jaccard0.2,1
+stripped,4JA8,s726,1,1,1,passer,jaccard0.2,1
+stripped,4JN4,s417,1,0,0,passer,jaccard0.2,1
+stripped,4JKT,s416,1,0,0,passer,jaccard0.2,1
+stripped,4MBS,s63,1,1,1,passer,jaccard0.2,1
+stripped,4O3T,s154,1,0,0,passer,jaccard0.2,1
+stripped,4O3U,s155,1,0,0,passer,jaccard0.2,1
+stripped,4OV4,s624,1,1,1,passer,jaccard0.2,1
+stripped,4P86,s577,1,0,0,passer,jaccard0.2,1
+stripped,4P02,s395,1,0,0,passer,jaccard0.2,1
+stripped,4Q9O,s505,1,1,1,passer,jaccard0.2,1
+stripped,4QPL,s940,1,0,0,passer,jaccard0.2,1
+stripped,4RW6,s542,1,0,0,passer,jaccard0.2,1
+stripped,4TVG,s500,1,0,0,passer,jaccard0.2,1
+stripped,5AA4,s562,1,1,1,passer,jaccard0.2,1
+stripped,4ZHT,s773,1,0,0,passer,jaccard0.2,1
+stripped,5CRL,s563,1,0,0,passer,jaccard0.2,1
+stripped,4YPL,s619,1,0,0,passer,jaccard0.2,1
+stripped,4Z87,s80,3,0,0,passer,jaccard0.2,1
+stripped,5DIG,s837,1,0,1,passer,jaccard0.2,1
+stripped,5FII,s742,1,1,1,passer,jaccard0.2,1
+stripped,5HTB,s989,1,0,1,passer,jaccard0.2,1
+stripped,5HTC,s988,1,0,0,passer,jaccard0.2,1
+stripped,5IWD,s547,1,0,0,passer,jaccard0.2,1
+stripped,5HUD,s598,1,0,0,passer,jaccard0.2,1
+stripped,5J94,s820,1,0,0,passer,jaccard0.2,1
+stripped,5J6F,s518,1,0,0,passer,jaccard0.2,1
+stripped,5K5M,s573,1,1,1,passer,jaccard0.2,1
+stripped,5KGW,s306,1,0,1,passer,jaccard0.2,1
+stripped,5KLQ,s540,1,0,0,passer,jaccard0.2,1
+stripped,5LM4,s901,1,0,0,passer,jaccard0.2,1
+stripped,5FTJ,s900,1,0,0,passer,jaccard0.2,1
+stripped,5O2D,s966,1,1,1,passer,jaccard0.2,1
+stripped,5NPP,s567,1,0,0,passer,jaccard0.2,1
+stripped,5OLK,s587,1,0,1,passer,jaccard0.2,1
+stripped,5U7O,s556,1,1,1,passer,jaccard0.2,1
+stripped,5W40,s553,1,0,0,passer,jaccard0.2,1
+stripped,5W6Y,s504,1,1,1,passer,jaccard0.2,1
+stripped,5X7D,s840,1,0,1,passer,jaccard0.2,1
+stripped,6BMU,s753,2,1,1,passer,jaccard0.2,1

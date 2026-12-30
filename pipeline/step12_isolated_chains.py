@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """
-STEP 12: WHOLE ASSEMBLY VERSUS ISOLATED CHAINS (reviewer concern 7)
-===================================================================
+STEP 12: WHOLE ASSEMBLY VERSUS ISOLATED CHAINS
+==============================================
 Question: does running the pipeline on the whole protein-protein interaction complex help, compared
 with treating every chain separately (as single-chain predictors do)?
 

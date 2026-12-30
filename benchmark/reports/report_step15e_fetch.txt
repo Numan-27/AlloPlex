@@ -1,0 +1,3 @@
+  site residues from sites_mapped.csv (column 'residues_assembly'): 2350 sites
+19 requests for 19 new entries (daily limits: 100 requests, 30 entries; --max-pdbs 28)
+fetched 19, errors 0; cache now holds 259 responses for 259 entries

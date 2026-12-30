@@ -1,0 +1,4 @@
+  site residues from sites_mapped.csv (column 'residues_assembly'): 2350 sites
+wrote /home/yousaf/allosite/figures/data/stingallo_targets.csv: 259 (entry, chain) pairs over 259 entries
+Fetch them anywhere with outbound access using fetch_stingallo.py, then copy the JSON files into
+  /home/yousaf/allosite/processed/dataset_v2/tools/stingallo

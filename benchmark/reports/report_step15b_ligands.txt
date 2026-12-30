@@ -1,0 +1,17 @@
+modulator codes from the master table for 2318 structures
+scanning 2609 structures for competing ligand sites (cut-off 4.5 A)
+  250/2609
+  500/2609
+  750/2609
+  1000/2609
+  1250/2609
+  1500/2609
+  1750/2609
+  2000/2609
+  2250/2609
+  2500/2609
+no modulator code for 389 of 2609 structures (expected for the 375 modulator-free partner entries)
+status: {'ok': 2609}
+competing sites: 6436 in 1436 structures; by class {'other-ligand': 2547, 'metal': 2520, 'cofactor': 1369}
+most frequent ligands: MG 1107, ZN 540, MN 423, ADP 218, CA 210, GLU 179, PLP 153, NAG 146, CD 143, ATP 109, HEM 108, F6P 107
+wrote /home/yousaf/allosite/processed/dataset_v2/bench/competing_sites_step15b.csv

@@ -1,0 +1,7 @@
+tag w20_trcm: hard-negative weight 20.0, relative features off, 3 seeds, device cuda
+competing pockets among training-eligible rows: 1964
+  repeat 0 fold 0 done (1405 hard of 79204 training rows)
+  repeat 0 fold 1 done (1312 hard of 74979 training rows)
+  repeat 0 fold 2 done (1354 hard of 78082 training rows)
+  repeat 0 fold 3 done (1463 hard of 85332 training rows)
+  repeat 0 fold 4 done (1367 hard of 72984 training rows)

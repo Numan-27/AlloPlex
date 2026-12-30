@@ -1,0 +1,29 @@
+ALLOSTERIC VERSUS COMPETING LIGAND SITES (contact cut-off 4.5 A, overlap >= 0.1)
+structures evaluated: 1079; with at least one ligand besides additives: 530
+competing ligand sites: 1719 kept; 368 sits in an allosteric pocket, 280 no pocket matched
+structures with a competing site distinct from the allosteric one: 448 of 1079
+  AlloPlex
+    top-ranked pocket: no annotated site 480 (44.5%); allosteric site 472 (43.7%); other-ligand 71 (6.6%); cofactor 38 (3.5%); metal 18 (1.7%)
+    allosteric site ranked above the competing site: 0.484 [0.417, 0.553] family-weighted, 0.541 over 431 structures (chance 0.5)
+  fpocket druggability
+    top-ranked pocket: no annotated site 548 (50.8%); allosteric site 425 (39.4%); other-ligand 60 (5.6%); cofactor 32 (3.0%); metal 14 (1.3%)
+    allosteric site ranked above the competing site: 0.469 [0.399, 0.538] family-weighted, 0.531 over 431 structures (chance 0.5)
+  apop
+    top-ranked pocket: no annotated site 585 (54.2%); allosteric site 322 (29.8%); no prediction 81 (7.5%); other-ligand 54 (5.0%); cofactor 27 (2.5%); metal 10 (0.9%)
+    allosteric site ranked above the competing site: 0.487 [0.413, 0.563] family-weighted, 0.561 over 371 structures (chance 0.5)
+  deepallo
+    top-ranked pocket: no annotated site 621 (57.6%); allosteric site 393 (36.4%); other-ligand 29 (2.7%); no prediction 15 (1.4%); cofactor 13 (1.2%); metal 8 (0.7%)
+    allosteric site ranked above the competing site: 0.580 [0.511, 0.645] family-weighted, 0.601 over 429 structures (chance 0.5)
+  p2rank
+    top-ranked pocket: no annotated site 555 (51.4%); allosteric site 341 (31.6%); other-ligand 97 (9.0%); cofactor 49 (4.5%); metal 31 (2.9%); no prediction 6 (0.6%)
+    allosteric site ranked above the competing site: 0.422 [0.358, 0.488] family-weighted, 0.431 over 429 structures (chance 0.5)
+  passer
+    top-ranked pocket: no annotated site 516 (47.8%); allosteric site 299 (27.7%); no prediction 179 (16.6%); other-ligand 49 (4.5%); cofactor 20 (1.9%); metal 16 (1.5%)
+    allosteric site ranked above the competing site: 0.493 [0.421, 0.567] family-weighted, 0.534 over 343 structures (chance 0.5)
+  paired differences in discrimination, AlloPlex minus each method on 431 structures, family-weighted
+    vs fpocket druggability   +0.016 [-0.050, +0.079]   n=431
+    vs apop                   +0.013 [-0.052, +0.079]   n=371
+    vs deepallo               -0.095 [-0.183, -0.007]  *   n=429
+    vs p2rank                 +0.068 [+0.005, +0.133]  *   n=429
+    vs passer                 +0.003 [-0.061, +0.068]   n=343
+    * interval excludes zero
