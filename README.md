@@ -1,7 +1,7 @@
 # AlloPlex
 
-**AlloPlex: an open-source tool for allosteric site prediction across protein–protein interaction complexes,
-featuring assembly-level pocket detection and a leakage-controlled benchmark.**
+**AlloPlex: An open-source tool for allosteric site prediction across protein assemblies, featuring
+assembly-level pocket detection and a leakage-controlled benchmark.**
 
 AlloPlex ranks the pockets of a whole protein assembly by how likely each is to be an allosteric site.
 It detects pockets with fpocket on the ligand-free assembly, describes each pocket by the mean ESM-2
