@@ -9,7 +9,7 @@ dependencies:
   - pandas
   - scipy
   - scikit-learn
-  - fpocket=4.0
+  - fpocket=4.2.3
   - pip
   - pip:
       - torch==2.6.0
