@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use AlloPlex, please cite it as below."
-title: "AlloPlex: allosteric site prediction across protein-protein interaction complexes"
+title: "AlloPlex: allosteric site prediction across protein assemblies"
 version: 1.0.0
 date-released: 2026-10-25
 license: MIT
